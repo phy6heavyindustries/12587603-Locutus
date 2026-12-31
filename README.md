@@ -70,6 +70,8 @@ Key files:
 
 Old unnumbered docs from the original fork are in [docs/archive/](docs/archive/).
 
+The upstream author's own README (`NatePlaysWithCars/12587603`) is kept at [docs/archive/upstream-README.md](docs/archive/upstream-README.md).
+
 ## Credits
 
 - **LegacyNsfw** — Original reverse engineering, IDA scripts, 4,796-entry CSV catalog

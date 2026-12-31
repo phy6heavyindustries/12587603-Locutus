@@ -70,7 +70,7 @@
       "source": "heuristic"
     }
   ],
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\image-base1000.srec",
+  "path": "campaign\\work\\image-base1000.srec",
   "provider": "native",
   "root_count": 1,
   "roots": [

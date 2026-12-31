@@ -3,7 +3,7 @@
 **Locutus build under test:** worktree commit `62e9bb8c4e10f95467d16d0f85286fe006f9ae1d`, exe
 sha256 `59606dfc1bd434d78be82662e0138c48841bbec5a42d10b9a5297a2d7780c070`
 (`campaign/locutus-build-info.json`). Run every command from the campaign repo root with
-`LOCUTUS=I:/phy6-code/locutus-wt-campaign/target/debug/locutus.exe` (the build worktree is
+`LOCUTUS=locutus-wt-campaign/target/debug/locutus.exe` (the build worktree is
 detached; no Locutus source was edited).
 
 Target image: `binaries/12587603-2004-Corvette-M6.bin`, 1,048,576 bytes,
@@ -358,8 +358,8 @@ the machine is unsupported.
 
 ## Post-improvement status (worktree diff, not landed on main)
 
-Worktree `I:/phy6-code/locutus-wt-campaign` (base `62e9bb8c`, 3 files +229/-8, patch in
-`I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/evidence/proposed-cpu32-raw-decompile.patch`)
+Worktree `locutus-wt-campaign` (base `62e9bb8c`, 3 files +229/-8, patch in
+`locutus/inbox/flat-firmware-m68k-cpu32/evidence/proposed-cpu32-raw-decompile.patch`)
 addressed the two Critical blockers:
 
 - **D-002 (CPU32 TBL)** — fixed in worktree: EM_68K ELF `e_flags` `EF_M68K_CPU32` resolves

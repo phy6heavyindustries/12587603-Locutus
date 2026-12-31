@@ -23,7 +23,7 @@
     "Format, architecture and section boundaries come from the file's own headers. A deliberately malformed or hostile header can be misidentified or rejected outright. The section list reports what the header claims, not verified byte ranges, so a lying header yields a confidently wrong map. Delphi binary TPF0 form resources and `.smLng` form/component tables are decoded only when explicitly requested through `pe_resources` (`decode_dfm`, `smlng_path`); `binary_overview` does not decode them, and Delphi native VMT/RTTI tables are not modelled by this build.",
     "segmented image: bytes exist only at the listed segments; gaps are explicit and a read crossing a hole refuses with `address-in-image-gap` unless a fill policy is supplied (see segmented_image.read_range/to_raw)"
   ],
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\image-entry440.srec",
+  "path": "campaign\\work\\image-entry440.srec",
   "provider": "native",
   "sections": [
     {

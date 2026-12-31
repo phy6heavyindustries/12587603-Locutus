@@ -1,131 +1,183 @@
 # 12587603-Locutus
 
-<img src="campaign/assets/hero-ecu-archangel.png" alt="An archangel drives a luminous sword into a car ECU on a cracked stone altar, in the dark engraved style of Locutus" width="100%">
+<img src="campaign/assets/hero-ecu-archangel.png" alt="An archangel drives a luminous sword into a car ECU on a cracked stone altar" width="100%">
 
-*Locutus does not guess. It descends on the black box with a blade of evidence — and leaves a proof you can re-check.*
+*The open reverse-engineering reference for GM P59 OS 12587603 — the universal donor
+LS1/LS2 operating system — plus a Locutus dogfood campaign that took the same firmware
+apart with PHY6's evidence-first RE workbench.*
 
-**Locutus dogfood campaign on GM P59 PCM, OS 12587603** — 1 MiB flash image, MC68332 / CPU32
-(M68k, 68000 mode, big-endian). This repo keeps the completed Ghidra/IDA campaign as the
-read-only **answer key**, and records how far **Locutus** (PHY6's own RE workbench) gets on
-the same target: what it proves, where it diverges, what refuses by name, and what changed
-after two general Locutus improvements.
+## What this is
 
-Campaign brief: [CAMPAIGN-LOCUTUS.md](CAMPAIGN-LOCUTUS.md) ·
-Full report: [campaign/REPORT.md](campaign/REPORT.md) ·
-Defects: [campaign/defects.md](campaign/defects.md) ·
-Scorecard: [campaign/scorecard.json](campaign/scorecard.json)
+This repo is the community reference for the **GM P59 PCM running OS 12587603** — the
+universal donor 1 MB operating system found in 2004+ Corvette, Silverado, Escalade, GTO,
+and swaps. The original purpose is tuning and custom-code development: know what the
+factory code actually does, where every table and scalar lives, what units and layouts it
+uses, and which hooks are safe to touch. It is built on **LegacyNsfw's** 4,796-entry label
+catalog, IDA disassembly and naming scripts, ported to free open-source Ghidra and extended
+with 50 verified subsystem docs whose addresses are checked against the 68k disassembly.
 
----
-
-## What Locutus adds over a stock Ghidra/REA workflow
-
-The hand-built Ghidra/IDA campaign is still the ground truth: **4,796 calibration labels,
-1,406 functions, 13 memory segments, 488 XDF tables / 793 constants / 57 flags**. It took
-years of community work, a Ghidra project setup, and an imported 4,796-label CSV to get
-there. Locutus attacks the same image from the raw bytes with an evidence-first contract
-and shows exactly where automation stands today:
-
-| | Reference Ghidra/IDA answer key | Locutus baseline (`62e9bb8c`) | Locutus + CPU32 / raw-decompile worktree |
-|---|---|---|---|
-| Raw flat image intake | manual Ghidra loader + base 0 + processor selection | `file_identify: data`; `binary_overview: unknown`; arch/entry refused | raw `decompile` accepts `arch=cpu32`, optional `base_address` |
-| Function inventory | 1,406 curated `MakeFunction` starts | 0 on raw (PE/ELF-gated tools); embedded m68k decoder: 1,177/1,406 OK | **1,406/1,406 decode OK, 0 errors, 0 silent misdecodes** (`disassemble`, CPU32) |
-| CPU32 `TBL*` instructions | present in the 64-bit reference listing | 234 functions affected: 229 abort, 5 silently decode `tblu` as FPU `fmove` | `tblu.w (A2),D6`, `tblun.w (A0),D0`; all 234 TBL functions decode and decompile |
-| Decompilation | Ghidra C pseudocode, 1,406 functions | raw: refused; via an ELF wrapper: 1,111 clean, 234 TBL functions fail | **1,399/1,406 clean** raw CPU32, with 3 truncated + 4 engine errors named (inventory + symbol map seeded) |
-| Labels / symbols | 5,326 IDA labels (4,769 CSV entries mapped) | 0 automatic; manual `annotate` probe only | ELF symtab → `function_scan` 1,406 named starts; `symbol_map` → 6,700 names applied in pseudocode |
-| Evidence / limits | project state, screenshots, narrative | JSON claims with coverage denominators and named refusals | same, plus deterministic repro scripts and traces for every stage |
-| Calibration file | 4,796 CSV entries + 488 XDF tables | no CSV/XDF parser; JSON `definitions` sidecar accepts annotation-only metadata | 4,796 CSV annotations carried through sidecar; XDF XML still unparsed |
-| Strings | manual `strings` | **5,014/5,014 ASCII runs ≥ 4, exact set match** (23,355 chars) | unchanged full parity; honest truncation on limit |
-
-**The before/after is the point.** On the stock build Locutus was honest but blocked at the
-first PE-only checkpoint; the embedded M68k decoder also inherited the stock flag-blind
-68040 default and silently mis-decoded CPU32 `TBLU` as an FPU `fmove`. The worktree
-changes are general, not target-specific:
-
-- **ELF `e_flags` CPU32 selection** — `EF_M68K_CPU32` (`0x00810000`) in an EM_68K header
-  resolves `68000:BE:32:CPU32`; other flags keep the upstream 68040 default, little-endian
-  m68k refuses by name. Unit test: `inproc::tests::m68k_cpu32_eflags_resolves_cpu32`.
-- **Raw CPU32 disassembly** — `disassemble` raw arch tokens `cpu32` / `m68k-cpu32` /
-  `mc68332` select `68000:BE:32:CPU32` (existing `m68k` stays MC68020). Unit test:
-  `disassemble::tests::raw_m68k_cpu32_arch_selects_cpu32_spec`.
-- **Flat-image decompile adapter** — `decompile` wraps a flat raw MC68k CPU32 image in a
-  minimal ELF32 BE container with `EF_M68K_CPU32`, enters at the vector PC at offset 4
-  when in range, and returns `raw_image` + an adapter limitation row. No target names or
-  constants in Locutus: the rule is arch + base address + honest limits.
-
-Exact before/after traces and commands are in
-[campaign/REPORT.md](campaign/REPORT.md) and
-[campaign/scripts/](campaign/scripts/). The proposed Locutus diff is staged for the main
-Locutus lane at
-`I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/evidence/proposed-cpu32-raw-decompile.patch`
-with remaining blockers in `STATUS.md` (raw loader not yet wired to all tools, no raw
-MC68k function discovery, xref/ELF32 symbol surfaces, 7 residual decompiler failures,
-segmented/raw helper arch gaps, disassembly partial-range semantics).
-
-### Why this matters next to standard REA / Ghidra use
-
-- **Truthful failure beats a plausible listing.** A missing engine, a refused file and a
-  clean scan are separate outcomes; the baseline campaign found 13 defects instead of
-  quietly returning `0`. Stock tools often cannot say what they did not run.
-- **The processor variant is an argument, not a hidden opinion.** Locutus now reads the
-  ELF `e_flags` CPU32 bit and exposes CPU32 on raw input, so a table lookup is a table
-  lookup — never a mis-decoded FPU instruction.
-- **Everything is repeatable offline.** Rust, vendored crates, no network, no JVM; every
-  stage has a script, a JSON trace and a coverage denominator. Re-run the campaign on any
-  build and diff the numbers.
-- **The evidence layer is the product.** Ghidra gives you deep engines and a project;
-  Locutus gives you claims with source, limits and sealed accepts on top of those engines.
-  The campaign is the dogfood proof, not a demo slide.
-- **Human knowledge still wins where it exists.** The Ghidra/IDA labels, XDF definitions
-  and subsystem docs remain the answer key. Locutus can ingest them through JSON sidecars
-  (`definitions_path`, `symbol_map`, inventory) without pretending it discovered them
-  from bytes alone.
+**One-paragraph Locutus note:** this repo also runs a **Locutus dogfood campaign** on the
+same image. On the stock build Locutus refused the raw flat image; after a general CPU32
+ELF-flag fix and a raw flat-image decompile adapter, it now decodes **1,406/1,406
+functions** with zero errors and decompiles **1,399/1,406 clean** (with the reference
+inventory and symbol map), versus 1,111 clean and 234 CPU32-TBL failures through an ELF
+workaround. Same image, same answer key, evidence-carrying JSON instead of a manual
+project: see **[campaign/LOCUTUS-COMPARISON.md](campaign/LOCUTUS-COMPARISON.md)** for the
+full compared numbers, defects, scorecard, traces and repro scripts.
 
 ---
 
-## Campaign artifacts
+## What was discovered here — and what is new beyond the upstream forks
 
-| Artifact | What it shows |
+The original LegacyNsfw fork shipped the label catalog, IDA scripts, sanitized asm and a
+template XDF, and noted that real-world conversions and Ghidra support were still missing
+("no information yet to convert the ROM values to real-world units"; "[when] Ghidra has
+CPU32 support …"). The PHY6 Ghidra campaign added the verified reference below: every
+address cross-checked against the disassembly, the subsystem behaviour traced, and raw
+values extracted from the stock binary.
+
+### Calibration tables, formulas and extracted values
+
+| Discovery | What you get | Read |
+|---|---|---|
+| Full calibration catalog | **4,796 labels**, 488 tables / 793 constants / 57 flags in CSV + XDF | [data/](data/), [docs/03-calibration-addresses.md](docs/03-calibration-addresses.md) |
+| Verified conversion formulas | RPM (`raw / 5.12`), MAP, spark (`raw × 0.3515625 − 22.5`), VE (`raw / 655.36`), IAT/ECT (`°C = raw/64 − 40`), TPS, VSS, AFR/lambda, injector ms, MAF, knock, gear bytes | [docs/13-tuning-formulas.md](docs/13-tuning-formulas.md) |
+| Internal formula traces | `sub_16D6` interpolation (`tblu.w`/`tblun.w` + mulu/adda + bias `0x80`), VE lookup row/column axes, baro reference register `FFFFB292`, RPM clamp `0x800..0xA000` with `>>3`, column step 400 RPM, stride `0x28` | [docs/99-internal-formulas.md](docs/99-internal-formulas.md) |
+| Actual stock values extracted | Main VE table 17×20 (680 B at `0x8442`, `raw/655.36`), high-octane spark 17×20 at `0x10890`, RPM limiters, fan thresholds, stoich table, AC thresholds, COT levels, EGR flag, shift light, idle targets | [docs/43-extracted-tables.md](docs/43-extracted-tables.md) |
+| Limits and protection schedule | Fuel-cut redline at 6,200 RPM (`KE_PN_ENGINE_OVERSPEED_HIGH/LOW` at `0xBAE2`/`0xBAE0`, raw `0x7BFB`/`0x7C00`), cold-engine protection 4,000 RPM, ETC governor 9,000 RPM at `0x9A82`, overspeed lamp at `0x9A96` | [docs/10-fuel-cut-limiter.md](docs/10-fuel-cut-limiter.md), [docs/33-engine-protection.md](docs/33-engine-protection.md) |
+| Fan / AC / COT / O2 / EGR / EVAP / AIR / shift-light setpoints | Verified labels, thresholds and behaviour for the emissions and body-control subsystems | [docs/22-egr.md](docs/22-egr.md) through [docs/29-cot-converter.md](docs/29-cot-converter.md) |
+
+### How the original code works
+
+Every chapter is traced from the 68k listing, not guessed from XDF names:
+
+- **Control flow & scheduler** — reset vector (`SP 0x00FFCE00`, `PC 0x000440`), reset
+  chip-select setup, `sub_AA0` main loop, `DoLoopA–G` task dispatcher:
+  [docs/00-boot-and-scheduler.md](docs/00-boot-and-scheduler.md),
+  [docs/04-data-flow.md](docs/04-data-flow.md),
+  [docs/05-function-reference.md](docs/05-function-reference.md).
+- **Fuel, spark, air and idle** — VE / Dyna-Air chain, injector pulse, PE mode, fuel trim,
+  base spark, knock retard, launch spark (`sub_3BDC4`), flat-foot-shift spark
+  (`sub_2FC1E`), idle/IAC and ETC throttle follower:
+  [docs/07-fuel-system.md](docs/07-fuel-system.md),
+  [docs/08-etc-control.md](docs/08-etc-control.md),
+  [docs/08-idle-and-sensors.md](docs/08-idle-and-sensors.md),
+  [docs/09-spark-calculation.md](docs/09-spark-calculation.md),
+  [docs/11-knock-control.md](docs/11-knock-control.md),
+  [docs/11-flex-fuel.md](docs/11-flex-fuel.md).
+- **Limiters & protection** — overspeed fuel cut with hysteresis (`sub_30368`), clutch
+  DFCO (`sub_30566`), torque management (BTM/TCS/abuse), misfire detection by crank
+  acceleration, overheat/cylinder-deactivation shutdown:
+  [docs/10-fuel-cut-limiter.md](docs/10-fuel-cut-limiter.md),
+  [docs/30-misfire-detection.md](docs/30-misfire-detection.md),
+  [docs/32-torque-management.md](docs/32-torque-management.md),
+  [docs/33-engine-protection.md](docs/33-engine-protection.md).
+- **Comms & diagnostics** — J1850 VPW/68HC58 DLC registers, mode dispatcher, flash kernel
+  modes, DTC/MIL storage, C2 serial message catalog and QADC scan queue, diagnostic module
+  reference: [docs/12-vpw-protocol.md](docs/12-vpw-protocol.md),
+  [docs/18-dtc-and-mil.md](docs/18-dtc-and-mil.md),
+  [docs/37-diagnostic-modules.md](docs/37-diagnostic-modules.md),
+  [docs/42-c2-messages-qadc.md](docs/42-c2-messages-qadc.md).
+- **Engine mechanics** — cranking and power management, EOIT injector timing,
+  piston-slap/speedometer/fuel-pump logic, cruise control PID, automatic transmission
+  scheduling, Corvette-specific features:
+  [docs/20-cranking-power.md](docs/20-cranking-power.md),
+  [docs/21-piston-slap-speedo-fuelpump.md](docs/21-piston-slap-speedo-fuelpump.md),
+  [docs/31-cruise-control.md](docs/31-cruise-control.md),
+  [docs/34-eoit.md](docs/34-eoit.md),
+  [docs/35-transmission.md](docs/35-transmission.md),
+  [docs/36-corvette-features.md](docs/36-corvette-features.md).
+
+### Hardware, checksums and custom-code hooks
+
+- **Memory layout & free space** — 13 segments (Boot, Param1/2, Calibration, OS1–OS4,
+  OS5–OS7, RAM_00, RAM_FF), ~340 KB free: OS5 `0x0A0000` 64 KB, OS6 `0x0C0000` 64 KB, OS7
+  `0x0E0000` 64 KB, Param1 `0x4000` 8 KB. OS5/OS6/OS7 are **not checksummed**, which is why
+  Boost OS puts custom code there:
+  [docs/01-segment-map.md](docs/01-segment-map.md),
+  [docs/40-checksum-and-final.md](docs/40-checksum-and-final.md).
+- **Hardware & boot** — MC68332/CPU32 specs, 256-entry interrupt vector table, chip-select
+  map, TPU/QADC init, boot ROM, 68332 bus/pinout:
+  [docs/39-hardware-register-map.md](docs/39-hardware-register-map.md),
+  [docs/41-boot-rom-and-tpu.md](docs/41-boot-rom-and-tpu.md),
+  [docs/44-architecture-and-emulation.md](docs/44-architecture-and-emulation.md),
+  [docs/06-sensor-inputs.md](docs/06-sensor-inputs.md).
+- **Boost OS V3.4 decoded** — binary diff of stock vs Boost OS: 9,267 changed bytes,
+  51 regions, 6 JSR hook sites, ~9.2 KB custom code in OS5 gap, ~7.6 KB data in OS7. Three
+  VE lookup sites `0x079B92`, `0x07A176`, `0x07A95E` replace `lea 0x8442,a0` with a JSR to
+  `0x0D0558`, which swaps the VE table pointer above MAP thresholds. EGR solenoid is
+  repurposed for boost control and the EGR ADC for a wideband input:
+  [docs/15-boost-os-analysis.md](docs/15-boost-os-analysis.md),
+  [docs/16-boost-os-community.md](docs/16-boost-os-community.md),
+  [docs/17-open12587603-plan.md](docs/17-open12587603-plan.md).
+- **Rebuild plan & open patcher** — `tools/open12587603.py` and the `OPEN12587603.md`
+  charter define the open, auditable feature set (VE expansion, launch control, FFS,
+  2-step, flex fuel, boost spark, wideband CL) with exact byte offsets and rationale:
+  [OPEN12587603.md](OPEN12587603.md), [tools/](tools/).
+- **Software ecosystem** — every PCM Hammer / TunerPro / PCMLogger / Universal Patcher /
+  flash tool and where it fits: [docs/45-software-ecosystem.md](docs/45-software-ecosystem.md).
+- **Deep-dive tail** — remaining subsystems, OS infrastructure, VATS/security, CCP/EVAP,
+  air pump, AC, fans, O2, diagnosis modules:
+  [docs/19-remaining-subsystems.md](docs/19-remaining-subsystems.md),
+  [docs/38-os-infrastructure.md](docs/38-os-infrastructure.md) and the full
+  [docs/README.md](docs/README.md) index.
+
+---
+
+## What this unlocks for custom ECU tuners
+
+1. **Build or repair an XDF from the bytes.** The CSV gives all 4,796 labels and addresses;
+   the XDFs give table/constant structure; [docs/13-tuning-formulas.md](docs/13-tuning-formulas.md)
+   gives the verified raw-to-engineering conversions; [docs/99-internal-formulas.md](docs/99-internal-formulas.md)
+   gives the exact axis math and stride (for example VE: 17×20 words, stride `0x28`,
+   `raw/655.36`, pressure row index from baro/MAP `FFFFB292`, RPM columns from `FFFFA562`
+   clamped `0x800..0xA000`, step 400 RPM). Use [docs/43-extracted-tables.md](docs/43-extracted-tables.md)
+   to sanity-check your XDF against the real stock values.
+2. **Change the limits you actually want.** Fuel-cut redline is the `0xBAE2`/`0xBAE0`
+   pair at 6,200 RPM; the 9,000 RPM ETC governor at `0x9A82` is a safety cap, not the
+   rev limit; cold-engine protection sits at 4,000 RPM. Fan thresholds, AC cutoffs, COT
+   levels, idle targets and shift-light flags are all mapped with units and side effects
+   in the subsystem docs.
+3. **Enable factory features with calibration only.** Launch-control spark (`sub_3BDC4`),
+   flat-foot-shift spark (`sub_2FC1E`), two-step/fuel-cut limiters and flex-fuel enable
+   (`KE_FLEX_FUEL_EQUIPPED` at `0xB7AC`) already exist in the stock OS; the docs tell you
+   which calibrations to change and why. See
+   [docs/11-flex-fuel.md](docs/11-flex-fuel.md),
+   [docs/17-open12587603-plan.md](docs/17-open12587603-plan.md) and
+   [OPEN12587603.md](OPEN12587603.md).
+4. **Write safe custom 68k code.** Use the hook map, `sub_16D6` interpolation routine,
+   VE lookup sites at `0x079B92`/`0x07A176`/`0x07A95E` and the `0x0D0558` VE-expansion
+   pattern from Boost OS, then place code in checksum-free OS5/OS6/OS7 (`0x0A0000`,
+   `0x0C0000`, `0x0E0000`) and tables in the 64 KB gaps; reserve `0x4000` Param1 for
+   small patches. Hardware reuse options (EGR solenoid → boost control, EGR ADC →
+   wideband) come from the Boost OS diff and hardware map.
+5. **Log and verify.** Verified RAM addresses for RPM (`FFFFA562`), MAP/baro
+   (`FFFFB296`/`FFFFB292`), VSS (`FFFFAEC0`), gear (`FFFFA3AF`), clutch (`FFFFA3AB`) and
+   fuel-cut state (`FFFFA93C`) are in
+   [docs/02-ram-address-map.md](docs/02-ram-address-map.md); the
+   [data flow doc](docs/04-data-flow.md) shows what feeds what, so you can confirm a
+   calibration change reaches the intended output.
+6. **Use AI agents or scripts as collaborators.** `docs/` is structured markdown so an
+   agent can load the reference and answer "which table feeds VE" or "what is the hook
+   at 0x79B92"; `tools/open12587603.py` is the open patcher, and the Locutus campaign
+   shows how an evidence-first tool documents its own limits.
+
+---
+
+## Repository map
+
+| Path | Contents |
 |---|---|
-| [campaign/REPORT.md](campaign/REPORT.md) | stage-by-stage results, divergences, post-improvement dogfood |
-| [campaign/defects.md](campaign/defects.md) | 13 numbered defects with minimal repro, observed vs expected, severity |
-| [campaign/scorecard.json](campaign/scorecard.json) | machine-readable per-stage counts + improved-build block |
-| [campaign/reference-stats.json](campaign/reference-stats.json) | answer-key counts extracted from the read-only reference |
-| [campaign/scripts/](campaign/scripts/) | `run_all.sh` and every probe: decoder coverage, ELF/SREC wrappers, decompile coverage, definitions/CSV converters |
-| [campaign/traces/](campaign/traces/) | raw Locutus JSON outputs for every stage and both builds |
-| [campaign/assets/hero-ecu-archangel.png](campaign/assets/hero-ecu-archangel.png) | campaign hero: the ECU taking the archangel's sword, in the Locutus visual idiom |
+| [docs/](docs/) | 50 verified subsystem reference chapters (start with [docs/README.md](docs/README.md)) |
+| [data/](data/) | `12587603.csv` (4,796 labels), `.xdf` (488 tables / 793 constants / 57 flags), PID lists |
+| [ida-legacy/](ida-legacy/) | LegacyNsfw IDA database script + 938,208-line sanitized disassembly |
+| [ghidra/](ghidra/) | `Import12587603.java` — apply the 4,796 labels in Ghidra |
+| [binaries/](binaries/) | stock 1 MiB image (`12587603-2004-Corvette-M6.bin`) |
+| [tools/](tools/) | `open12587603.py`, CSV↔XDF and PID-label scripts |
+| [campaign/](campaign/) | Locutus dogfood report, defects, scorecard, traces, hero; see [LOCUTUS-COMPARISON.md](campaign/LOCUTUS-COMPARISON.md) |
+| [CAMPAIGN-LOCUTUS.md](CAMPAIGN-LOCUTUS.md) | binding rules for the Locutus dogfood lane |
 
-Hero image generated for this campaign in the dark engraved Locutus visual language
-(charcoal paper, stone green-gray, violet wings, mint blade-light, circuit altars); it is
-not part of the reference trunk.
-
----
-
-## Quick start — dogfood Locutus yourself
-
-Baseline campaign build (detached worktree of Locutus `62e9bb8c`):
-
-```bash
-cd I:/phy6-code/locutus-wt-campaign
-cargo build --offline -p locutus-cli
-./target/debug/locutus.exe tools --count          # 161 tools
-```
-
-Reproduce every stage from this repo:
-
-```bash
-cd F:/phy6-code/ecu/12587603-Locutus
-LOCUTUS=I:/phy6-code/locutus-wt-campaign/target/debug/locutus.exe \
-  bash campaign/scripts/run_all.sh
-```
-
-Reproduce the improved-build dogfood (with the staged patch applied to the worktree):
-
-```bash
-python campaign/scripts/decoder_coverage_improved.py   # 1,406/1,406 CPU32 decode OK
-python campaign/scripts/decompile_improved.py          # 1,399 clean / 3 truncated / 4 engine errors
-```
-
-Reference answer-key quick start (the original Ghidra route, retained):
+### Ghidra quick start (original answer-key route)
 
 ```bash
 analyzeHeadless <project_dir> P59_12587603 \
@@ -135,60 +187,37 @@ analyzeHeadless <project_dir> P59_12587603 \
   -postScript Import12587603.java
 ```
 
----
+Or load the pre-built `P59_12587603.gar` from Releases in Ghidra 11+.
 
-## Reference answer key (read-only ground truth)
-
-The original campaign artifacts stay untouched under `docs/`, `data/`, `ida-legacy/`,
-`ghidra/` and `binaries/`:
-
-- **4,796 labeled calibration entries** — `data/12587603.csv`
-- **488 XDF tables / 793 constants / 57 flags** — `data/12587603.xdf`
-- **938,208-line disassembly + IDA naming script** — `ida-legacy/`
-- **50 subsystem docs** — `docs/` (see [docs/README.md](docs/README.md))
-- **Ghidra importer** — `ghidra/Import12587603.java`
-
-### Segment map
-
-| Segment | Range | Size | Purpose |
-|---|---|---|---|
-| Boot | 0x000000–0x003FFF | 16 KB | Reset vectors (SP `0x00FFCE00`, PC `0x000440`) |
-| Param1 | 0x004000–0x005FFF | 8 KB | FREE |
-| Param2 | 0x006000–0x007FFF | 8 KB | Partially used |
-| Calibration | 0x008000–0x01FFFF | 96 KB | 4,796 entries |
-| OS1–OS4 | 0x020000–0x08FFFF | 448 KB | OS code |
-| OS5–OS7 | 0x0A0000–0x0EFFFF | 192 KB | FREE — custom code |
-
-### Key addresses
+### Key calibration addresses
 
 | Label | Address | Purpose |
 |---|---|---|
-| `K_MAIN_VOLUMETRIC_EFFICIENCY` | 0x00008442 | Main VE table |
-| `KA_MAIN_OT_HIGH_OCTANE` | 0x00010890 | High-octane spark |
-| `KV_ENGINE_SPEED_LIMIT` | 0x00009A82 | RPM limiter |
-| `KE_PN_ENGINE_OVERSPEED_HIGH` | 0x0000BAE2 | Fuel-cut limit (6200 RPM) |
+| `K_MAIN_VOLUMETRIC_EFFICIENCY` | `0x00008442` | Main VE table (17×20 words, raw/655.36) |
+| `KA_MAIN_OT_HIGH_OCTANE` | `0x00010890` | High-octane spark table |
+| `KA_MAIN_OT_LOW_OCTANE` | `0x00010E3A` | Low-octane spark table |
+| `KV_ENGINE_SPEED_LIMIT` | `0x00009A82` | ETC governor RPM limit |
+| `KE_PN_ENGINE_OVERSPEED_HIGH` | `0x0000BAE2` | Fuel-cut entry (~6,200 RPM) |
+| `KE_PN_ENGINE_OVERSPEED_LOW` | `0x0000BAE0` | Fuel-cut re-enable (~6,200 RPM) |
 
-### Binary provenance
+### Binary provenance & license
 
 `binaries/12587603-2004-Corvette-M6.bin` is the original stock image from the LegacyNsfw
-fork history (initial commit `1b0c7ea`, 2020-04-18; relocated to `binaries/` in
-`ba19853`). It is tracked as part of the reference answer key and is already public in
-the upstream fork; `binaries/*.bin` ignores any *new* drops, and `campaign/work/` ignores
-generated target-derived adapters, SREC copies and tool caches.
+fork (initial commit `1b0c7ea`, 2020-04-18; relocated to `binaries/` in `ba19853`). It is
+tracked as the reference image and is already public upstream; `binaries/*.bin` ignores any
+new binary drops and `campaign/work/` ignores generated adapters and caches.
 
----
+MIT License — see [LICENSE](LICENSE).
 
 ## Credits
 
-- **LegacyNsfw** — original reverse engineering, IDA scripts, 4,796-entry CSV catalog
-- **Anonymous hero** — dumpster-dive calibration data
-- **PCM Hammer team** — flash kernel, VPW protocol documentation
-- **turbo_v6 / bubba2533** — Boost OS V3.4 custom operating system
+- **LegacyNsfw** — original reverse engineering, IDA scripts, 4,796-entry CSV catalog and
+  sanitized disassembly
+- **Anonymous hero** — the dumpster-dive calibration label data
+- **PCM Hammer team** — flash kernel, VPW/J1850 documentation
+- **turbo_v6 / bubba2533** — Boost OS V3.4, the reference custom OS
   ([YouTube](https://www.youtube.com/@turbo_v6) · [Patreon](https://www.patreon.com/turbo_v6) · [pcmhacking.net](https://pcmhacking.net/forums/viewtopic.php?t=8172))
+- **pcmhacking.net community** — years of tuning knowledge
 - **Ghidra community** — free reverse engineering for everyone
-- **PHY6 Heavy Industries** — Locutus, the evidence-first RE workbench and this dogfood run
-
-## License
-
-MIT License — see [LICENSE](LICENSE). Locutus itself is dual Apache-2.0 / MIT; this campaign
-repo's reference material remains under its original MIT license.
+- **PHY6 Heavy Industries** — the verified subsystem reference, Ghidra port and Locutus
+  dogfood campaign

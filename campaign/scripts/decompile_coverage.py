@@ -16,7 +16,7 @@ from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LOC = os.environ.get("LOCUTUS_BIN",
-                     "I:/phy6-code/locutus-wt-campaign/target/debug/locutus.exe")
+                     "../locutus-wt-campaign/target/debug/locutus.exe")
 ELF = "campaign/work/wrapped-m68k.elf"
 BATCH = int(os.environ.get("BATCH", "48"))
 

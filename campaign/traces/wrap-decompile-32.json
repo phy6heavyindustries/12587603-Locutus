@@ -502,7 +502,7 @@
   ],
   "not_attempted": 0,
   "not_found": 0,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\wrapped-m68k.elf",
+  "path": "campaign\\work\\wrapped-m68k.elf",
   "provider": "ghidra-rust",
   "refusal": null,
   "resolved": 32,

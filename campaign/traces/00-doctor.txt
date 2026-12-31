@@ -1,6 +1,6 @@
 locutus doctor — environment inventory (locutus 0.1.0)
 
-vendored build: OK  (repo: I:\phy6-code\locutus-wt-campaign, vendor crates: 100, .cargo/config.toml: present)
+vendored build: OK  (repo: locutus-wt-campaign, vendor crates: 100, .cargo/config.toml: present)
   note: doctor checks the offline-build files; the authoritative check is `cargo build --offline`
 
 config file: no config file
@@ -11,13 +11,13 @@ release key: NOT PINNED
   this build pins no release key, so every manifest it signs or accepts is unverified. Pin one at build time as LOCUTUS_RELEASE_KEYS=kid=HEX@YYYY-MM-DD..YYYY-MM-DD (HEX is the 64-hex Ed25519 key, the dates are an inclusive window, and a trailing `!` marks the key revoked at build time). A bare 64-hex value is still read as kid `legacy` with no window, and the older single-key variable is not consulted. `update --apply` needs --key <file> or --allow-unsigned
 
 external engines:
-  binwalk                FOUND   C:\Users\user\bin\binwalk.exe (version: binwalk 3.1.1, via PATH)
+  binwalk                FOUND   binwalk.exe (version: binwalk 3.1.1, via PATH)
   innoextract            absent
-                                 searched: PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs
+                                 searched: PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs
                                  why: installer_extract tool (Capability::InstallerExtract)
                                  repair: install innoextract and put it on PATH, or set LOCUTUS_ENGINE_INNOEXTRACT to its executable path
   ghidra-rust-worker     absent
-                                 searched: PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs
+                                 searched: PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs
                                  why: decompile tool (Capability::Decompile) — resolved with the exact name GhidraRustSpec::discover uses
                                  repair: build from competitive-intel/rea-rust/ghidra-rust-worker (recipe: docs/design/ghidra-native-decompiler-study.md) and install to the worker executable path, or set LOCUTUS_ENGINE_REA_GHIDRA_RUST_WORKER to the binary path
                                  checksum: LOCUTUS_GHIDRA_RUST_WORKER_SHA256, cross-checked against the worker's own worker_sha256 self-attestation at connect time
@@ -27,17 +27,17 @@ external engines:
                                  repair: set LOCUTUS_ENGINE_ADB to the absolute adb(.exe) path and verify it against Google's published SHA-256. Do NOT add platform-tools to PATH: PATH resolution is the version mismatch the transport contract forbids
                                  checksum: LOCUTUS_ENGINE_ADB must be an absolute path; compare its hash with Google's published SHA-256
   aapt                   absent
-                                 searched: PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs
+                                 searched: PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs
                                  why: AndroidDecode tooling (Capability::AndroidDecode) — inventoried ahead of its tools landing; nothing dispatches through aapt yet
                                  repair: install Android SDK build-tools: sdkmanager --sdk_root=<sdk> "build-tools;35.0.0" (or any current version), then add <sdk>\build-tools\<version> to PATH or set LOCUTUS_ENGINE_AAPT to the aapt binary
                                  checksum: Google publishes SHA-256 checksums for SDK packages
   apksigner              absent
-                                 searched: PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs
+                                 searched: PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs
                                  why: AndroidDecode tooling (Capability::AndroidDecode) — inventoried ahead of its tools landing; nothing dispatches through apksigner yet
                                  repair: ships with Android SDK build-tools: sdkmanager --sdk_root=<sdk> "build-tools;35.0.0", then add <sdk>\build-tools\<version> to PATH or set LOCUTUS_ENGINE_APKSIGNER to the apksigner(.bat) path
                                  checksum: Google publishes SHA-256 checksums for SDK packages
   fast-decomp            absent
-                                 searched: PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs
+                                 searched: PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs
                                  why: fastdec_decompile tool (Capability::FastDecomp) — resolved with the exact name locutus-fastdec uses. SECOND engine only (ADR-002): the Ghidra fork stays the engine of record for `decompile`; non-x86-64 images are refused by name
                                  repair: build the owned fork offline: cd <source-tree>/third_party/fast-decomp && cargo build --release --offline, then set LOCUTUS_ENGINE_FAST_DECOMP to the built binary (or put it on PATH). Provenance: third_party/fast-decomp/PROVENANCE.md
                                  checksum: owned fork at commit b64727aded1f6bcd60d866de425a349978522f7b (initially byte-identical; PROVENANCE.md records the changes); no published checksum exists upstream

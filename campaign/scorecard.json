@@ -445,8 +445,8 @@
   }
  ],
  "improved_build": {
-  "worktree": "I:/phy6-code/locutus-wt-campaign (detached base 62e9bb8c plus 3-file diff)",
-  "patch": "I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/evidence/proposed-cpu32-raw-decompile.patch",
+  "worktree": "locutus-wt-campaign (detached base 62e9bb8c plus 3-file diff)",
+  "patch": "locutus/inbox/flat-firmware-m68k-cpu32/evidence/proposed-cpu32-raw-decompile.patch",
   "changes": [
    "inproc.rs: EM_68K e_flags EF_M68K_CPU32 (0x00810000) resolves 68000:BE:32:CPU32",
    "disassemble.rs: raw arch cpu32/m68k-cpu32/mc68332 -> 68000:BE:32:CPU32",
@@ -477,6 +477,6 @@
    "inproc::tests::m68k_cpu32_eflags_resolves_cpu32",
    "disassemble::tests::raw_m68k_cpu32_arch_selects_cpu32_spec"
   ],
-  "remaining_blockers_file": "I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/STATUS.md"
+  "remaining_blockers_file": "locutus/inbox/flat-firmware-m68k-cpu32/STATUS.md"
  }
 }

@@ -28,7 +28,7 @@
     "This is a linear sweep, not flow analysis: data embedded in a mapped segment decodes as pseudo-code and references inside it are reported as the bytes say. Indirect references through registers, jump tables and vtables are never resolved."
   ],
   "mapped_bytes": 1048576,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\image-entry440.srec",
+  "path": "campaign\\work\\image-entry440.srec",
   "provider": "native",
   "segmented_image": {
     "address_span": {

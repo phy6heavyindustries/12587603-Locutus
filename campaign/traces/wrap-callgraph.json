@@ -32,7 +32,7 @@
       "source": "entry"
     }
   ],
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\wrapped-m68k.elf",
+  "path": "campaign\\work\\wrapped-m68k.elf",
   "provider": "native",
   "root_count": 1,
   "roots": [

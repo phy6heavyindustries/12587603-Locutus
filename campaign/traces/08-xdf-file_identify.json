@@ -20,7 +20,7 @@
   "limitations": [
     "Identification matches magic bytes against a database or shells out to the system `file`. A match names a plausible container, not a verified parse: the content is never walked, and an unrecognised file means only that no signature matched."
   ],
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\data\\12587603.xdf",
+  "path": "data\\12587603.xdf",
   "provider": "file",
   "stderr_lost": false,
   "stdout_lost": false,

@@ -4,7 +4,7 @@
 big-endian). Image `binaries/12587603-2004-Corvette-M6.bin`, 1,048,576 bytes, sha256
 `3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da`.
 
-**Locutus under test:** dedicated detached worktree `I:/phy6-code/locutus-wt-campaign`,
+**Locutus under test:** dedicated detached worktree `locutus-wt-campaign`,
 commit `62e9bb8c4e10f95467d16d0f85286fe006f9ae1d` (`62e9bb8c ARC-6: r1cs negative/non-digit
 public output regression test`), built offline with rustc 1.91.1; exe sha256
 `59606dfc1bd434d78be82662e0138c48841bbec5a42d10b9a5297a2d7780c070`
@@ -469,8 +469,8 @@ See `campaign/defects.md` for minimal repro commands and observed-vs-expected ou
 ## Post-improvement dogfood (worktree diff, not landed on main)
 
 After the baseline campaign, the campaign-side worktree implemented the two changes those
-gaps called for, in `I:/phy6-code/locutus-wt-campaign` (base `62e9bb8c`; 3 files, +229/-8;
-patch staged at `I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/evidence/
+gaps called for, in `locutus-wt-campaign` (base `62e9bb8c`; 3 files, +229/-8;
+patch staged at `locutus/inbox/flat-firmware-m68k-cpu32/evidence/
 proposed-cpu32-raw-decompile.patch`):
 
 1. `crates/locutus-pcode/src/inproc.rs` — EM_68K ELF headers read GNU binutils
@@ -503,7 +503,7 @@ where decompiled flow runs into data/adjacent code. Unit tests added and passing
 `disassemble::tests::raw_m68k_cpu32_arch_selects_cpu32_spec`.
 
 Remaining blockers written to the inbox
-(`I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/STATUS.md`): raw loader is wired
+(`locutus/inbox/flat-firmware-m68k-cpu32/STATUS.md`): raw loader is wired
 into `decompile` only (not `binary_overview`/`function_scan`/`xref_scan`/`symbols`/
 `triage`/`inspect_address_context`); no raw MC68k function discovery (full decompile still
 needs `inventory_path` + `symbol_map` from the analyst/answer key); M68k xref decoder and
@@ -535,14 +535,14 @@ wrong-arch `stack_string_scan`; minor `ihex_image`/records range diagnostics.
   `campaign/traces/improved-decoder-coverage.json`.
 - `campaign/scripts/decompile_improved.py` — raw CPU32 decompile probe (parallel,
   resumable JSONL) → `campaign/traces/improved-decompile-coverage.json`.
-- Build worktree: `I:/phy6-code/locutus-wt-campaign` (detached at
+- Build worktree: `locutus-wt-campaign` (detached at
   `62e9bb8c4e10f95467d16d0f85286fe006f9ae1d`); binary
-  `I:/phy6-code/locutus-wt-campaign/target/debug/locutus.exe`.
+  `locutus-wt-campaign/target/debug/locutus.exe`.
 
 ## Contribution to the Locutus inbox (target-neutral)
 
 Lessons were written back to the L2 lane's inbox as a general capability brief at
-`I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/BRIEF.md` with six synthetic fixtures and
+`locutus/inbox/flat-firmware-m68k-cpu32/BRIEF.md` with six synthetic fixtures and
 a generator under `inbox/flat-firmware-m68k-cpu32/evidence/` (flat vector image, two CPU32
 TBL forms, two disassemble-range forms, base-0 SREC). The brief contains no target identifiers
 and no target bytes; it covers: flat/raw firmware loader, CPU32 TBL decoding, disassemble

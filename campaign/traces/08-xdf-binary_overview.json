@@ -22,7 +22,7 @@
   ],
   "magic_hex": "3c212d2d205772697474656e2031322f",
   "note": "structured parse unavailable: unsupported format: unrecognised container: an unrecognised container (magic 0x697257202d2d213c)",
-  "path": "\\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\data\\12587603.xdf",
+  "path": "\\\\?\\data\\12587603.xdf",
   "provider": "magic-fallback",
   "sha256": "ad6532213f3fe7d5aec86ff438ca3a0259c6d48c4dfb4f83cda82b4a2d2d6a65",
   "size": 1858242,

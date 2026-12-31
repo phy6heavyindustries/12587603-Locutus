@@ -37,7 +37,7 @@
    "Non-x86 ELF/PE/Mach-O/raw instructions are decoded by the embedded SLEIGH engine (the decompiler's engine: ARM/AArch64/MIPS/RISC-V/PowerPC/68000/Sparc/SuperH/Xtensa/AVR/8051/6502); instruction text and lengths are the engine's decoding of file bytes, not a runtime trace, and unsupported encodings are named by the engine rather than guessed."
   ],
   "mapped_file_offset": 0,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\fixtures\\cpu32_tbl_misdecode.bin",
+  "path": "campaign\\work\\fixtures\\cpu32_tbl_misdecode.bin",
   "provider": "native",
   "section": ".text",
   "start_rva": null,
@@ -82,7 +82,7 @@
    "Non-x86 ELF/PE/Mach-O/raw instructions are decoded by the embedded SLEIGH engine (the decompiler's engine: ARM/AArch64/MIPS/RISC-V/PowerPC/68000/Sparc/SuperH/Xtensa/AVR/8051/6502); instruction text and lengths are the engine's decoding of file bytes, not a runtime trace, and unsupported encodings are named by the engine rather than guessed."
   ],
   "mapped_file_offset": 0,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\fixtures\\cpu32_tbl_error.bin",
+  "path": "campaign\\work\\fixtures\\cpu32_tbl_error.bin",
   "provider": "native",
   "section": ".text",
   "start_rva": null,

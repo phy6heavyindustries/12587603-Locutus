@@ -111,7 +111,7 @@
       }
     },
     {
-      "detail": "symbols: execution failed: \\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin: unsupported format: symbol recovery supports PE and ELF64 x86-64 images; this is an unrecognised container (magic 0x4004000000ceff00)",
+      "detail": "symbols: execution failed: \\\\?\\binaries\\12587603-2004-Corvette-M6.bin: unsupported format: symbol recovery supports PE and ELF64 x86-64 images; this is an unrecognised container (magic 0x4004000000ceff00)",
       "field": "symbols",
       "source": "symbols",
       "status": "refused",
@@ -177,7 +177,7 @@
     },
     {
       "field": "symbols",
-      "reason": "symbols: execution failed: \\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin: unsupported format: symbol recovery supports PE and ELF64 x86-64 images; this is an unrecognised container (magic 0x4004000000ceff00)"
+      "reason": "symbols: execution failed: \\\\?\\binaries\\12587603-2004-Corvette-M6.bin: unsupported format: symbol recovery supports PE and ELF64 x86-64 images; this is an unrecognised container (magic 0x4004000000ceff00)"
     },
     {
       "field": "fast_decomp",

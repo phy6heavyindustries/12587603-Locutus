@@ -414,7 +414,7 @@
       ],
       "policy": "inventory-path-v1",
       "seeded": 1407,
-      "source": "inventory_path F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\traces\\wrap-symtab-function_scan.json"
+      "source": "inventory_path campaign\\traces\\wrap-symtab-function_scan.json"
     },
     "language": "68000:BE:32:CPU32:default",
     "mode": "inprocess",
@@ -1230,13 +1230,13 @@
     "The function inventory is selected by `LOCUTUS_DECOMPILE_INVENTORY`: default `analysis` (our scan), `loader` (loader symbols, PE exports and entry point) or `pdb` (sidecar-PDB named functions, no full-image scan). A function missing from the selected inventory cannot be decompiled by name; headerless blobs and custom-section code will under-perform Java Ghidra's full auto-analysis.",
     "Non-returning call detection is limited to hardcoded Ghidra/Itanium lists, references come from one linear p-code constant-propagation pass (no indirect targets, nothing through memory), strings are NUL-terminated UTF-8 in data sections only, and pseudocode is order-dependent: earlier decompiles change later output on the same target.",
     "The decompile runs under a wall-clock budget (`max_wall_seconds`, default 120, 0 disables it), enforced inside the engine at its analysis loop heads: an analysis that would run past the budget is STOPPED and refused by name (`analysis-budget-exhausted`, with the item's error_message or the call's error carrying elapsed and budget), never hung. `elapsed_ms` is the measured per-call wall clock this budget accounts against (equal to `duration_ms`, carried under the budget's own name).",
-    "inventory-seeded decompile: 1407 start(s) seeded from inventory_path F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\traces\\wrap-symtab-function_scan.json (policy inventory-path-v1);                  no full analysis inventory scan ran, so only the seeded addresses/names resolve",
+    "inventory-seeded decompile: 1407 start(s) seeded from inventory_path campaign\\traces\\wrap-symtab-function_scan.json (policy inventory-path-v1);                  no full analysis inventory scan ran, so only the seeded addresses/names resolve",
     "2 signature(s) rendered under the engine's own inference (type_source `engine-native`): the decompile pass's post-analysis prototype (ActionInferTypes propagation + call-model parameter assignment, storage classes included), never the sidecar's word and never the call-site counts — the honest engine guess the pseudocode header already showed, now named",
     "flat raw image: bytes are wrapped as a minimal ELF32 BE M68k adapter with EF_M68K_CPU32 (68000:BE:32:CPU32) so the engine loads the CPU32 SLEIGH spec; selectors and inventory starts are virtual addresses (base_address + file offset), and cache_id/worker_sha256 refer to the adapter image rather than the raw file"
   ],
   "not_attempted": 0,
   "not_found": 0,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "path": "binaries\\12587603-2004-Corvette-M6.bin",
   "provider": "ghidra-rust",
   "raw_image": {
     "arch": "m68k-cpu32",

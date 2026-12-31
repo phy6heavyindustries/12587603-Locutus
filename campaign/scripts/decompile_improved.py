@@ -11,7 +11,7 @@ from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LOC = os.environ.get("LOCUTUS_BIN",
-                     "I:/phy6-code/locutus-wt-campaign/target/debug/locutus.exe")
+                     "../locutus-wt-campaign/target/debug/locutus.exe")
 BIN = "binaries/12587603-2004-Corvette-M6.bin"
 INV = "campaign/traces/wrap-symtab-function_scan.json"
 SYMS = "campaign/work/ida-symbol-map-full.json"

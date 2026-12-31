@@ -32,6 +32,6 @@
     "Carving locates candidate embedded files by signature. A hit is a candidate, not a verified extraction: offsets can coincide with compressed data, and nothing validates that the carved bytes form a working file."
   ],
   "no_signatures_found": true,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "path": "binaries\\12587603-2004-Corvette-M6.bin",
   "provider": "binwalk"
 }

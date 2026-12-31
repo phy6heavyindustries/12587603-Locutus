@@ -66,7 +66,7 @@
   "nothing_opened": false,
   "overlap_rule": "Regions never overlap. Candidates are ordered by start offset, then — at an equal start — by container specificity, then by longer declared length. A candidate whose bytes an earlier accepted region already claims is dropped and recorded in `overlaps` with the region that won and that rule as its `resolution`; it is never merged and never silently discarded.",
   "overlaps": [],
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "path": "binaries\\12587603-2004-Corvette-M6.bin",
   "provider": "native",
   "regions": [
     {

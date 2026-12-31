@@ -19,7 +19,7 @@ from collections import Counter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LOC = os.environ.get("LOCUTUS_BIN",
-                     "I:/phy6-code/locutus-wt-campaign/target/debug/locutus.exe")
+                     "../locutus-wt-campaign/target/debug/locutus.exe")
 BIN_REL = "binaries/12587603-2004-Corvette-M6.bin"
 BIN_LEN = os.path.getsize(os.path.join(ROOT, BIN_REL))
 

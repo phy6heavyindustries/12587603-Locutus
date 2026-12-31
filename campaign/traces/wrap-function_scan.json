@@ -53,7 +53,7 @@
     "A `.pdata` entry whose unwind info carries UNW_FLAG_CHAININFO is a fragment of the function its chain names (a hot/cold split or funclet), not a new function: it is reported under `fragments` with its parent and is excluded from the start list and the counts. A chain that names no table begin is refused by name in `guards`, never guessed at, and `.pdata` unwind streams that cannot be read are counted in `unwind_unreadable`.",
     "Only PE (x86/x64) and ELF (ELF64 x86-64, ELF32 MIPS, ELF32 ARM little-endian) images are scanned; other formats and architectures are refused, not guessed at. On ELF the starts come from the symbol tables, the image's own tables (entry, PLT, init/fini, relocations), descent over decoded call targets and — on ELF64 — the `.eh_frame` FDEs; no prologue heuristic runs on ELF (v1)."
   ],
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\wrapped-m68k.elf",
+  "path": "campaign\\work\\wrapped-m68k.elf",
   "provider": "native",
   "ranges": [
     {

@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # L2 Campaign 12587603 — exact repro commands for every stage.
-# Run from the campaign repo root: F:/phy6-code/ecu/12587603-Locutus
+# Run from the campaign repo root
 #
 # LOCUTUS is the campaign's own detached-worktree build:
 #   commit 62e9bb8c4e10f95467d16d0f85286fe006f9ae1d
 #   exe sha256 59606dfc1bd434d78be82662e0138c48841bbec5a42d10b9a5297a2d7780c070
 set -u
-LOCUTUS=${LOCUTUS:-I:/phy6-code/locutus-wt-campaign/target/debug/locutus.exe}
+LOCUTUS=${LOCUTUS:-../locutus-wt-campaign/target/debug/locutus.exe}
 BIN=binaries/12587603-2004-Corvette-M6.bin
 T=campaign/traces
 mkdir -p "$T" campaign/work

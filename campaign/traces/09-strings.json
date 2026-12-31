@@ -24,7 +24,7 @@
     "Default encoding is printable ASCII only. Opt-in wide modes add UTF-16LE/BE and UTF-32LE/BE Unicode-printable runs (surrogate pairs supported); min_length counts characters and offset is the byte offset. Wide scanning tries all byte alignments and resolves overlapping candidates by ASCII/character score, suppressing raw-ASCII-byte runs that would look like wide CJK text, so a wide string can be reported once at one alignment and adjacent wide runs without non-printable separators can merge or be dropped."
   ],
   "min_length": 4,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "path": "binaries\\12587603-2004-Corvette-M6.bin",
   "provider": "fileprobe",
   "size": 1048576,
   "strings": [

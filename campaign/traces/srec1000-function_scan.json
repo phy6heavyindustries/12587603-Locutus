@@ -95,7 +95,7 @@
     "segmented firmware image: each mapped segment is swept as its own PE-backed range at its absolute address; gaps are never read, IHEX/SREC carry no machine metadata so the arch choice is an assumption, and function/name/import evidence from a synthetic container is limited to what the segment bytes decode to"
   ],
   "mapped_bytes": 1048576,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\image-base1000.srec",
+  "path": "campaign\\work\\image-base1000.srec",
   "provider": "native",
   "ranges": [
     {

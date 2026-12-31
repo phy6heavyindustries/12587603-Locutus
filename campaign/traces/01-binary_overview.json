@@ -22,7 +22,7 @@
   ],
   "magic_hex": "00ffce00000004400000055c0000055c",
   "note": "structured parse unavailable: unsupported format: unrecognised container: an unrecognised container (magic 0x4004000000ceff00)",
-  "path": "\\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "path": "\\\\?\\binaries\\12587603-2004-Corvette-M6.bin",
   "provider": "magic-fallback",
   "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
   "size": 1048576,

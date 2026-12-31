@@ -1,20 +1,20 @@
-binwalk  [unproven: found binwalk at C:\Users\user\bin\binwalk.exe; not exercised in this process]
+binwalk  [unproven: found binwalk at binwalk.exe; not exercised in this process]
   capabilities: firmware_carve
   serves: firmware_carve
-fast-decomp  [missing_dependency: `fast-decomp` not found. Searched PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs]
+fast-decomp  [missing_dependency: `fast-decomp` not found. Searched PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs]
   capabilities: fast_decomp
-file  [unproven: found file at C:\Users\user\AppData\Local\hermes\tools\git-2.56.1+1-win32-x64\usr\bin\file.exe; not exercised in this process]
+file  [unproven: found file at ~\AppData\Local\hermes\tools\git-2.56.1+1-win32-x64\usr\bin\file.exe; not exercised in this process]
   capabilities: file_identify
   serves: file_identify
 fileprobe  [ready]
   capabilities: string_extraction
   serves: string_extraction
-ghidra-rust  [missing_dependency: `rea-ghidra-rust-worker` not found. Searched PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs (JVM-free Ghidra decompiler worker; see docs/design/ghidra-native-decompiler-study.md for how to obtain it)]
+ghidra-rust  [missing_dependency: `rea-ghidra-rust-worker` not found. Searched PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs (JVM-free Ghidra decompiler worker; see docs/design/ghidra-native-decompiler-study.md for how to obtain it)]
   capabilities: decompile
 ghidra-rust-inprocess  [ready]
   capabilities: decompile
   serves: decompile
-innoextract  [missing_dependency: `innoextract` not found. Searched PATH and: C:\Program Files, C:\Program Files (x86), C:\Users\user\AppData\Local\Programs]
+innoextract  [missing_dependency: `innoextract` not found. Searched PATH and: Program Files, Program Files (x86), ~\AppData\Local\Programs]
   capabilities: installer_extract
 native  [ready]
   capabilities: binary_overview, pe_resources, disassemble, function_scan, call_graph, integrity, image_delta, ota_surface, entropy, audit, vuln_scan, web_bundle_analyze, browser_capture, member_extract, build_info, js_scan, xref_scan, bait_api_census, ioc_scan, contact_capture, symbols, sig_build, sig_match, android_inspect, android_decode, patch_bytes, android_behavior, native_api, decompile_bulk, api_hash_resolve, cipher_probe, key_descriptor_scan, il2cpp_metadata, obfuscation_decode, stack_string_scan, xor_recovery_probe, encoded_blob_scan, qt_translation_catalog, brain, runtime_trace, emulate, decrypt_strings, jeb_client, reconstruction_verification, evm_inspect, unknown_tracking, evidence_bundle, annotate, secret_scan, managed_decompile, firmware_inspect, esp_image, avb_vbmeta, image_unpack, registry_join, defense_pack, evidence_seal, qlog_join, capture_join, contact_network, dyn_probe, crash_join, process_capture, osv_correlate, adb_census, upgrade_scan, sarif_export, ghidra_project_export

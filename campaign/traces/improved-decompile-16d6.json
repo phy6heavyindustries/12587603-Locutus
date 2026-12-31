@@ -70,7 +70,7 @@
   ],
   "not_attempted": 0,
   "not_found": 0,
-  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "path": "binaries\\12587603-2004-Corvette-M6.bin",
   "provider": "ghidra-rust",
   "raw_image": {
     "arch": "m68k-cpu32",

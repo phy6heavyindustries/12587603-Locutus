@@ -12,5 +12,10 @@ CheckPoints
 # Binaries (stock firmware in binaries/)
 binaries/*.bin
 
+# Campaign working artifacts: target-derived adapters/SRECs, generated JSON and
+# tool caches. Regenerable from campaign/scripts/ — never commit these.
+campaign/work/
+.locutus/
+
 # Hermes Agent working files
 .hermes/

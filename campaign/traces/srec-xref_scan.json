@@ -1,0 +1,7980 @@
+{
+  "analysed_bytes": 22446,
+  "count": 877,
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "count_assert": true,
+    "populations": {
+      "address_space_bytes": {
+        "elements_considered": 1048576,
+        "elements_proved": 22446,
+        "elements_skipped": 1026130,
+        "skipped_by_reason": {
+          "xref-unwalked-mapped-remainder": 1026130
+        }
+      }
+    }
+  },
+  "gap_bytes": 0,
+  "guards": [
+    "segmented map decoded as x86-64; IHEX/SREC carry no machine metadata, so the caller's arch choice is an assumption, not a fact from the image",
+    "segment segment-0@0x0: 4096 consecutive undecodable bytes at VA 0x57ae; the sweep abandoned the remaining 1026130 bytes of the segment rather than byte-walk a data region — the result is truncated"
+  ],
+  "image_base": 0,
+  "limitations": [
+    "Segmented firmware images carry no machine metadata: mapped bytes are decoded as x86-64 by default (or x86-32 when the caller passes arch=\"x86-32\"); 68HC11/ARM/MIPS and other architectures are not decoded and must not be inferred from this result.",
+    "Each mapped segment is swept independently and execution never crosses a gap. An absolute or rip-relative target is resolved only when it lands inside a mapped segment; gap bytes are reported as image-gap in coverage, never analysed as zeros.",
+    "No symbols, imports, section attributes or preferred image base exist in a segmented image: function and import are always null, image_base is 0, and target_section is a synthetic segment label (segment-INDEX@START).",
+    "This is a linear sweep, not flow analysis: data embedded in a mapped segment decodes as pseudo-code and references inside it are reported as the bytes say. Indirect references through registers, jump tables and vtables are never resolved."
+  ],
+  "mapped_bytes": 1048576,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\image-entry440.srec",
+  "provider": "native",
+  "segmented_image": {
+    "address_span": {
+      "end": 1048576,
+      "span_bytes": 1048576,
+      "start": 0
+    },
+    "base_address": null,
+    "checksum_errors": [],
+    "checksum_valid": true,
+    "entry_address": 1088,
+    "format": "srec",
+    "gap_bytes": 0,
+    "gap_count": 0,
+    "gaps": [],
+    "mapped_bytes": 1048576,
+    "overlaps_identical": [],
+    "raw_length": 3145756,
+    "segment_count": 1,
+    "segments": [
+      {
+        "end": 1048576,
+        "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+        "size": 1048576,
+        "start": 0,
+        "start_hex": "0x0"
+      }
+    ],
+    "sha256_logical_map": "e2a884cacaae0aeff9790552b1f63956a0f313a38e11b80c49dcae7fec9a0d8c",
+    "sha256_raw": "1f26282171f6b1d36082acc13e096d140ad0bf7d0629be8d2c8922be5e4eb76f",
+    "srec_count_records": [],
+    "srec_header": null
+  },
+  "totals": {
+    "abandoned_bytes": 1026130,
+    "abandoned_ranges": 1,
+    "call": 9,
+    "call_targets_at_function_starts": 0,
+    "cap_reached": false,
+    "cap_stop_unswept_bytes": 0,
+    "data_abs": 584,
+    "data_rip": 2,
+    "import_refs": 0,
+    "instructions_decoded": 6272,
+    "invalid_stops": 5185,
+    "jump": 282,
+    "out_of_section_targets": 61,
+    "swept_bytes": 22446,
+    "total": 877,
+    "unbacked_ranges": 0,
+    "unswept_bytes": 1026130
+  },
+  "truncated": true,
+  "xrefs": [
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1039,
+      "target": 1041,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000411h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1046,
+      "target": 950,
+      "target_section": "segment-0@0x0",
+      "text": "js short 00000000000003B6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1097,
+      "target": 192,
+      "target_section": "segment-0@0x0",
+      "text": "xor byte [rcx],0C0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1101,
+      "target": 32,
+      "target_section": "segment-0@0x0",
+      "text": "add al,20h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1103,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1123,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1133,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1149,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "sar bl,40h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1155,
+      "target": 192,
+      "target_section": "segment-0@0x0",
+      "text": "xor byte [rcx],0C0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1159,
+      "target": 192,
+      "target_section": "segment-0@0x0",
+      "text": "xor byte [rcx],0C0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1163,
+      "target": 124,
+      "target_section": "segment-0@0x0",
+      "text": "shl byte [rax],7Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1170,
+      "target": 1053,
+      "target_section": "segment-0@0x0",
+      "text": "jnp short 000000000000041Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1175,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1211,
+      "target": 1100,
+      "target_section": "segment-0@0x0",
+      "text": "js short 000000000000044Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1234,
+      "target": 1237,
+      "target_section": "segment-0@0x0",
+      "text": "cs jl short 00000000000004D5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1267,
+      "target": 1269,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000004F5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1271,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "mov dh,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1274,
+      "target": 1316,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 0000000000000524h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 1279,
+      "target": 16838102,
+      "target_section": null,
+      "text": "call 000000000100EDD6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1311,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rax],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1334,
+      "target": 1256,
+      "target_section": "segment-0@0x0",
+      "text": "loope 00000000000004E8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1393,
+      "target": 1436,
+      "target_section": "segment-0@0x0",
+      "text": "bnd jb short 000000000000059Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1404,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "add al,40h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1418,
+      "target": 44,
+      "target_section": "segment-0@0x0",
+      "text": "add al,2Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1422,
+      "target": 1501,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 00000000000005DDh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1428,
+      "target": 1431,
+      "target_section": "segment-0@0x0",
+      "text": "jae short 0000000000000597h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1431,
+      "target": 1440,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 00000000000005A0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1452,
+      "target": 1455,
+      "target_section": "segment-0@0x0",
+      "text": "jae short 00000000000005AFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1455,
+      "target": 1464,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 00000000000005B8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1468,
+      "target": 24,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,18h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1480,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "out 0FFh,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1490,
+      "target": 86,
+      "target_section": "segment-0@0x0",
+      "text": "mov dh,56h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1502,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "out 0FFh,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1512,
+      "target": 118,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,76h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1520,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "out 0FFh,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1530,
+      "target": 92,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,5Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1538,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "out 0FFh,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1548,
+      "target": 158,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,9Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1553,
+      "target": 1562,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 000000000000061Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1566,
+      "target": 184,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,0B8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1571,
+      "target": 1580,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 000000000000062Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1584,
+      "target": 210,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,0D2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1589,
+      "target": 1598,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 000000000000063Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1602,
+      "target": 248,
+      "target_section": "segment-0@0x0",
+      "text": "mov dh,0F8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1613,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "in al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1629,
+      "target": 1566,
+      "target_section": "segment-0@0x0",
+      "text": "js short 000000000000061Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1642,
+      "target": 35,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,23h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1649,
+      "target": 1576,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000628h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1651,
+      "target": 1655,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000000677h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1678,
+      "target": 226,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,0E2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1687,
+      "target": 44,
+      "target_section": "segment-0@0x0",
+      "text": "add al,2Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1690,
+      "target": 1769,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 00000000000006E9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1696,
+      "target": 1699,
+      "target_section": "segment-0@0x0",
+      "text": "jae short 00000000000006A3h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1713,
+      "target": 1715,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 00000000000006B3h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1728,
+      "target": 158,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,9Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1744,
+      "target": 1819,
+      "target_section": "segment-0@0x0",
+      "text": "jae short 000000000000071Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1747,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "out 40h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1754,
+      "target": 3179,
+      "target_section": "segment-0@0x0",
+      "text": "mov esi,0C6Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1819,
+      "target": 1828,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000724h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1837,
+      "target": 1846,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000736h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1854,
+      "target": 1857,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000741h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1885,
+      "target": 1894,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000766h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1890,
+      "target": 190,
+      "target_section": "segment-0@0x0",
+      "text": "test byte [rsi],0BEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1893,
+      "target": 1965,
+      "target_section": "segment-0@0x0",
+      "text": "je short 00000000000007ADh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1901,
+      "target": 1910,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000776h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1906,
+      "target": 190,
+      "target_section": "segment-0@0x0",
+      "text": "test byte [rsi],0BEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1909,
+      "target": 1981,
+      "target_section": "segment-0@0x0",
+      "text": "je short 00000000000007BDh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1917,
+      "target": 1926,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000786h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1966,
+      "target": 223,
+      "target_section": "segment-0@0x0",
+      "text": "test byte [rsi+rax*2],0DFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 1972,
+      "target": 2053,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000000805h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 1996,
+      "target": 223,
+      "target_section": "segment-0@0x0",
+      "text": "test byte [rsi+rax*2],0DFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2002,
+      "target": 2069,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000000815h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2007,
+      "target": 2016,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 00000000000007E0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2011,
+      "target": 13,
+      "target_section": "segment-0@0x0",
+      "text": "sal dh,0Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2021,
+      "target": 2030,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 00000000000007EEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2026,
+      "target": 49,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rax],31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2034,
+      "target": 114,
+      "target_section": "segment-0@0x0",
+      "text": "test byte [rax],72h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2054,
+      "target": 20,
+      "target_section": "segment-0@0x0",
+      "text": "or al,14h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2056,
+      "target": 2086,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000000826h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2068,
+      "target": 128,
+      "target_section": "segment-0@0x0",
+      "text": "out 80h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2080,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "or al,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2107,
+      "target": 47438,
+      "target_section": "segment-0@0x0",
+      "text": "mov eax,0B94Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2126,
+      "target": 2207,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 000000000000089Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2135,
+      "target": 2144,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000860h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2140,
+      "target": 2078,
+      "target_section": "segment-0@0x0",
+      "text": "jrcxz 000000000000081Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2146,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2193,
+      "target": 103,
+      "target_section": "segment-0@0x0",
+      "text": "push 67h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2200,
+      "target": 2205,
+      "target_section": "segment-0@0x0",
+      "text": "je short 000000000000089Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2204,
+      "target": 2207,
+      "target_section": "segment-0@0x0",
+      "text": "je short 000000000000089Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2217,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "shr byte [rsi],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2263,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "and al,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2321,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2374,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "or al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2382,
+      "target": 103,
+      "target_section": "segment-0@0x0",
+      "text": "add al,67h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2419,
+      "target": 2421,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000975h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2431,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2498,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "or al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2514,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "or al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2528,
+      "target": 2532,
+      "target_section": "segment-0@0x0",
+      "text": "je short 00000000000009E4h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2544,
+      "target": 68700,
+      "target_section": "segment-0@0x0",
+      "text": "mov esi,10C5Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2570,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "or al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2623,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2645,
+      "target": 2654,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000A5Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2681,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2727,
+      "target": 2736,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000AB0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2732,
+      "target": 2670,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000000A6Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2744,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "or al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2763,
+      "target": 28226,
+      "target_section": "segment-0@0x0",
+      "text": "ret 6E42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2768,
+      "target": 2775,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 0000000000000AD7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2813,
+      "target": 56,
+      "target_section": "segment-0@0x0",
+      "text": "adc dword [rsi],38h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2830,
+      "target": 56,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,38h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2839,
+      "target": 22,
+      "target_section": "segment-0@0x0",
+      "text": "add dword [rdx-7Dh],16h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2857,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2874,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "shr byte [rsi-1],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2901,
+      "target": 74,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,4Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2903,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rsi-47h],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2923,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "sar byte [rsi+400268h],0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2959,
+      "target": 2961,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000B91h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 2961,
+      "target": 2962,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 0000000000000B92h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 2979,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3001,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3038,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "or al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3046,
+      "target": 103,
+      "target_section": "segment-0@0x0",
+      "text": "add al,67h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3049,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3090,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3093,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3125,
+      "target": 3127,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000C37h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3127,
+      "target": 3128,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 0000000000000C38h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3129,
+      "target": 3138,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000C42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3186,
+      "target": 26209,
+      "target_section": "segment-0@0x0",
+      "text": "mov esi,6661h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3192,
+      "target": 46,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,2Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3199,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "out 45h,al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3204,
+      "target": 82,
+      "target_section": "segment-0@0x0",
+      "text": "and al,52h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3225,
+      "target": 3161,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000C59h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3235,
+      "target": 3237,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000CA5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3237,
+      "target": 3238,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000000CA6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3245,
+      "target": 3253,
+      "target_section": "segment-0@0x0",
+      "text": "bnd jo short 0000000000000CB5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3251,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "test al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3267,
+      "target": 3286,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000000CD6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3272,
+      "target": 24689,
+      "target_section": "segment-0@0x0",
+      "text": "mov esi,6071h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3278,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "or al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3282,
+      "target": 29,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,1Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3285,
+      "target": 3221,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000C95h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3301,
+      "target": 3303,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000CE7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3316,
+      "target": 29,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,1Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3319,
+      "target": 3255,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000CB7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3335,
+      "target": 3337,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000D09h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3340,
+      "target": 3343,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 0000000000000D0Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3342,
+      "target": 56,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,38h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3360,
+      "target": 3369,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000D29h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3377,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "or al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3383,
+      "target": 29,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,1Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3385,
+      "target": 3321,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000CF9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3401,
+      "target": 3403,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000D4Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3403,
+      "target": 3404,
+      "target_section": "segment-0@0x0",
+      "text": "je short 0000000000000D4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3415,
+      "target": 3424,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000D60h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3436,
+      "target": 3503,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000000DAFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3441,
+      "target": 3450,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000000D7Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3471,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3492,
+      "target": 3497,
+      "target_section": "segment-0@0x0",
+      "text": "je short 0000000000000DA9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3494,
+      "target": 180,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rdx],0B4h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3517,
+      "target": 16,
+      "target_section": "segment-0@0x0",
+      "text": "or al,10h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3567,
+      "target": 246,
+      "target_section": "segment-0@0x0",
+      "text": "add al,0F6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3586,
+      "target": 3589,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000000E05h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3605,
+      "target": 120,
+      "target_section": "segment-0@0x0",
+      "text": "and byte [rax],78h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3608,
+      "target": 218,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,0DAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3626,
+      "target": 3629,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000000E2Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3634,
+      "target": 74,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,4Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3638,
+      "target": 121,
+      "target_section": "segment-0@0x0",
+      "text": "mov dh,79h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3644,
+      "target": 112,
+      "target_section": "segment-0@0x0",
+      "text": "add al,70h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3650,
+      "target": 121,
+      "target_section": "segment-0@0x0",
+      "text": "mov dh,79h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3656,
+      "target": 112,
+      "target_section": "segment-0@0x0",
+      "text": "add al,70h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3666,
+      "target": 224,
+      "target_section": "segment-0@0x0",
+      "text": "out 0E0h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3702,
+      "target": 3736,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000E98h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3718,
+      "target": 3754,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000EAAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3734,
+      "target": 3772,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000EBCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3750,
+      "target": 3790,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000ECEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3769,
+      "target": 3837,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000000EFDh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3793,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3809,
+      "target": 47438,
+      "target_section": "segment-0@0x0",
+      "text": "cmp eax,0B94Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3826,
+      "target": 3876,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000000F24h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3834,
+      "target": 3768,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000000EB8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3836,
+      "target": 3762,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000000EB2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3852,
+      "target": 3808,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000000EE0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3856,
+      "target": 3852,
+      "target_section": "segment-0@0x0",
+      "text": "loope 0000000000000F0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3868,
+      "target": 224,
+      "target_section": "segment-0@0x0",
+      "text": "out 0E0h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3871,
+      "target": 56,
+      "target_section": "segment-0@0x0",
+      "text": "sal byte [rdx],38h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3874,
+      "target": 162,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,0A2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3876,
+      "target": 65,
+      "target_section": "segment-0@0x0",
+      "text": "or al,41h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3880,
+      "target": 128,
+      "target_section": "segment-0@0x0",
+      "text": "add al,80h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3882,
+      "target": 34,
+      "target_section": "segment-0@0x0",
+      "text": "add al,22h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3888,
+      "target": 65,
+      "target_section": "segment-0@0x0",
+      "text": "or al,41h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3901,
+      "target": 589824,
+      "target_section": "segment-0@0x0",
+      "text": "add dword [rcx+rax*4],90000h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3909,
+      "target": 50,
+      "target_section": "segment-0@0x0",
+      "text": "add al,32h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3911,
+      "target": 27,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,1Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3915,
+      "target": 3835,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000EFBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3924,
+      "target": 3894,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000000F36h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3926,
+      "target": 3962,
+      "target_section": "segment-0@0x0",
+      "text": "je short 0000000000000F7Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3944,
+      "target": 3880,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000000F28h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3954,
+      "target": 110,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,6Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3956,
+      "target": 127,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,7Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3961,
+      "target": 3885,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000000F2Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3970,
+      "target": 112,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,70h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 3974,
+      "target": 110,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,6Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3976,
+      "target": 3900,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000000F3Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 3982,
+      "target": 3985,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000000F91h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4019,
+      "target": 4021,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 0000000000000FB5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4036,
+      "target": 34,
+      "target_section": "segment-0@0x0",
+      "text": "out 22h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4042,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4056,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "or al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4076,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4084,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "or al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4104,
+      "target": 4172,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 000000000000104Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4136,
+      "target": 4090,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000000FFAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4184,
+      "target": 4136,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001028h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4196,
+      "target": 4192,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001060h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4213,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "or al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4220,
+      "target": 24634,
+      "target_section": "segment-0@0x0",
+      "text": "mov edi,603Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4226,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "or al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4243,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "or al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4250,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "or al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4290,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "or al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4315,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "or al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4320,
+      "target": 74,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,4Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4341,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "and al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4352,
+      "target": 60,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,3Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4360,
+      "target": 4394,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 000000000000112Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4362,
+      "target": 4390,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001126h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4384,
+      "target": 4459,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 000000000000116Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4387,
+      "target": 34,
+      "target_section": "segment-0@0x0",
+      "text": "out 22h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4395,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "and al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4398,
+      "target": 4410,
+      "target_section": "segment-0@0x0",
+      "text": "loop 000000000000113Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4432,
+      "target": 60,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,3Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4450,
+      "target": 70,
+      "target_section": "segment-0@0x0",
+      "text": "or al,46h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4460,
+      "target": 70,
+      "target_section": "segment-0@0x0",
+      "text": "or al,46h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4468,
+      "target": 112,
+      "target_section": "segment-0@0x0",
+      "text": "and al,70h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4479,
+      "target": 4577,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 00000000000011E1h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4485,
+      "target": 4604,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 00000000000011FCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4493,
+      "target": 16,
+      "target_section": "segment-0@0x0",
+      "text": "and byte [rax+1Ch],10h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4519,
+      "target": 16,
+      "target_section": "segment-0@0x0",
+      "text": "add al,10h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4534,
+      "target": 4654,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 000000000000122Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4538,
+      "target": 4542,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011BEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4540,
+      "target": 4662,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001236h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4543,
+      "target": 4548,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011C4h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4546,
+      "target": 4670,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 000000000000123Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4549,
+      "target": 4554,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011CAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4552,
+      "target": 4678,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001246h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4555,
+      "target": 4560,
+      "target_section": "segment-0@0x0",
+      "text": "ds jb short 00000000000011D0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4564,
+      "target": 4568,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011D8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4572,
+      "target": 4576,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011E0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4580,
+      "target": 4584,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011E8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4588,
+      "target": 4592,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011F0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4596,
+      "target": 4600,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000011F8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4604,
+      "target": 4608,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 0000000000001200h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4612,
+      "target": 4616,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 0000000000001208h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4628,
+      "target": 4685,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 000000000000124Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4638,
+      "target": 4652,
+      "target_section": "segment-0@0x0",
+      "text": "loop 000000000000122Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4673,
+      "target": 82,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,52h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4691,
+      "target": 117,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rax+rax+4Eh],75h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4703,
+      "target": 4705,
+      "target_section": "segment-0@0x0",
+      "text": "jle short 0000000000001261h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4914,
+      "target": 80,
+      "target_section": "segment-0@0x0",
+      "text": "mov edi,50h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4930,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "mov edi,40h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4942,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "mov edi,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4979,
+      "target": 49,
+      "target_section": "segment-0@0x0",
+      "text": "in al,31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 4988,
+      "target": 82,
+      "target_section": "segment-0@0x0",
+      "text": "add al,52h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 4991,
+      "target": 4928,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000001340h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5019,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5095,
+      "target": 5091,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 00000000000013E3h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5101,
+      "target": 5097,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000013E9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5107,
+      "target": 5103,
+      "target_section": "segment-0@0x0",
+      "text": "je short 00000000000013EFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5113,
+      "target": 5109,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 00000000000013F5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5119,
+      "target": 5115,
+      "target_section": "segment-0@0x0",
+      "text": "js short 00000000000013FBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5125,
+      "target": 5121,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 0000000000001401h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5131,
+      "target": 5127,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000001407h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5137,
+      "target": 5133,
+      "target_section": "segment-0@0x0",
+      "text": "jle short 000000000000140Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5143,
+      "target": 92,
+      "target_section": "segment-0@0x0",
+      "text": "cmp dl,5Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5187,
+      "target": 49,
+      "target_section": "segment-0@0x0",
+      "text": "push 31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5205,
+      "target": 5256,
+      "target_section": "segment-0@0x0",
+      "text": "je short 0000000000001488h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5211,
+      "target": 5262,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 000000000000148Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5217,
+      "target": 5268,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001494h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5223,
+      "target": 5291,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000014ABh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5234,
+      "target": 87,
+      "target_section": "segment-0@0x0",
+      "text": "and byte [rdx],57h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5267,
+      "target": 5318,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000014C6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5275,
+      "target": 74,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,4Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5301,
+      "target": 251,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,0FBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5341,
+      "target": 132,
+      "target_section": "segment-0@0x0",
+      "text": "sar bl,84h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5389,
+      "target": 49,
+      "target_section": "segment-0@0x0",
+      "text": "enter 0C4FAh,31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5389,
+      "target": 50426,
+      "target_section": "segment-0@0x0",
+      "text": "enter 0C4FAh,31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5445,
+      "target": 252,
+      "target_section": "segment-0@0x0",
+      "text": "test al,0FCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5465,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5469,
+      "target": 252,
+      "target_section": "segment-0@0x0",
+      "text": "mov al,0FCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5472,
+      "target": 57,
+      "target_section": "segment-0@0x0",
+      "text": "or al,39h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5489,
+      "target": 16,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,10h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5526,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5536,
+      "target": 110,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,6Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5545,
+      "target": 5489,
+      "target_section": "segment-0@0x0",
+      "text": "jge short 0000000000001571h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5558,
+      "target": 112,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,70h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5568,
+      "target": 113,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,71h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5578,
+      "target": 114,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,72h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5588,
+      "target": 115,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,73h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5598,
+      "target": 116,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,74h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5608,
+      "target": 117,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,75h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5618,
+      "target": 118,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,76h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5628,
+      "target": 119,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,77h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5638,
+      "target": 120,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,78h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5648,
+      "target": 121,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,79h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5658,
+      "target": 122,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,7Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5694,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rsi],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5696,
+      "target": 5695,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 000000000000163Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5720,
+      "target": 5709,
+      "target_section": "segment-0@0x0",
+      "text": "jrcxz 000000000000164Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5722,
+      "target": 5732,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001664h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 5757,
+      "target": 18446744072434431834,
+      "target_section": null,
+      "text": "call 0FFFFFFFFB3FF375Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5762,
+      "target": 5701,
+      "target_section": "segment-0@0x0",
+      "text": "jnp short 0000000000001645h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5764,
+      "target": 8,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rax],8"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5782,
+      "target": 5896,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000001708h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5788,
+      "target": 8,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rax],8"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5801,
+      "target": 5675,
+      "target_section": "segment-0@0x0",
+      "text": "jg short 000000000000162Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5803,
+      "target": 518,
+      "target_section": "segment-0@0x0",
+      "text": "add eax,206h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5844,
+      "target": 5942,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001736h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5849,
+      "target": 209,
+      "target_section": "segment-0@0x0",
+      "text": "mov r10b,0D1h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 5880,
+      "target": 5955,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001743h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5883,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "out 3,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5888,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "or al,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5905,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5928,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "and al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5940,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "or al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5974,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 5983,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6002,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rax],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6015,
+      "target": 16,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,10h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6020,
+      "target": 5904,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001710h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 6022,
+      "target": 1309030421,
+      "target_section": null,
+      "text": "call 000000004E063815h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6033,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "or al,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6036,
+      "target": 396294,
+      "target_section": "segment-0@0x0",
+      "text": "add [60C06h],dl"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6052,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "or al,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6072,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "or al,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6082,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "and al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6092,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "or al,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6126,
+      "target": 96,
+      "target_section": "segment-0@0x0",
+      "text": "or al,60h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6140,
+      "target": 6181,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001825h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6152,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "or al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6196,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "add al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6211,
+      "target": 102,
+      "target_section": "segment-0@0x0",
+      "text": "sar dword [rdi-403DCE9Eh],66h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6220,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rax],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6224,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rcx],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6241,
+      "target": 108,
+      "target_section": "segment-0@0x0",
+      "text": "sar dword [rdi-403DCE98h],6Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6250,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rdx],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6254,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rbx],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6260,
+      "target": 3096,
+      "target_section": "segment-0@0x0",
+      "text": "add [0C18h],ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6277,
+      "target": 6296,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 0000000000001898h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6280,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rcx+rdx],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6284,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rel 0C3CF2h],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_rip",
+      "source": 6284,
+      "target": 802034,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rel 0C3CF2h],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6301,
+      "target": 120,
+      "target_section": "segment-0@0x0",
+      "text": "sar dword [rdi-403DCE8Ch],78h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6310,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rsi],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6314,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "ror byte [rdi],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6328,
+      "target": 280,
+      "target_section": "segment-0@0x0",
+      "text": "mov edx,118h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6363,
+      "target": 3584,
+      "target_section": "segment-0@0x0",
+      "text": "or eax,0E00h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6411,
+      "target": 2,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,2"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6413,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6415,
+      "target": 4,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,4"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6417,
+      "target": 5,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,5"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6419,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6421,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6423,
+      "target": 8,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,8"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6495,
+      "target": 6504,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000001968h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6500,
+      "target": 6374,
+      "target_section": "segment-0@0x0",
+      "text": "loop 00000000000018E6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6507,
+      "target": 54,
+      "target_section": "segment-0@0x0",
+      "text": "mov al,36h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6518,
+      "target": 6520,
+      "target_section": "segment-0@0x0",
+      "text": "loope 0000000000001978h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6520,
+      "target": 6525,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 000000000000197Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6578,
+      "target": 22,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rdx],16h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6594,
+      "target": 6690,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001A22h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6620,
+      "target": 6620,
+      "target_section": "segment-0@0x0",
+      "text": "loop 00000000000019DCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6623,
+      "target": 61,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,3Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6625,
+      "target": 6627,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000019E3h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6629,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6642,
+      "target": 6642,
+      "target_section": "segment-0@0x0",
+      "text": "loop 00000000000019F2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6648,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6650,
+      "target": 6695,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001A27h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6656,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "or al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6662,
+      "target": 3,
+      "target_section": "segment-0@0x0",
+      "text": "adc byte [rax],3"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6677,
+      "target": 6728,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001A48h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6679,
+      "target": 5,
+      "target_section": "segment-0@0x0",
+      "text": "mov al,5"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6685,
+      "target": 6777,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001A79h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6690,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "or al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6704,
+      "target": 6706,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001A32h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6706,
+      "target": 6747,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 0000000000001A5Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6708,
+      "target": 219,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,0DBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6725,
+      "target": 49,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6740,
+      "target": 6614,
+      "target_section": "segment-0@0x0",
+      "text": "loop 00000000000019D6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6742,
+      "target": 6759,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 0000000000001A67h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6744,
+      "target": 219,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,0DBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6766,
+      "target": 60,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,3Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6778,
+      "target": 6680,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001A18h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6804,
+      "target": 6898,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001AF2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6826,
+      "target": 6770,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001A72h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6832,
+      "target": 6766,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001A6Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6852,
+      "target": 6796,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001A8Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6858,
+      "target": 6792,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001A88h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6876,
+      "target": 6870,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001AD6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6882,
+      "target": 6804,
+      "target_section": "segment-0@0x0",
+      "text": "loope 0000000000001A94h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6884,
+      "target": 6855,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000001AC7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6889,
+      "target": 53474,
+      "target_section": "segment-0@0x0",
+      "text": "ret 0D0E2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6897,
+      "target": 49,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6902,
+      "target": 6954,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001B2Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6908,
+      "target": 6862,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001ACEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6914,
+      "target": 6840,
+      "target_section": "segment-0@0x0",
+      "text": "loope 0000000000001AB8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6916,
+      "target": 6887,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000001AE7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6919,
+      "target": 49,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6924,
+      "target": 6878,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001ADEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6930,
+      "target": 57,
+      "target_section": "segment-0@0x0",
+      "text": "or al,39h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6944,
+      "target": 6898,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001AF2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 6953,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "shl byte [rax+6],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6966,
+      "target": 6922,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001B0Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6988,
+      "target": 6946,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001B22h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6992,
+      "target": 6993,
+      "target_section": "segment-0@0x0",
+      "text": "jg short 0000000000001B51h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 6994,
+      "target": 6984,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001B48h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7012,
+      "target": 7012,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001B64h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7014,
+      "target": 120,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,78h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7016,
+      "target": 6990,
+      "target_section": "segment-0@0x0",
+      "text": "loope 0000000000001B4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7021,
+      "target": 150,
+      "target_section": "segment-0@0x0",
+      "text": "in al,96h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7023,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "or al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7030,
+      "target": 120,
+      "target_section": "segment-0@0x0",
+      "text": "or al,78h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7068,
+      "target": 7135,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001BDFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7073,
+      "target": 7082,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000001BAAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7080,
+      "target": 7028,
+      "target_section": "segment-0@0x0",
+      "text": "loope 0000000000001B74h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7093,
+      "target": 96,
+      "target_section": "segment-0@0x0",
+      "text": "out 60h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7113,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "mov r8b,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7122,
+      "target": 7203,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001C23h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7167,
+      "target": 36,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,24h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7204,
+      "target": 7285,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001C75h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7210,
+      "target": 192,
+      "target_section": "segment-0@0x0",
+      "text": "out 0C0h,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7213,
+      "target": 32,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rdx+1],20h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7223,
+      "target": 7225,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000001C39h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7257,
+      "target": 22,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,16h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7334,
+      "target": 7336,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000001CA8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7343,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7397,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7415,
+      "target": 7450,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001D1Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7471,
+      "target": 33,
+      "target_section": "segment-0@0x0",
+      "text": "mov al,21h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7485,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "shl byte [rcx],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7499,
+      "target": 7550,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000001D7Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7505,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7519,
+      "target": 33,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,21h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7543,
+      "target": 96,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,60h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7553,
+      "target": 33,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,21h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7577,
+      "target": 74,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,4Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7622,
+      "target": 112,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,70h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7656,
+      "target": 7755,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001E4Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7701,
+      "target": 240,
+      "target_section": "segment-0@0x0",
+      "text": "or al,0F0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7706,
+      "target": 240,
+      "target_section": "segment-0@0x0",
+      "text": "or al,0F0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7735,
+      "target": 103,
+      "target_section": "segment-0@0x0",
+      "text": "imul edi,esi,67h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7743,
+      "target": 7757,
+      "target_section": "segment-0@0x0",
+      "text": "jno short 0000000000001E4Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7753,
+      "target": 7829,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000001E95h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7899,
+      "target": 16,
+      "target_section": "segment-0@0x0",
+      "text": "and byte [rbp+1Ch],10h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7906,
+      "target": 139,
+      "target_section": "segment-0@0x0",
+      "text": "in al,8Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7917,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "rcl dword [rcx-35h],0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7925,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "rcl dword [rcx-38h],0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7930,
+      "target": 7945,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001F09h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7933,
+      "target": 7809,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000001E81h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7946,
+      "target": 199,
+      "target_section": "segment-0@0x0",
+      "text": "mov al,0C7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 7948,
+      "target": 7951,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001F0Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7996,
+      "target": 26,
+      "target_section": "segment-0@0x0",
+      "text": "add al,1Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 7998,
+      "target": 57,
+      "target_section": "segment-0@0x0",
+      "text": "add al,39h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8000,
+      "target": 86,
+      "target_section": "segment-0@0x0",
+      "text": "add al,56h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8002,
+      "target": 115,
+      "target_section": "segment-0@0x0",
+      "text": "add al,73h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8004,
+      "target": 143,
+      "target_section": "segment-0@0x0",
+      "text": "add al,8Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8006,
+      "target": 170,
+      "target_section": "segment-0@0x0",
+      "text": "add al,0AAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8008,
+      "target": 197,
+      "target_section": "segment-0@0x0",
+      "text": "add al,0C5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8010,
+      "target": 222,
+      "target_section": "segment-0@0x0",
+      "text": "add al,0DEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8012,
+      "target": 247,
+      "target_section": "segment-0@0x0",
+      "text": "add al,0F7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8019,
+      "target": 5,
+      "target_section": "segment-0@0x0",
+      "text": "cmp al,5"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8057,
+      "target": 8065,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000001F81h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8067,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8077,
+      "target": 8085,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000001F95h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8079,
+      "target": 8087,
+      "target_section": "segment-0@0x0",
+      "text": "jmp short 0000000000001F97h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8085,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "add al,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8121,
+      "target": 8130,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000001FC2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8123,
+      "target": 8132,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 0000000000001FC4h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8125,
+      "target": 8134,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000001FC6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8127,
+      "target": 8136,
+      "target_section": "segment-0@0x0",
+      "text": "jge short 0000000000001FC8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8159,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "mov cl,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8161,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8163,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8179,
+      "target": 200,
+      "target_section": "segment-0@0x0",
+      "text": "mov byte [rdi],0C8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8187,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "int 7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8191,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rdi],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8193,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rol dword [rdi],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8217,
+      "target": 8226,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000002022h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8219,
+      "target": 8228,
+      "target_section": "segment-0@0x0",
+      "text": "loope 0000000000002024h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8221,
+      "target": 8230,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000002026h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8223,
+      "target": 8232,
+      "target_section": "segment-0@0x0",
+      "text": "jrcxz 0000000000002028h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8225,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "in al,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8227,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "in eax,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8229,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "in eax,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8231,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "out 7,al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8233,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "out 7,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 8235,
+      "target": 18446744073324202295,
+      "target_section": null,
+      "text": "call 0FFFFFFFFE9080937h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8243,
+      "target": 8252,
+      "target_section": "segment-0@0x0",
+      "text": "jmp short 000000000000203Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8245,
+      "target": 8254,
+      "target_section": "segment-0@0x0",
+      "text": "jmp short 000000000000203Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8289,
+      "target": 246,
+      "target_section": "segment-0@0x0",
+      "text": "test byte [rdi],0F6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8293,
+      "target": 247,
+      "target_section": "segment-0@0x0",
+      "text": "test byte [rdi],0F7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8477,
+      "target": 5,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rax+5],5"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8497,
+      "target": 2,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rdx+2],2"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8511,
+      "target": 8513,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000002141h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8575,
+      "target": 8584,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000002188h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8604,
+      "target": 74,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,4Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8606,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "add al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8622,
+      "target": 130,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rax],82h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8625,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "out 11h,al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8631,
+      "target": 8699,
+      "target_section": "segment-0@0x0",
+      "text": "jrcxz 00000000000021FBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8650,
+      "target": 202,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rax-5A5A03CFh],0CAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 8657,
+      "target": 18446744072764807712,
+      "target_section": null,
+      "text": "call 0FFFFFFFFC7B05A20h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8686,
+      "target": 8598,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 0000000000002196h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8693,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "test al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8702,
+      "target": 219,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,0DBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8708,
+      "target": 219,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,0DBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8738,
+      "target": 8746,
+      "target_section": "segment-0@0x0",
+      "text": "js short 000000000000222Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8757,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "shl byte [rax+0Ah],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8816,
+      "target": 218,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,0DAh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8827,
+      "target": 33,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,21h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8830,
+      "target": 210,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,0D2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8836,
+      "target": 90,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,5Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8840,
+      "target": 214,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,0D6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8842,
+      "target": 52,
+      "target_section": "segment-0@0x0",
+      "text": "add dword [rbp-10h],34h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8847,
+      "target": 33,
+      "target_section": "segment-0@0x0",
+      "text": "or al,21h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8866,
+      "target": 8869,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 00000000000022A5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8873,
+      "target": 158,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8875,
+      "target": 66304,
+      "target_section": "segment-0@0x0",
+      "text": "mov esp,10300h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8889,
+      "target": 158,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8913,
+      "target": 157,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8915,
+      "target": 2048,
+      "target_section": "segment-0@0x0",
+      "text": "retf 800h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8929,
+      "target": 157,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8931,
+      "target": 8933,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 00000000000022E5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8937,
+      "target": 157,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8945,
+      "target": 157,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8969,
+      "target": 156,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 8979,
+      "target": 8981,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000002315h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8985,
+      "target": 156,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8987,
+      "target": 4608,
+      "target_section": "segment-0@0x0",
+      "text": "enter 1200h,0"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 8993,
+      "target": 156,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9005,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9009,
+      "target": 156,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9025,
+      "target": 155,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9027,
+      "target": 6400,
+      "target_section": "segment-0@0x0",
+      "text": "ret 1900h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9041,
+      "target": 155,
+      "target_section": "segment-0@0x0",
+      "text": "add al,9Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9067,
+      "target": 9086,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 000000000000237Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9073,
+      "target": 48,
+      "target_section": "segment-0@0x0",
+      "text": "add al,30h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9075,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9081,
+      "target": 48,
+      "target_section": "segment-0@0x0",
+      "text": "add al,30h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9091,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "push 11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9097,
+      "target": 50,
+      "target_section": "segment-0@0x0",
+      "text": "add al,32h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9123,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "and al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9129,
+      "target": 52,
+      "target_section": "segment-0@0x0",
+      "text": "add al,34h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9137,
+      "target": 52,
+      "target_section": "segment-0@0x0",
+      "text": "add al,34h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9139,
+      "target": 13,
+      "target_section": "segment-0@0x0",
+      "text": "rcl byte [rcx],0Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9153,
+      "target": 53,
+      "target_section": "segment-0@0x0",
+      "text": "add al,35h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9155,
+      "target": 9174,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 00000000000023D6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9163,
+      "target": 9182,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 00000000000023DEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9169,
+      "target": 55,
+      "target_section": "segment-0@0x0",
+      "text": "add al,37h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9177,
+      "target": 55,
+      "target_section": "segment-0@0x0",
+      "text": "add al,37h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9193,
+      "target": 57,
+      "target_section": "segment-0@0x0",
+      "text": "add al,39h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9201,
+      "target": 57,
+      "target_section": "segment-0@0x0",
+      "text": "add al,39h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9243,
+      "target": 8209,
+      "target_section": "segment-0@0x0",
+      "text": "ret 2011h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9257,
+      "target": 61,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9259,
+      "target": 9278,
+      "target_section": "segment-0@0x0",
+      "text": "loop 000000000000243Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9273,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9281,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9297,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9313,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9321,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9329,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9345,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9347,
+      "target": 9366,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000002496h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9361,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9369,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9371,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "mov al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9379,
+      "target": 23569,
+      "target_section": "segment-0@0x0",
+      "text": "mov esi,5C11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9393,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9395,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rcl byte [rcx],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9397,
+      "target": 9399,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 00000000000024B7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9401,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9403,
+      "target": 9422,
+      "target_section": "segment-0@0x0",
+      "text": "loop 00000000000024CEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9405,
+      "target": 9408,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 00000000000024C0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9409,
+      "target": 62,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9417,
+      "target": 63,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9425,
+      "target": 63,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9427,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "and al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9433,
+      "target": 63,
+      "target_section": "segment-0@0x0",
+      "text": "add al,3Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9475,
+      "target": 9494,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000002516h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9491,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9499,
+      "target": 47889,
+      "target_section": "segment-0@0x0",
+      "text": "ret 0BB11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9515,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "out 11h,al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9547,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9549,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "out 1,al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9553,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "add al,40h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9561,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "add al,40h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 9565,
+      "target": 67118435,
+      "target_section": null,
+      "text": "call 0000000004002563h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9579,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9589,
+      "target": 9591,
+      "target_section": "segment-0@0x0",
+      "text": "jmp short 0000000000002577h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9593,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "add al,40h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9603,
+      "target": 9622,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 0000000000002596h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9643,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "in al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9691,
+      "target": 9711,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 00000000000025EFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9697,
+      "target": 65,
+      "target_section": "segment-0@0x0",
+      "text": "add al,41h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9721,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "add al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9723,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "add al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9725,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "add al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9729,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "add al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9755,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9761,
+      "target": 66,
+      "target_section": "segment-0@0x0",
+      "text": "add al,42h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9763,
+      "target": 9783,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000002637h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9769,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9771,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "or al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9777,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9785,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9793,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9811,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9817,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9825,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9881,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9889,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9891,
+      "target": 79378,
+      "target_section": "segment-0@0x0",
+      "text": "push 13612h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9907,
+      "target": 9927,
+      "target_section": "segment-0@0x0",
+      "text": "je short 00000000000026C7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9913,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 9915,
+      "target": 9935,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 00000000000026CFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9921,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9923,
+      "target": 58,
+      "target_section": "segment-0@0x0",
+      "text": "adc byte [rdx],3Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9961,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9963,
+      "target": 18194,
+      "target_section": "segment-0@0x0",
+      "text": "enter 4712h,0"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9969,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9979,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "in al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 9993,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10001,
+      "target": 67,
+      "target_section": "segment-0@0x0",
+      "text": "add al,43h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10021,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "mov cl,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10025,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10033,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10051,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10057,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10059,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10065,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10067,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10073,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10075,
+      "target": 10095,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 000000000000276Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10082,
+      "target": 10103,
+      "target_section": "segment-0@0x0",
+      "text": "jb short 0000000000002777h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10090,
+      "target": 47634,
+      "target_section": "segment-0@0x0",
+      "text": "mov eax,0BA12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10099,
+      "target": 47890,
+      "target_section": "segment-0@0x0",
+      "text": "mov eax,0BB12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10107,
+      "target": 48146,
+      "target_section": "segment-0@0x0",
+      "text": "mov eax,0BC12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10115,
+      "target": 48402,
+      "target_section": "segment-0@0x0",
+      "text": "mov eax,0BD12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10123,
+      "target": 50450,
+      "target_section": "segment-0@0x0",
+      "text": "mov eax,0C512h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10133,
+      "target": 10135,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000002797h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10137,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10153,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10155,
+      "target": 18,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,12h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10157,
+      "target": 10159,
+      "target_section": "segment-0@0x0",
+      "text": "jmp short 00000000000027AFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10161,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10177,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10193,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10209,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10211,
+      "target": 10231,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 00000000000027F7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10217,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10219,
+      "target": 10240,
+      "target_section": "segment-0@0x0",
+      "text": "jle short 0000000000002800h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10225,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10233,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10249,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10257,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10273,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10297,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10313,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10321,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10337,
+      "target": 70,
+      "target_section": "segment-0@0x0",
+      "text": "add al,46h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10363,
+      "target": 19,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,13h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10369,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10393,
+      "target": 68,
+      "target_section": "segment-0@0x0",
+      "text": "add al,44h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10409,
+      "target": 69,
+      "target_section": "segment-0@0x0",
+      "text": "add al,45h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10460,
+      "target": 129,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,81h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10467,
+      "target": 10489,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 00000000000028F9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10476,
+      "target": 132,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,84h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10513,
+      "target": 70,
+      "target_section": "segment-0@0x0",
+      "text": "add al,46h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10515,
+      "target": 11030,
+      "target_section": "segment-0@0x0",
+      "text": "mov esp,2B16h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10531,
+      "target": 25,
+      "target_section": "segment-0@0x0",
+      "text": "in al,19h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10537,
+      "target": 70,
+      "target_section": "segment-0@0x0",
+      "text": "add al,46h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10555,
+      "target": 34,
+      "target_section": "segment-0@0x0",
+      "text": "rcr byte [rcx],22h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10571,
+      "target": 9241,
+      "target_section": "segment-0@0x0",
+      "text": "mov esp,2419h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10603,
+      "target": 25,
+      "target_section": "segment-0@0x0",
+      "text": "push 19h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10609,
+      "target": 74,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10611,
+      "target": 10777,
+      "target_section": "segment-0@0x0",
+      "text": "retf 2A19h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10627,
+      "target": 45,
+      "target_section": "segment-0@0x0",
+      "text": "rcr byte [rcx],2Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 10635,
+      "target": 27049,
+      "target_section": "segment-0@0x0",
+      "text": "call 00000000000069A9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10649,
+      "target": 76,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10665,
+      "target": 76,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10673,
+      "target": 76,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10689,
+      "target": 76,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10691,
+      "target": 25,
+      "target_section": "segment-0@0x0",
+      "text": "mov dh,19h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10693,
+      "target": 10695,
+      "target_section": "segment-0@0x0",
+      "text": "jae short 00000000000029C7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10697,
+      "target": 76,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10699,
+      "target": 25,
+      "target_section": "segment-0@0x0",
+      "text": "mov al,19h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10701,
+      "target": 10703,
+      "target_section": "segment-0@0x0",
+      "text": "jne short 00000000000029CFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10705,
+      "target": 76,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10707,
+      "target": 30233,
+      "target_section": "segment-0@0x0",
+      "text": "enter 7619h,0"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10713,
+      "target": 76,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10769,
+      "target": 77,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 10778,
+      "target": 10806,
+      "target_section": "segment-0@0x0",
+      "text": "jbe short 0000000000002A36h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10793,
+      "target": 77,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10795,
+      "target": 25,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,19h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10809,
+      "target": 77,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10811,
+      "target": 157,
+      "target_section": "segment-0@0x0",
+      "text": "rcr byte [rcx],9Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10825,
+      "target": 77,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10841,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10873,
+      "target": 78,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10913,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10921,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10929,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10937,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10945,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10977,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10985,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 10993,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11001,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11009,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11041,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11049,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11057,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11061,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11065,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11081,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11085,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "and al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11089,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11121,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11129,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11137,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11145,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11149,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11153,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11185,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11187,
+      "target": 252,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,0FCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11193,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11201,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11209,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11217,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11249,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11257,
+      "target": 79,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11267,
+      "target": 252,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,0FCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11291,
+      "target": 252,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,0FCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 11307,
+      "target": 11305,
+      "target_section": "segment-0@0x0",
+      "text": "jle short 0000000000002C29h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 11315,
+      "target": 11313,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000002C31h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 11323,
+      "target": 11343,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000002C4Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11329,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11333,
+      "target": 5,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,5"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11337,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "mov ch,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11341,
+      "target": 7,
+      "target_section": "segment-0@0x0",
+      "text": "mov dh,7"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11345,
+      "target": 10,
+      "target_section": "segment-0@0x0",
+      "text": "mov bh,0Ah"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11385,
+      "target": 15,
+      "target_section": "segment-0@0x0",
+      "text": "and al,0Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11405,
+      "target": 36,
+      "target_section": "segment-0@0x0",
+      "text": "add al,24h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11437,
+      "target": 44,
+      "target_section": "segment-0@0x0",
+      "text": "or al,2Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11534,
+      "target": 204,
+      "target_section": "segment-0@0x0",
+      "text": "sub eax,0CCh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 11543,
+      "target": 11545,
+      "target_section": "segment-0@0x0",
+      "text": "jo short 0000000000002D19h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11586,
+      "target": 194,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,0C2h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 11655,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rax],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 11687,
+      "target": 11689,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 0000000000002DA9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 11699,
+      "target": 11701,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 0000000000002DB5h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 12185,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 13939,
+      "target": 29,
+      "target_section": "segment-0@0x0",
+      "text": "sbb al,1Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 13958,
+      "target": 12,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,0Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14073,
+      "target": 27,
+      "target_section": "segment-0@0x0",
+      "text": "or al,1Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14085,
+      "target": 4371,
+      "target_section": "segment-0@0x0",
+      "text": "push 1113h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14105,
+      "target": 8251,
+      "target_section": "segment-0@0x0",
+      "text": "push 203Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_rip",
+      "source": 14165,
+      "target": 14172,
+      "target_section": "segment-0@0x0",
+      "text": "mov [rel 375Ch],dl"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 14336,
+      "target": 14344,
+      "target_section": "segment-0@0x0",
+      "text": "jnp short 0000000000003808h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14655,
+      "target": 59,
+      "target_section": "segment-0@0x0",
+      "text": "test al,3Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14665,
+      "target": 73,
+      "target_section": "segment-0@0x0",
+      "text": "test al,49h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14705,
+      "target": 131,
+      "target_section": "segment-0@0x0",
+      "text": "test al,83h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14715,
+      "target": 131,
+      "target_section": "segment-0@0x0",
+      "text": "test al,83h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14773,
+      "target": 64,
+      "target_section": "segment-0@0x0",
+      "text": "test al,40h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14775,
+      "target": 251,
+      "target_section": "segment-0@0x0",
+      "text": "test al,0FBh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14886,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "adc eax,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14943,
+      "target": 200,
+      "target_section": "segment-0@0x0",
+      "text": "rcl byte [rax],0C8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 14975,
+      "target": 8787,
+      "target_section": "segment-0@0x0",
+      "text": "enter 2253h,0"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15013,
+      "target": 51232,
+      "target_section": "segment-0@0x0",
+      "text": "ret 0C820h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15026,
+      "target": 60,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,3Ch"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15036,
+      "target": 32,
+      "target_section": "segment-0@0x0",
+      "text": "in al,20h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 15046,
+      "target": 15080,
+      "target_section": "segment-0@0x0",
+      "text": "jmp short 0000000000003AE8h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15076,
+      "target": 16,
+      "target_section": "segment-0@0x0",
+      "text": "adc al,10h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 15095,
+      "target": 34388,
+      "target_section": "segment-0@0x0",
+      "text": "jmp 0000000000008654h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15123,
+      "target": 107,
+      "target_section": "segment-0@0x0",
+      "text": "enter 4801h,6Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15123,
+      "target": 18433,
+      "target_section": "segment-0@0x0",
+      "text": "enter 4801h,6Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15153,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "or al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15193,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "mov dl,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15221,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15231,
+      "target": 29,
+      "target_section": "segment-0@0x0",
+      "text": "add al,1Dh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15241,
+      "target": 27,
+      "target_section": "segment-0@0x0",
+      "text": "add al,1Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 15243,
+      "target": 18446744073307039777,
+      "target_section": null,
+      "text": "call 0FFFFFFFFE8022821h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15254,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sub ah,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15281,
+      "target": 17,
+      "target_section": "segment-0@0x0",
+      "text": "add al,11h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15293,
+      "target": 236,
+      "target_section": "segment-0@0x0",
+      "text": "mov cl,0ECh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15303,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "rcl byte [rcx+5701ECh],1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15311,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "add al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15313,
+      "target": 236,
+      "target_section": "segment-0@0x0",
+      "text": "mov cl,0ECh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15321,
+      "target": 21,
+      "target_section": "segment-0@0x0",
+      "text": "add al,15h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15374,
+      "target": 236,
+      "target_section": "segment-0@0x0",
+      "text": "mov cl,0ECh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 15417,
+      "target": 15419,
+      "target_section": "segment-0@0x0",
+      "text": "jnp short 0000000000003C3Bh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15450,
+      "target": 255,
+      "target_section": "segment-0@0x0",
+      "text": "cmp byte [rsi],0FFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15454,
+      "target": 162,
+      "target_section": "segment-0@0x0",
+      "text": "mov [qword 0A2h],al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15488,
+      "target": 128,
+      "target_section": "segment-0@0x0",
+      "text": "add byte [rdx+1],80h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 15521,
+      "target": 15523,
+      "target_section": "segment-0@0x0",
+      "text": "loopne 0000000000003CA3h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 15529,
+      "target": 15531,
+      "target_section": "segment-0@0x0",
+      "text": "loop 0000000000003CABh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15576,
+      "target": 128,
+      "target_section": "segment-0@0x0",
+      "text": "sbb byte [rax+1],80h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15586,
+      "target": 168,
+      "target_section": "segment-0@0x0",
+      "text": "mov [qword 0A8h],al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15620,
+      "target": 128,
+      "target_section": "segment-0@0x0",
+      "text": "and byte [rax+1],80h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15642,
+      "target": 166,
+      "target_section": "segment-0@0x0",
+      "text": "and byte [rcx+rax-80000000h],0A6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15652,
+      "target": 180,
+      "target_section": "segment-0@0x0",
+      "text": "mov [qword 0B4h],al"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15789,
+      "target": 65280,
+      "target_section": "segment-0@0x0",
+      "text": "retf 0FF00h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15818,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "adc dl,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "call",
+      "source": 15851,
+      "target": 15856,
+      "target_section": "segment-0@0x0",
+      "text": "call 0000000000003DF0h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15862,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sbb ah,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15884,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "and al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15906,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "and ah,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15928,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sub al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15950,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "sub ah,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 15972,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16256,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "add al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16260,
+      "target": 4,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16264,
+      "target": 4,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16268,
+      "target": 4,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16272,
+      "target": 5,
+      "target_section": "segment-0@0x0",
+      "text": "add al,5"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16276,
+      "target": 6,
+      "target_section": "segment-0@0x0",
+      "text": "add al,6"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16280,
+      "target": 4,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16284,
+      "target": 1,
+      "target_section": "segment-0@0x0",
+      "text": "add al,1"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16288,
+      "target": 4,
+      "target_section": "segment-0@0x0",
+      "text": "add al,4"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16375,
+      "target": 256,
+      "target_section": "segment-0@0x0",
+      "text": "retf 100h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16409,
+      "target": 135,
+      "target_section": "segment-0@0x0",
+      "text": "rcl byte [rbx],87h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16424,
+      "target": 52,
+      "target_section": "segment-0@0x0",
+      "text": "xor al,34h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16451,
+      "target": 127,
+      "target_section": "segment-0@0x0",
+      "text": "out 7Fh,eax"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 16525,
+      "target": 16599,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000040D7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 16613,
+      "target": 16687,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 000000000000412Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 16701,
+      "target": 16775,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000004187h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 16789,
+      "target": 16863,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000041DFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16793,
+      "target": 133,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,85h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 16877,
+      "target": 16951,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000004237h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16881,
+      "target": 133,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,85h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 16965,
+      "target": 17039,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 000000000000428Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 16969,
+      "target": 134,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,86h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17053,
+      "target": 17127,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000042E7h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17057,
+      "target": 134,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,86h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17141,
+      "target": 17215,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 000000000000433Fh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17145,
+      "target": 134,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,86h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17229,
+      "target": 17303,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000004397h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17233,
+      "target": 134,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,86h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17317,
+      "target": 17391,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000043EFh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17321,
+      "target": 134,
+      "target_section": "segment-0@0x0",
+      "text": "mov bl,86h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17405,
+      "target": 17478,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000004446h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17493,
+      "target": 17566,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 000000000000449Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17581,
+      "target": 17654,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000044F6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17583,
+      "target": 179,
+      "target_section": "segment-0@0x0",
+      "text": "rol byte [rax],0B3h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17669,
+      "target": 17742,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 000000000000454Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17673,
+      "target": 34,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,22h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17757,
+      "target": 17830,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000045A6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17759,
+      "target": 17761,
+      "target_section": "segment-0@0x0",
+      "text": "jg short 0000000000004561h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17761,
+      "target": 135,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,87h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17845,
+      "target": 17918,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000045FEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17847,
+      "target": 17849,
+      "target_section": "segment-0@0x0",
+      "text": "jle short 00000000000045B9h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17849,
+      "target": 135,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,87h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17933,
+      "target": 18006,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000004656h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 17935,
+      "target": 17937,
+      "target_section": "segment-0@0x0",
+      "text": "jge short 0000000000004611h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 17937,
+      "target": 135,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,87h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18021,
+      "target": 18094,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000046AEh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18023,
+      "target": 18025,
+      "target_section": "segment-0@0x0",
+      "text": "jl short 0000000000004669h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 18025,
+      "target": 135,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,87h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18109,
+      "target": 18182,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 0000000000004706h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18111,
+      "target": 18113,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 00000000000046C1h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 18113,
+      "target": 136,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,88h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18197,
+      "target": 18270,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 000000000000475Eh"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18199,
+      "target": 18201,
+      "target_section": "segment-0@0x0",
+      "text": "jp short 0000000000004719h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 18201,
+      "target": 136,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,88h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18285,
+      "target": 18358,
+      "target_section": "segment-0@0x0",
+      "text": "jns short 00000000000047B6h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "jump",
+      "source": 18287,
+      "target": 18289,
+      "target_section": "segment-0@0x0",
+      "text": "js short 0000000000004771h"
+    },
+    {
+      "function": null,
+      "import": null,
+      "kind": "data_abs",
+      "source": 18289,
+      "target": 136,
+      "target_section": "segment-0@0x0",
+      "text": "mov ah,88h"
+    }
+  ]
+}

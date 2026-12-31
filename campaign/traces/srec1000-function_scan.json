@@ -1,0 +1,188 @@
+{
+  "analysed_bytes": 1048576,
+  "confirmed_count": 5,
+  "count": 5,
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "count_assert": true,
+    "populations": {
+      "address_space_bytes": {
+        "elements_considered": 1048576,
+        "elements_proved": 1048576,
+        "elements_skipped": 0,
+        "skipped_by_reason": {}
+      },
+      "function_starts": {
+        "elements_considered": 5,
+        "elements_proved": 1,
+        "elements_skipped": 4,
+        "not_provable": "recursive descent plus capped heuristics cannot see jump-table/vtable-called functions — the considered population is the starts the scan found, not the image's true function set; when `truncated` is true the heuristic cap cut the pass short and starts past the cap were never generated",
+        "skipped_by_reason": {
+          "prologue-heuristic-or-gap-start (low-confidence, capped)": 4
+        }
+      }
+    }
+  },
+  "data_ref_candidates": [],
+  "elapsed_ms": 9,
+  "entry_point": 4096,
+  "evidenced_count": 1,
+  "excluded_counts": {
+    "data_ref_candidates": 0,
+    "gaps": 0,
+    "inventory_total_before_exclusions": 5
+  },
+  "fragments": [],
+  "functions": [
+    {
+      "address": 4096,
+      "confidence": "high",
+      "name": null,
+      "selector": "0x1000",
+      "source": "entry"
+    },
+    {
+      "address": 152159,
+      "confidence": "low",
+      "name": null,
+      "selector": "0x2525f",
+      "source": "heuristic"
+    },
+    {
+      "address": 422650,
+      "confidence": "low",
+      "name": null,
+      "selector": "0x672fa",
+      "source": "heuristic"
+    },
+    {
+      "address": 422660,
+      "confidence": "low",
+      "name": null,
+      "selector": "0x67304",
+      "source": "heuristic"
+    },
+    {
+      "address": 549824,
+      "confidence": "low",
+      "name": null,
+      "selector": "0x863c0",
+      "source": "heuristic"
+    }
+  ],
+  "gap_bytes": 0,
+  "gaps": [],
+  "guards": [
+    "no `.pdata` exception directory; function starts are limited to entry/exports/descent, which cannot see indirect-only functions",
+    "no COFF symbol table in the image: its function names (if the toolchain wrote any) live in the sidecar PDB only",
+    "no decodable RSDS record in the debug directory: the image carries no sidecar PDB identity, so no sidecar names were sought",
+    "no symbol source named any function: COFF symbol table and sidecar PDB produced nothing, so every function stays anonymous — this is a limitation of the image, not of the scan",
+    "coverage gap in .s0: [0x1002, 0x101000) (1048574 bytes) not decoded — padding/non-code, unreachable through recovered direct calls/pointers/RTTI/jump tables, or an unresolved indirect target"
+  ],
+  "heuristic_count": 4,
+  "image_base": 0,
+  "limitations": [
+    "Recursive descent follows direct call and jump targets only: functions reached solely through jump tables, vtables, computed jumps, indirect calls or unwind metadata are missed, and the scan reports how many walks stopped at such indirect branches without naming what lay beyond them.",
+    "Heuristic-derived starts are byte-pattern prologues on clean boundaries with low confidence: some are false positives (data embedded in executable sections), some are interior code that merely looks like a prologue, and the pass is capped, so absence from the list is not absence from the binary. Candidates dropped at the cap are reported separately as `skipped_candidate_count` and can be streamed as second-tier rows via `skipped_candidates_path` (never promoted to confirmed functions).",
+    "Addresses are file-image claims (image base + RVA) decoded from file bytes; they say nothing about runtime behaviour, and coverage figures are approximate because overlapping walks reuse the same bytes.",
+    "Only PE images with x86/x64 machine code are decoded by descent; other formats and architectures are refused, not guessed at — with ONE honest exception: a WebAssembly module takes a declared-facts branch (its function starts are the code section's bodies at their file offsets, named only where the export section names them), not recursive descent.",
+    "The scan runs under a wall-clock budget (`max_wall_seconds`, default 120, 0 disables it): when the budget is spent the scan STOPS with the named `analysis-budget-exhausted` guard and `truncated: true` — the start list is then partial by budget, not by image structure. `elapsed_ms` is the measured per-call wall clock this budget accounts against.",
+    "Recursive descent follows direct call and jump targets only: functions reached solely through jump tables, vtables, computed jumps, indirect calls or exception/unwind metadata are missed, and the scan reports how many walks stopped at such indirect branches without naming what lay beyond them. A call-free function is decoded only when `.pdata` names it, and a `.pdata` table larger than the seeding cap is decoded only as a prefix — the unseeded count travels in `pdata_not_seeded`.",
+    "A tail call is recorded as a reachability edge only when the target is already a known function start; a `jmp` to a target the scan has not promoted is not an edge, so a path through such a transfer is missing even though the bytes were followed for function discovery.",
+    "Heuristic-derived starts are byte-pattern prologues on clean boundaries with low confidence: some are false positives (data embedded in executable sections), some are interior code that merely looks like a prologue, and the pass is capped, so absence from the list is not absence from the binary.",
+    "A `.pdata` entry whose unwind info carries UNW_FLAG_CHAININFO is a fragment of the function its chain names (a hot/cold split or funclet), not a new function: it is reported under `fragments` with its parent and is excluded from the start list and the counts. A chain that names no table begin is refused by name in `guards`, never guessed at, and `.pdata` unwind streams that cannot be read are counted in `unwind_unreadable`.",
+    "Only PE (x86/x64) and ELF (ELF64 x86-64, ELF32 MIPS, ELF32 ARM little-endian) images are scanned; other formats and architectures are refused, not guessed at. On ELF the starts come from the symbol tables, the image's own tables (entry, PLT, init/fini, relocations), descent over decoded call targets and — on ELF64 — the `.eh_frame` FDEs; no prologue heuristic runs on ELF (v1).",
+    "segmented firmware image: each mapped segment is swept as its own PE-backed range at its absolute address; gaps are never read, IHEX/SREC carry no machine metadata so the arch choice is an assumption, and function/name/import evidence from a synthetic container is limited to what the segment bytes decode to"
+  ],
+  "mapped_bytes": 1048576,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\image-base1000.srec",
+  "provider": "native",
+  "ranges": [
+    {
+      "decoded_bytes": 2,
+      "decoded_pct": 0.0,
+      "function_count": 5,
+      "name": ".s0",
+      "size": 1048576,
+      "vma": 4096
+    }
+  ],
+  "segmented_image": {
+    "address_span": {
+      "end": 1052672,
+      "span_bytes": 1048576,
+      "start": 4096
+    },
+    "base_address": null,
+    "checksum_errors": [],
+    "checksum_valid": true,
+    "entry_address": 5184,
+    "format": "srec",
+    "gap_bytes": 0,
+    "gap_count": 0,
+    "gaps": [],
+    "mapped_bytes": 1048576,
+    "overlaps_identical": [],
+    "raw_length": 3145756,
+    "segment_count": 1,
+    "segments": [
+      {
+        "end": 1052672,
+        "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+        "size": 1048576,
+        "start": 4096,
+        "start_hex": "0x1000"
+      }
+    ],
+    "sha256_logical_map": "21f28533a0d7a6c37e267377173ee5ac86a38c5a7ad9301423737a7001576206",
+    "sha256_raw": "3c014563be59cf6707a1b5efec008bf5ad764d69d6d01832bac3499bf01f45f0",
+    "srec_count_records": [],
+    "srec_header": null
+  },
+  "skipped_candidate_count": 0,
+  "skipped_candidates": [],
+  "skipped_candidates_truncated": false,
+  "totals": {
+    "call_sites_seen": 0,
+    "coff_symtab": 0,
+    "dataref_candidates_excluded": 0,
+    "dataref_new": 0,
+    "dataref_padding_rejected": 0,
+    "dataref_promoted": 0,
+    "decode_roots": 1,
+    "descent": 0,
+    "eh_frame": 0,
+    "entry": 1,
+    "evidenced": 1,
+    "export": 0,
+    "gap": 0,
+    "gap_bytes": 0,
+    "gap_markers_excluded": 0,
+    "heuristic": 4,
+    "heuristic_total": 4,
+    "high_confidence": 1,
+    "import_calls_resolved": 0,
+    "import_slots": 0,
+    "indirect_branch_stops": 0,
+    "invalid_stops": 1,
+    "jump_table": 0,
+    "low_confidence": 4,
+    "medium_confidence": 0,
+    "pdata": 0,
+    "pdata_chained": 0,
+    "pdata_chained_unresolved": 0,
+    "pdata_entries": 0,
+    "pdata_not_seeded": 0,
+    "pdata_outside": 0,
+    "pdata_seeded": 0,
+    "pdb": 0,
+    "rejected_call_targets": 0,
+    "rtti_vtable": 0,
+    "symtab": 0,
+    "tail_edges_recorded": 0,
+    "total": 5,
+    "unbacked_ranges": 0,
+    "unwind_unreadable": 0
+  },
+  "truncated": false
+}

@@ -1,0 +1,107 @@
+{
+  "content": {
+    "declared_bytes_definition": "squashfs_declared_bytes is the sum of every walked file's declared size, not the compressed bytes the region occupies",
+    "kernel_payloads_not_decoded": 0,
+    "kernel_version_mismatches": 0,
+    "kernel_versions": [],
+    "kernels_decoded": 0,
+    "squashfs_capped_trees": 0,
+    "squashfs_declared_bytes": 0,
+    "squashfs_entries": 0,
+    "squashfs_partial_trees": 0,
+    "squashfs_trees": 0
+  },
+  "coverage_integral": {
+    "blind_to": [
+      "program analysis: instruction-level semantics were not analysed",
+      "identity: region kinds are format matching, not provenance or trust"
+    ],
+    "closes": true,
+    "covered_bytes": 1048576,
+    "identified_bytes": 0,
+    "total_bytes": 1048576,
+    "unaccounted_bytes": 0,
+    "unknown_bytes": 1048576,
+    "unknown_gaps": [
+      {
+        "distance_from_previous_identified": null,
+        "length": 1048576,
+        "next_identified_offset": null,
+        "offset": 0,
+        "previous_identified_end": null
+      }
+    ]
+  },
+  "limitations": [
+    "This is a container map, not an inventory of the firmware's contents. A region marked `identified` matched a signature and, at best, had its header parsed: identified is not opened, and only the regions whose `open.state` is `opened` were actually decoded. Every other identified region carries the reason it was not read, and there is no fallback reader behind it.",
+    "Opening a container is not reading a filesystem. gzip decodes to bytes, and the tar/cpio/JFFS2 walks follow the container's own index; no filesystem is mounted anywhere, so not one file inside a squashfs, ext, UBI or JFFS2 region has been listed, extracted or verified. A volume whose extent was measured is still not a volume whose files were read.",
+    "Region lengths are the format's own declared size where it declares one (uImage data_size, squashfs bytes_used, device-tree totalsize, ext block count), so a lying or corrupt header yields a confidently wrong extent; `truncated_input` catches only a header that claims more than the file holds. Offsets inside nested maps are relative to the decompressed or payload buffer, not to the top-level blob, and are not translated here.",
+    "Signatures are a fixed table in this build. A container that none of gzip, uImage, squashfs, UBI, JFFS2, cpio newc, tar, ext, device tree, xz, LZMA or zstd names stays inside an `unknown` gap, so a clean-looking map is a statement about that table, not about the image. Unknown gaps are measured spans with their entropy, never an assurance that the bytes are meaningless.",
+    "The whole file is read into memory to scan it; `max_decompressed_bytes` bounds decompression only, not the input size. Work is cut by the region, decompression and depth caps, each flagged in `limits_hit`, with the unexamined remainder reported as one unknown region rather than dropped.",
+    "No container signature matched anywhere in 1048576 bytes. That is the signature table in this build finding nothing — it is not evidence the blob has no structure, only that none of gzip, uImage, squashfs, UBI, JFFS2, cpio newc, tar, ext, device tree, xz, LZMA or zstd was seen."
+  ],
+  "limits": {
+    "max_decompressed_bytes": 67108864,
+    "max_depth": 4,
+    "max_regions": 512,
+    "max_squashfs_entries": 100000
+  },
+  "limits_hit": {
+    "decompression_cap": false,
+    "depth_cap": false,
+    "entry_cap": false,
+    "region_cap": false
+  },
+  "nested_totals": {
+    "buffer_bytes": 0,
+    "identified": 0,
+    "maps": 0,
+    "note": "offsets inside nested maps are relative to these decompressed/payload buffers, not to the top-level blob",
+    "opened": 0,
+    "regions": 0,
+    "unknown_gaps": 0,
+    "unopened": 0,
+    "unopened_by_reason": []
+  },
+  "nothing_opened": false,
+  "overlap_rule": "Regions never overlap. Candidates are ordered by start offset, then — at an equal start — by container specificity, then by longer declared length. A candidate whose bytes an earlier accepted region already claims is dropped and recorded in `overlaps` with the region that won and that rule as its `resolution`; it is never merged and never silently discarded.",
+  "overlaps": [],
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "provider": "native",
+  "regions": [
+    {
+      "confidence": "unrated",
+      "detail": {
+        "entropy_bits_per_byte": 4.340677057997688,
+        "format": "unknown"
+      },
+      "evidence_hex": "00ffce00000004400000055c0000055c",
+      "evidence_offset": 0,
+      "kind": "unknown",
+      "length": 1048576,
+      "offset": 0,
+      "open": {
+        "reason": "no container magic identified in this span",
+        "state": "unopened"
+      }
+    }
+  ],
+  "size": 1048576,
+  "summary": "1048576 bytes scanned: no container signature matched. Nothing was identified, so nothing was opened — the 1 unknown gap(s) measure the whole blob. That is this build's signature table finding nothing, not an image known to be empty.",
+  "tiles_input": true,
+  "totals": {
+    "identified": 0,
+    "identified_bytes": 0,
+    "opened": 0,
+    "opened_bytes": 0,
+    "regions": 1,
+    "unknown_bytes": 1048576,
+    "unknown_gaps": 1,
+    "unopened": 0,
+    "unopened_by_kind": [],
+    "unopened_by_reason": [],
+    "unopened_bytes": 0,
+    "unopened_definition": "identified containers whose own structure this build did not read; unknown gaps are counted in `unknown_gaps`, never here"
+  },
+  "truncated_input": false
+}

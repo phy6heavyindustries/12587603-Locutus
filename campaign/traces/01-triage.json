@@ -1,0 +1,202 @@
+{
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "count_assert": true,
+    "fields_not_collected": 3,
+    "fields_proved": 3,
+    "fields_refused": 7,
+    "fields_total": 13,
+    "populations": {
+      "fields": {
+        "elements_considered": 13,
+        "elements_proved": 3,
+        "elements_skipped": 10,
+        "skipped_by_reason": {
+          "not_collected": 3,
+          "refused": 7
+        }
+      }
+    }
+  },
+  "fields": [
+    {
+      "detail": "sha256/blake3/size of the target bytes",
+      "field": "identity",
+      "source": "digest",
+      "status": "proved",
+      "value": {
+        "blake3": "b476cd9cd97e9ddff327ba7c9a09c50c47294782beb5d20197151ff33fcca59e",
+        "file_identify": "data",
+        "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+        "size": 1048576
+      }
+    },
+    {
+      "detail": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440",
+      "field": "container",
+      "source": "none",
+      "status": "refused",
+      "value": {}
+    },
+    {
+      "detail": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440",
+      "field": "architecture",
+      "source": "none",
+      "status": "refused",
+      "value": {}
+    },
+    {
+      "detail": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440",
+      "field": "entrypoint",
+      "source": "none",
+      "status": "refused",
+      "value": {}
+    },
+    {
+      "detail": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440",
+      "field": "imports",
+      "source": "none",
+      "status": "refused",
+      "value": {}
+    },
+    {
+      "detail": "packer heuristic applies to native PE/managed images only; container format `unknown` is not a native PE",
+      "field": "packer",
+      "source": "binary_overview",
+      "status": "refused",
+      "value": {
+        "format": "unknown",
+        "verdict": "not_applicable"
+      }
+    },
+    {
+      "detail": "statistical summary; high entropy is consistent with compression or encryption, never proof",
+      "field": "entropy",
+      "source": "entropy",
+      "status": "proved",
+      "value": {
+        "max_section": null,
+        "whole_file": 4.340677057997688
+      }
+    },
+    {
+      "detail": "printable-run extraction; returned count is bounded by the limit, not a total",
+      "field": "strings",
+      "source": "strings",
+      "status": "proved",
+      "value": {
+        "returned": 100,
+        "sample": [
+          {
+            "offset": 1970,
+            "value": "N^NuNV"
+          },
+          {
+            "offset": 4381,
+            "value": "DN^NuH"
+          },
+          {
+            "offset": 4478,
+            "value": "pp`*pr`&pt`\""
+          },
+          {
+            "offset": 7201,
+            "value": "0N^NuNV"
+          },
+          {
+            "offset": 7654,
+            "value": "N^Nu`3"
+          }
+        ]
+      }
+    },
+    {
+      "detail": "symbols: execution failed: \\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin: unsupported format: symbol recovery supports PE and ELF64 x86-64 images; this is an unrecognised container (magic 0x4004000000ceff00)",
+      "field": "symbols",
+      "source": "symbols",
+      "status": "refused",
+      "value": {}
+    },
+    {
+      "detail": "image architecture is unknown (0-bit): fast-decomp supports x86-64 only; the primary `decompile` engine is the only option for this image",
+      "field": "signature",
+      "source": "locutus-fastdec+header",
+      "status": "refused",
+      "value": {
+        "capability": "fast_decomp",
+        "engine": "fast-decomp",
+        "health": "unsupported_arch",
+        "supported_architectures": [
+          "x86_64"
+        ]
+      }
+    },
+    {
+      "detail": "no certificate/Signtool reader is registered",
+      "field": "fast_decomp",
+      "source": "none",
+      "status": "not_collected",
+      "value": {}
+    },
+    {
+      "detail": "no corpus or package-provenance lookup is wired into triage",
+      "field": "provenance",
+      "source": "none",
+      "status": "not_collected",
+      "value": {}
+    },
+    {
+      "detail": "no baseline or lineage provider is wired into triage",
+      "field": "relationships",
+      "source": "none",
+      "status": "not_collected",
+      "value": {}
+    }
+  ],
+  "limitations": [],
+  "refusals": [
+    {
+      "field": "container",
+      "reason": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440"
+    },
+    {
+      "field": "architecture",
+      "reason": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440"
+    },
+    {
+      "field": "entrypoint",
+      "reason": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440"
+    },
+    {
+      "field": "imports",
+      "reason": "unrecognised container: binary_overview format unknown and hpt_inspect refused: hpt_inspect: invalid arguments for hpt_inspect: not an HPT container: expected magic 'HPT ' + 2-byte format word, got first bytes 00ffce0000000440"
+    },
+    {
+      "field": "packer",
+      "reason": "packer heuristic applies to native PE/managed images only; container format `unknown` is not a native PE"
+    },
+    {
+      "field": "symbols",
+      "reason": "symbols: execution failed: \\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin: unsupported format: symbol recovery supports PE and ELF64 x86-64 images; this is an unrecognised container (magic 0x4004000000ceff00)"
+    },
+    {
+      "field": "fast_decomp",
+      "reason": "image architecture is unknown (0-bit): fast-decomp supports x86-64 only; the primary `decompile` engine is the only option for this image"
+    },
+    {
+      "field": "signature",
+      "reason": "no certificate/Signtool reader is registered"
+    },
+    {
+      "field": "provenance",
+      "reason": "no corpus or package-provenance lookup is wired into triage"
+    },
+    {
+      "field": "relationships",
+      "reason": "no baseline or lineage provider is wired into triage"
+    }
+  ],
+  "schema": "locutus.triage/1",
+  "target": "binaries/12587603-2004-Corvette-M6.bin",
+  "verdict": "unknown"
+}

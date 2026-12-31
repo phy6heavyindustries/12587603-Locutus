@@ -1,0 +1,139 @@
+{
+ "csv": {
+  "entries": 4796,
+  "unique_addresses": 4796,
+  "address_min": "0x8000",
+  "address_max": "0x1fef0",
+  "modules": 216
+ },
+ "xdf": {
+  "XDFTABLE": 488,
+  "XDFCONSTANT": 793,
+  "XDFFLAG": 57,
+  "XDFAXIS": 1464,
+  "XDFFUNCTION": 0,
+  "XDFDTC": 0,
+  "mmedaddress_blocks": {
+   "XDFTABLE": {
+    "blocks": 488,
+    "with_mmedaddress": 485,
+    "with_units": 442,
+    "with_non_x_math": 417
+   },
+   "XDFCONSTANT": {
+    "blocks": 793,
+    "with_mmedaddress": 792,
+    "with_units": 664,
+    "with_non_x_math": 714
+   },
+   "XDFFLAG": {
+    "blocks": 57,
+    "with_mmedaddress": 57,
+    "with_units": 0,
+    "with_non_x_math": 0
+   }
+  },
+  "equations_unique": 115,
+  "equations_total": 2468
+ },
+ "xdf_csv": {
+  "XDFTABLE": 0,
+  "XDFCONSTANT": 4796,
+  "XDFFLAG": 0,
+  "XDFAXIS": 0,
+  "XDFFUNCTION": 0,
+  "XDFDTC": 0
+ },
+ "ida": {
+  "labels_total": 5326,
+  "labels_unique_addr": 5326,
+  "functions_makefunction": 1406,
+  "functions_unique_start": 1406,
+  "sub_labels_asm": 1374,
+  "sub_labels_without_makefunction": 0,
+  "makefunction_without_sub_label": 32,
+  "csv_addresses_with_ida_label": 4769,
+  "csv_addresses_missing_ida_label": 27,
+  "ida_labels_not_in_csv": 557,
+  "csv_label_equals_module_prefix": 4769,
+  "asm_code_xref_lines": 20746,
+  "asm_data_xref_lines": 11122,
+  "segments": [
+   [
+    0,
+    16383,
+    "Boot"
+   ],
+   [
+    16384,
+    24575,
+    "Param1"
+   ],
+   [
+    24576,
+    32767,
+    "Param2"
+   ],
+   [
+    32768,
+    131071,
+    "Calibration"
+   ],
+   [
+    131072,
+    262143,
+    "OS1"
+   ],
+   [
+    262144,
+    393215,
+    "OS2"
+   ],
+   [
+    393216,
+    524287,
+    "OS3"
+   ],
+   [
+    524288,
+    589823,
+    "OS4"
+   ],
+   [
+    655360,
+    720895,
+    "OS5"
+   ],
+   [
+    786432,
+    851967,
+    "OS6"
+   ],
+   [
+    917504,
+    983039,
+    "OS7"
+   ],
+   [
+    16711680,
+    16777215,
+    "RAM_00"
+   ],
+   [
+    4294901760,
+    4294967295,
+    "RAM_FF"
+   ]
+  ],
+  "bin_sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+  "vector_table_first8_hex": "00ffce0000000440"
+ },
+ "strings": {
+  "ascii_runs_min4": 5014,
+  "ascii_chars_min4": 23355
+ },
+ "cpu32": {
+  "tbl_instruction_lines": 642,
+  "functions_with_tbl": 234
+ }
+}

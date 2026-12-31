@@ -1,0 +1,128 @@
+{
+  "analysed_bytes": 1048576,
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "populations": null,
+    "refusal_code": "empty_population_unproven",
+    "refusal_detail": "population `call_sites`: considered=0 with no named empty-ceiling — a trivial zero-population row proves nothing (a lazy tool can prove 1 of 1, or 0 of 0, and call it coverage); allow it only with `Population::empty_ceiling(<named reason>)`, the crash-silence negative-ceiling pattern",
+    "refused": true
+  },
+  "edge_count": 0,
+  "edges": [],
+  "entry_point": 4096,
+  "gap_bytes": 0,
+  "guards": [
+    "no `.pdata` exception directory; function starts are limited to entry/exports/descent, which cannot see indirect-only functions",
+    "no COFF symbol table in the image: its function names (if the toolchain wrote any) live in the sidecar PDB only",
+    "no sidecar loader supplied: the RSDS-named PDB was not consulted (an in-memory scan has no directory to search)",
+    "no symbol source named any function: COFF symbol table and sidecar PDB produced nothing, so every function stays anonymous — this is a limitation of the image, not of the scan",
+    "coverage gap in .s0: [0x1002, 0x101000) (1048574 bytes) not decoded — padding/non-code, unreachable through recovered direct calls/pointers/RTTI/jump tables, or an unresolved indirect target"
+  ],
+  "image_base": 0,
+  "limitations": [
+    "The graph covers only what recursive descent proves: nodes are discovered function starts and edges are direct call sites. Indirect calls and jumps — through jump tables, vtables, function pointers or the IAT (save for calls that land on a named import thunk) — are counted, never resolved: the callee is not guessed, and functions reachable only through those stops are invisible. Every indirect branch stop is reported, not resolved.",
+    "A call site is attributed to its enclosing function by position: the greatest known non-heuristic start at or below the site's address. When the true containing start was never discovered, the edge lands on that nearest predecessor and is counted as attributed, which can name the wrong caller.",
+    "A callee without a discovered start (jump-table-only, unresolved heuristic) still gets an edge but no node — the edge is real, the node is not claimed; the graph reports these as dangling call sites.",
+    "Addresses are file-image claims (image base + RVA) decoded from file bytes; they say nothing about runtime behaviour. Reachable / unreachable-from-root counts describe this graph, not the binary's true control flow.",
+    "segmented firmware image: mapped segments are adapted as absolute-address PE-backed sections (ImageBase 0); gaps are never read, IHEX/SREC carry no machine metadata so the arch choice is an assumption, and nodes/edges are limited to decoded segment bytes"
+  ],
+  "mapped_bytes": 1048576,
+  "node_count": 5,
+  "nodes": [
+    {
+      "address": 4096,
+      "confidence": "high",
+      "in_degree": 0,
+      "name": null,
+      "out_degree": 0,
+      "source": "entry"
+    },
+    {
+      "address": 152159,
+      "confidence": "low",
+      "in_degree": 0,
+      "name": null,
+      "out_degree": 0,
+      "source": "heuristic"
+    },
+    {
+      "address": 422650,
+      "confidence": "low",
+      "in_degree": 0,
+      "name": null,
+      "out_degree": 0,
+      "source": "heuristic"
+    },
+    {
+      "address": 422660,
+      "confidence": "low",
+      "in_degree": 0,
+      "name": null,
+      "out_degree": 0,
+      "source": "heuristic"
+    },
+    {
+      "address": 549824,
+      "confidence": "low",
+      "in_degree": 0,
+      "name": null,
+      "out_degree": 0,
+      "source": "heuristic"
+    }
+  ],
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\image-base1000.srec",
+  "provider": "native",
+  "root_count": 1,
+  "roots": [
+    4096
+  ],
+  "segmented_image": {
+    "address_span": {
+      "end": 1052672,
+      "span_bytes": 1048576,
+      "start": 4096
+    },
+    "base_address": null,
+    "checksum_errors": [],
+    "checksum_valid": true,
+    "entry_address": 5184,
+    "format": "srec",
+    "gap_bytes": 0,
+    "gap_count": 0,
+    "gaps": [],
+    "mapped_bytes": 1048576,
+    "overlaps_identical": [],
+    "raw_length": 3145756,
+    "segment_count": 1,
+    "segments": [
+      {
+        "end": 1052672,
+        "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+        "size": 1048576,
+        "start": 4096,
+        "start_hex": "0x1000"
+      }
+    ],
+    "sha256_logical_map": "21f28533a0d7a6c37e267377173ee5ac86a38c5a7ad9301423737a7001576206",
+    "sha256_raw": "3c014563be59cf6707a1b5efec008bf5ad764d69d6d01832bac3499bf01f45f0",
+    "srec_count_records": [],
+    "srec_header": null
+  },
+  "totals": {
+    "back_edges": 0,
+    "call_sites_into_rejected_targets": 0,
+    "edges": 0,
+    "edges_truncated": false,
+    "import_calls_resolved": 0,
+    "indirect_branch_stops": 0,
+    "max_edges": 100000,
+    "nodes": 5,
+    "reachable_from_root": 1,
+    "rejected_call_targets": 0,
+    "roots": 1,
+    "self_call_sites": 0,
+    "unattributed_call_sites": 0,
+    "unreachable_from_root": 4
+  },
+  "truncated": false
+}

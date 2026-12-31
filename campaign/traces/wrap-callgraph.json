@@ -1,0 +1,58 @@
+{
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "refusal_code": "not_provable_complete_claim",
+    "refusal_detail": "population `nodes`: not_provable coexists with proved == considered (1) — a complete claim and an unbounded claim on the same population; the unbounded claim must go or the numbers must not be complete",
+    "refused": true
+  },
+  "edge_count": 0,
+  "edges": [],
+  "entry_point": 1088,
+  "guards": [
+    "the section table names no SHF_EXECINSTR-backed section; the 1 R+X PT_LOAD segment(s) are scanned instead (evidence-only rule unchanged)",
+    "machine Motorola MC68000 (0x0004): starts come from the image's own evidence only (symbol table, .eh_frame, entry point); the recursive descent that follows calls is x86/x64 and was not run, so extents and call targets are not claimed for this image",
+    "coverage gap in PT_LOAD@0x0: [0x0, 0x100000) (1048576 bytes) not decoded — padding/non-code, unreachable through recovered direct calls/pointers/RTTI/jump tables, or an unresolved indirect target"
+  ],
+  "image_base": 0,
+  "limitations": [
+    "The graph covers only what recursive descent proves: nodes are discovered function starts and edges are direct call sites. Indirect calls and jumps — through jump tables, vtables, function pointers or the IAT (save for calls that land on a named import thunk) — are counted, never resolved: the callee is not guessed, and functions reachable only through those stops are invisible. Every indirect branch stop is reported, not resolved.",
+    "A call site is attributed to its enclosing function by position: the greatest known non-heuristic start at or below the site's address. When the true containing start was never discovered, the edge lands on that nearest predecessor and is counted as attributed, which can name the wrong caller.",
+    "A callee without a discovered start (jump-table-only, unresolved heuristic) still gets an edge but no node — the edge is real, the node is not claimed; the graph reports these as dangling call sites.",
+    "Addresses are file-image claims (image base + RVA) decoded from file bytes; they say nothing about runtime behaviour. Reachable / unreachable-from-root counts describe this graph, not the binary's true control flow.",
+    "ELF call graph: nodes are function_scan's evidence-seeded starts (symtab/dynsym, .eh_frame/exception evidence, entry, decoded call/tail targets) and edges are the direct call/tail sites its per-architecture decoder proves; x86-64 uses descriptor descent while AArch64/ARM32/MIPS use their own decoders, and indirect calls, jump-table targets and vtable calls remain unresolved rather than guessed."
+  ],
+  "node_count": 1,
+  "nodes": [
+    {
+      "address": 1088,
+      "confidence": "high",
+      "in_degree": 0,
+      "name": null,
+      "out_degree": 0,
+      "source": "entry"
+    }
+  ],
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\wrapped-m68k.elf",
+  "provider": "native",
+  "root_count": 1,
+  "roots": [
+    1088
+  ],
+  "totals": {
+    "back_edges": 0,
+    "call_sites_into_rejected_targets": 0,
+    "edges": 0,
+    "edges_truncated": false,
+    "import_calls_resolved": 0,
+    "indirect_branch_stops": 0,
+    "max_edges": 100000,
+    "nodes": 1,
+    "reachable_from_root": 1,
+    "rejected_call_targets": 0,
+    "roots": 1,
+    "self_call_sites": 0,
+    "unattributed_call_sites": 0,
+    "unreachable_from_root": 0
+  },
+  "truncated": false
+}

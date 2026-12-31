@@ -1,0 +1,2 @@
+{"error":{"code":"provider_error","details":{"argv":["call","disassemble","{\"path\":\"binaries/12587603-2004-Corvette-M6.bin\",\"arch\":\"m68k\",\"offset\":0,\"length\":128,\"base_address\":0,\"count\":40}"],"cwd":"F:\\phy6-code\\ecu\\12587603-Locutus"},"message":"tool `disassemble` via provider `native`: execution failed: sleigh-disasm-failed: upstream error: r0x00000000: Unable to resolve constructor"},"ok":false}
+error: tool `disassemble` via provider `native`: execution failed: sleigh-disasm-failed: upstream error: r0x00000000: Unable to resolve constructor

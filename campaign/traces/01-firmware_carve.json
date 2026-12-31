@@ -1,0 +1,37 @@
+{
+  "capture": {
+    "stderr_lost": false,
+    "stderr_truncated": false,
+    "stdout_lost": false,
+    "stdout_truncated": false,
+    "streams_complete": true,
+    "timed_out": false
+  },
+  "clean_exit": true,
+  "complete": true,
+  "count": 0,
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "count_assert": true,
+    "populations": {
+      "signature_hits": {
+        "elements_considered": 0,
+        "elements_proved": 0,
+        "elements_skipped": 0,
+        "empty_ceiling": "the engine reported zero signature hits for this run — never read as 'nothing is embedded anywhere': an incomplete capture, a scan that never ran, or a signature the catalogue lacks would all also read zero",
+        "skipped_by_reason": {}
+      }
+    }
+  },
+  "duration_ms": 31,
+  "engine": "binwalk",
+  "exit_code": 0,
+  "hits": [],
+  "incompleteness": null,
+  "limitations": [
+    "Carving locates candidate embedded files by signature. A hit is a candidate, not a verified extraction: offsets can coincide with compressed data, and nothing validates that the carved bytes form a working file."
+  ],
+  "no_signatures_found": true,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "provider": "binwalk"
+}

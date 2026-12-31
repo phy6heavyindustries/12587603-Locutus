@@ -1,0 +1,84 @@
+{
+  "arch": null,
+  "bits": null,
+  "blake3": "b476cd9cd97e9ddff327ba7c9a09c50c47294782beb5d20197151ff33fcca59e",
+  "container": null,
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "count_assert": true,
+    "populations": {
+      "parsed_sections": {
+        "elements_considered": 0,
+        "elements_proved": 0,
+        "elements_skipped": 0,
+        "empty_ceiling": "no structured parser accepted this container, so there are no parsed sections to account — the magic-fallback path identifies by magic bytes only; never read as 'the file has no sections': the sections may exist under a parser this build does not carry",
+        "skipped_by_reason": {}
+      }
+    }
+  },
+  "definitions": {
+    "annotations": [],
+    "artifact_mapping": {
+      "annotations_total": 0,
+      "annotations_with_address": 0,
+      "artifact_bytes": 1048576,
+      "checksum_regions": 0,
+      "checksum_regions_out_of_range": 0,
+      "in_data": 0,
+      "in_executable": 0,
+      "in_range": 0,
+      "in_raw": 0,
+      "in_segment": 0,
+      "max_end": 0,
+      "no_address": 0,
+      "note": "Annotation addresses are mapped as declared offsets only; no values are read, computed or invented from equations.",
+      "out_of_range": 0,
+      "out_of_range_samples": [],
+      "range_basis": "raw_file_offset_range: [0, artifact_bytes); no section/segment classification available",
+      "regions": [
+        {
+          "end": 1048576,
+          "kind": "raw",
+          "name": "raw_file",
+          "start": 0
+        }
+      ]
+    },
+    "checksums": [],
+    "note": "annotations and checksum regions are labelled facts only; unsupported constructs are named refusals and no checksum/transform/DLL is executed",
+    "records": [
+      {
+        "address": 4294901760,
+        "layout": [
+          {
+            "length": 4,
+            "name": "f",
+            "offset": 0
+          }
+        ],
+        "name": "OutOfRangeRecord"
+      }
+    ],
+    "schema": "locutus.definitions.v1",
+    "unsupported": []
+  },
+  "format": "unknown",
+  "limitations": [
+    "Format, architecture and section boundaries come from the file's own headers. A deliberately malformed or hostile header can be misidentified or rejected outright. The section list reports what the header claims, not verified byte ranges, so a lying header yields a confidently wrong map. Delphi binary TPF0 form resources and `.smLng` form/component tables are decoded only when explicitly requested through `pe_resources` (`decode_dfm`, `smlng_path`); `binary_overview` does not decode them, and Delphi native VMT/RTTI tables are not modelled by this build."
+  ],
+  "magic_hex": "00ffce00000004400000055c0000055c",
+  "note": "structured parse unavailable: unsupported format: unrecognised container: an unrecognised container (magic 0x4004000000ceff00)",
+  "path": "\\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "provider": "magic-fallback",
+  "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+  "size": 1048576,
+  "technique_playbook": {
+    "reason": "no structured parser accepted the file; playbook modules are not derived from unparsed data bytes",
+    "status": "not_applicable"
+  },
+  "technique_signals": {
+    "opt_in": "pass scan_unparsed_technique_signals:true to run the raw string scan",
+    "reason": "no structured parser accepted the file; string scan of data bytes is not technique evidence",
+    "status": "not_applicable"
+  }
+}

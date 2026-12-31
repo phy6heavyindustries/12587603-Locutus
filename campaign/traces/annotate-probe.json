@@ -1,0 +1,11 @@
+{
+  "schema": "locutus.annotations/1",
+  "binary_sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+  "names": {
+    "0x8442": "K_MAIN_VOLUMETRIC_EFFICIENCY"
+  },
+  "comments": {},
+  "types": {
+    "K_MAIN_VOLUMETRIC_EFFICIENCY": "int K_MAIN_VOLUMETRIC_EFFICIENCY;"
+  }
+}

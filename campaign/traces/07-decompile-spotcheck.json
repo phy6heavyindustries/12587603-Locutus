@@ -1,0 +1,1492 @@
+{
+  "analysis_budget_ms": 179829,
+  "annotation_index_total": 6700,
+  "annotations": {
+    "0x12fd4": {
+      "aliases": [
+        "SPARK_ADVANCE_KE_SHIFT_DR_TO_PN_RAMP"
+      ],
+      "icf_shared": false,
+      "name": "SPARK_ADVANCE_KE_SHIFT_DR_TO_PN_RAMP",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x12fd8": {
+      "aliases": [
+        "SPARK_ADVANCE_KE_SHIFT_PN_TO_DR_RAMP"
+      ],
+      "icf_shared": false,
+      "name": "SPARK_ADVANCE_KE_SHIFT_PN_TO_DR_RAMP",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1626": {
+      "aliases": [
+        "sub_1626"
+      ],
+      "icf_shared": false,
+      "name": "sub_1626",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1634": {
+      "aliases": [
+        "sub_1634"
+      ],
+      "icf_shared": false,
+      "name": "sub_1634",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1961c": {
+      "aliases": [
+        "TRANS_IO_KE_TRANSFER_CASE_RATIO"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_TRANSFER_CASE_RATIO",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1961e": {
+      "aliases": [
+        "TRANS_IO_KE_TRANSMISSION_TYPE"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_TRANSMISSION_TYPE",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x19624": {
+      "aliases": [
+        "TRANS_IO_KE_CLUTCH_SWITCH_TYPE"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_CLUTCH_SWITCH_TYPE",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1962e": {
+      "aliases": [
+        "TRANS_IO_KE_RPM_DROP"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_RPM_DROP",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x19630": {
+      "aliases": [
+        "TRANS_IO_KE_RPM_RISE"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_RPM_RISE",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x19632": {
+      "aliases": [
+        "TRANS_IO_KE_SF_PULSES_PER_REVOLUTION"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_SF_PULSES_PER_REVOLUTION",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x19636": {
+      "aliases": [
+        "TRANS_IO_KE_NEUTRAL_START_SWITCH_EQUIPPED"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_NEUTRAL_START_SWITCH_EQUIPPED",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x19666": {
+      "aliases": [
+        "TRANS_IO_KE_MANUAL_MODE_ALLOWED"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_MANUAL_MODE_ALLOWED",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x19667": {
+      "aliases": [
+        "TRANS_IO_KE_MNP_TYPE"
+      ],
+      "icf_shared": false,
+      "name": "TRANS_IO_KE_MNP_TYPE",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1f77a": {
+      "aliases": [
+        "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT"
+      ],
+      "icf_shared": false,
+      "name": "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1f77c": {
+      "aliases": [
+        "VEH_SYS_KE_DRIVETRAIN_TYPE"
+      ],
+      "icf_shared": false,
+      "name": "VEH_SYS_KE_DRIVETRAIN_TYPE",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x1f77d": {
+      "aliases": [
+        "VEH_SYS_KE_PLATFORM"
+      ],
+      "icf_shared": false,
+      "name": "VEH_SYS_KE_PLATFORM",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x2696e": {
+      "aliases": [
+        "sub_2696E"
+      ],
+      "icf_shared": false,
+      "name": "sub_2696E",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x26994": {
+      "aliases": [
+        "SurfaceTableLookup"
+      ],
+      "icf_shared": false,
+      "name": "SurfaceTableLookup",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x276d4": {
+      "aliases": [
+        "sub_276D4"
+      ],
+      "icf_shared": false,
+      "name": "sub_276D4",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x30566": {
+      "aliases": [
+        "sub_30566"
+      ],
+      "icf_shared": false,
+      "name": "sub_30566",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x3090c": {
+      "aliases": [
+        "sub_3090C"
+      ],
+      "icf_shared": false,
+      "name": "sub_3090C",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x39f12": {
+      "aliases": [
+        "sub_39F12"
+      ],
+      "icf_shared": false,
+      "name": "sub_39F12",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x3a754": {
+      "aliases": [
+        "sub_3A754"
+      ],
+      "icf_shared": false,
+      "name": "sub_3A754",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x3cd16": {
+      "aliases": [
+        "sub_3CD16"
+      ],
+      "icf_shared": false,
+      "name": "sub_3CD16",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x54c": {
+      "aliases": [
+        "sub_54C"
+      ],
+      "icf_shared": false,
+      "name": "sub_54C",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x76a": {
+      "aliases": [
+        "sub_76A"
+      ],
+      "icf_shared": false,
+      "name": "sub_76A",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x77a": {
+      "aliases": [
+        "sub_77A"
+      ],
+      "icf_shared": false,
+      "name": "sub_77A",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x7e2": {
+      "aliases": [
+        "sub_7E2"
+      ],
+      "icf_shared": false,
+      "name": "sub_7E2",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x81f74": {
+      "aliases": [
+        "sub_81F74"
+      ],
+      "icf_shared": false,
+      "name": "sub_81F74",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x81fbc": {
+      "aliases": [
+        "sub_81FBC"
+      ],
+      "icf_shared": false,
+      "name": "sub_81FBC",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8201a": {
+      "aliases": [
+        "sub_8201A"
+      ],
+      "icf_shared": false,
+      "name": "sub_8201A",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x82046": {
+      "aliases": [
+        "sub_82046"
+      ],
+      "icf_shared": false,
+      "name": "sub_82046",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x838ca": {
+      "aliases": [
+        "sub_838CA"
+      ],
+      "icf_shared": false,
+      "name": "sub_838CA",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x83986": {
+      "aliases": [
+        "sub_83986"
+      ],
+      "icf_shared": false,
+      "name": "sub_83986",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xa52": {
+      "aliases": [
+        "sub_A52"
+      ],
+      "icf_shared": false,
+      "name": "sub_A52",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xaa0": {
+      "aliases": [
+        "sub_AA0"
+      ],
+      "icf_shared": false,
+      "name": "sub_AA0",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbb3a": {
+      "aliases": [
+        "FUEL_CU_KE_CLUTCH_THROTTLE_DECREASE"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_CLUTCH_THROTTLE_DECREASE",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbb3c": {
+      "aliases": [
+        "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbb3e": {
+      "aliases": [
+        "FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xd6e": {
+      "aliases": [
+        "sub_D6E"
+      ],
+      "icf_shared": false,
+      "name": "sub_D6E",
+      "sources": [
+        "symbol_map"
+      ]
+    }
+  },
+  "annotations_scope": "relevant",
+  "budget": {
+    "analysis_budget_ms": 179829,
+    "analysis_floor_ms": 90000,
+    "max_wall_seconds": 180,
+    "setup_budget_share": 90000,
+    "setup_budget_share_pct": 50,
+    "setup_ms": 171,
+    "setup_overran_share": false
+  },
+  "cache_id": "inprocess-ghidra-decompiler-2.1.0",
+  "duration_ms": 4214,
+  "elapsed_ms": 4214,
+  "engine": {
+    "engine_reuse": {
+      "build_ms": 168,
+      "built_this_call": true,
+      "hits": 0,
+      "invalidations": 0,
+      "misses": 1,
+      "mode": "resident"
+    },
+    "engine_version": "2.1.0",
+    "inventory_policy": "selector-seeded-v1",
+    "inventory_scan": {
+      "guards": [
+        "narrow selector inventory: only the explicit 0x address selectors were seeded; no analysis inventory scan ran; name selectors need the full inventory or inventory_path"
+      ],
+      "policy": "selector-seeded-v1",
+      "seeded": 5,
+      "selector_mode": true
+    },
+    "language": "68000:BE:32:default:default",
+    "mode": "inprocess",
+    "protocol": "locutus-inprocess-decompile-v1",
+    "provider": "ghidra-rust"
+  },
+  "exhausted_phase": null,
+  "inventory_functions": 6,
+  "items": [
+    {
+      "address": "0x30566",
+      "annotations": [
+        {
+          "address": "0x30566",
+          "aliases": [
+            "sub_30566"
+          ],
+          "name": "sub_30566",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_30566"
+        },
+        {
+          "address": "0x1961e",
+          "aliases": [
+            "TRANS_IO_KE_TRANSMISSION_TYPE"
+          ],
+          "name": "TRANS_IO_KE_TRANSMISSION_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001961e"
+        },
+        {
+          "address": "0xbb3a",
+          "aliases": [
+            "FUEL_CU_KE_CLUTCH_THROTTLE_DECREASE"
+          ],
+          "name": "FUEL_CU_KE_CLUTCH_THROTTLE_DECREASE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bb3a"
+        },
+        {
+          "address": "0xbb3e",
+          "aliases": [
+            "FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW"
+          ],
+          "name": "FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bb3e"
+        },
+        {
+          "address": "0xbb3c",
+          "aliases": [
+            "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY"
+          ],
+          "name": "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bb3c"
+        },
+        {
+          "address": "0xbb3e",
+          "aliases": [
+            "FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW"
+          ],
+          "name": "FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bb3e"
+        },
+        {
+          "address": "0xbb3c",
+          "aliases": [
+            "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY"
+          ],
+          "name": "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bb3c"
+        },
+        {
+          "address": "0xbb3c",
+          "aliases": [
+            "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY"
+          ],
+          "name": "FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bb3c"
+        },
+        {
+          "address": "0x3090c",
+          "aliases": [
+            "sub_3090C"
+          ],
+          "name": "sub_3090C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3090C"
+        }
+      ],
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_30566",
+      "name_aliases": [
+        "sub_30566"
+      ],
+      "name_source": "symbol_annotation",
+      "pseudocode": "\nundefined8 sub_30566(void)\n\n{\n  undefined4 in_D0;\n  undefined4 in_D1;\n  ushort uVar1;\n  bool bVar2;\n  \n  if (TRANS_IO_KE_TRANSMISSION_TYPE == '\\x02') {\n    uVar1 = DAT_ffffa94a - DAT_ffffab66;\n    if (DAT_ffffa94a < DAT_ffffab66) {\n      uVar1 = 0;\n    }\n    if (FUEL_CU_KE_CLUTCH_THROTTLE_DECREASE < uVar1) {\n      DAT_ffffa94c = 0;\n    }\n    else {\n      bVar2 = 0xfffd < DAT_ffffa94c;\n      DAT_ffffa94c = DAT_ffffa94c + 2;\n      if (bVar2) {\n        DAT_ffffa94c = 0xffff;\n      }\n    }\n    DAT_ffffa94a = DAT_ffffa948;\n    DAT_ffffa948 = DAT_ffffab66;\n    bVar2 = DAT_ffffa95a < 2;\n    DAT_ffffa95a = DAT_ffffa95a - 2;\n    if (bVar2) {\n      DAT_ffffa95a = 0;\n    }\n    bVar2 = 0xfffd < DAT_ffffa95e;\n    DAT_ffffa95e = DAT_ffffa95e + 2;\n    if (bVar2) {\n      DAT_ffffa95e = 0xffff;\n    }\n    DAT_ffffa96b = DAT_ffffa3ac == '\\0';\n    if (((DAT_ffffa96c != '\\0') && (!(bool)DAT_ffffa96b)) && (DAT_ffffa95a == 0)) {\n      DAT_ffffa95e = 0;\n    }\n    if (((DAT_ffffa95e == 0) && (DAT_ffffa94c != 0)) &&\n       ((DAT_ffffa94c < FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW && (DAT_ffffa938 == '\\0')))) {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY;\n      DAT_ffffa952 = 0;\n    }\n    else if ((((bool)DAT_ffffa96b) || (DAT_ffffa938 != '\\0')) ||\n            ((DAT_ffffa94c != 0 || ((FUEL_CU_KE_CLUTCH_THROTTLE_WINDOW <= DAT_ffffa95e || (DAT_ffffa95a != 0)))))) {\n      if (((bool)DAT_ffffa96b) && (DAT_ffffa938 == '\\0')) {\n        DAT_ffffa936 = '\\0';\n      }\n    }\n    else {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY - DAT_ffffa95e;\n      if (FUEL_CU_KE_CLUTCH_DFCO_REENABLE_DELAY < DAT_ffffa95e) {\n        DAT_ffffa95a = 0;\n      }\n      DAT_ffffa952 = DAT_ffffa95e;\n    }\n    DAT_ffffa96c = DAT_ffffa96b;\n  }\n  else if (DAT_ffffa936 != '\\0') {\n    DAT_ffffa936 = '\\0';\n  }\n  sub_3090C();\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "raw_name": "FUN_30566",
+      "raw_pseudocode": "\nundefined8 FUN_30566(void)\n\n{\n  undefined4 in_D0;\n  undefined4 in_D1;\n  ushort uVar1;\n  bool bVar2;\n  \n  if (DAT_0001961e == '\\x02') {\n    uVar1 = DAT_ffffa94a - DAT_ffffab66;\n    if (DAT_ffffa94a < DAT_ffffab66) {\n      uVar1 = 0;\n    }\n    if (DAT_0000bb3a < uVar1) {\n      DAT_ffffa94c = 0;\n    }\n    else {\n      bVar2 = 0xfffd < DAT_ffffa94c;\n      DAT_ffffa94c = DAT_ffffa94c + 2;\n      if (bVar2) {\n        DAT_ffffa94c = 0xffff;\n      }\n    }\n    DAT_ffffa94a = DAT_ffffa948;\n    DAT_ffffa948 = DAT_ffffab66;\n    bVar2 = DAT_ffffa95a < 2;\n    DAT_ffffa95a = DAT_ffffa95a - 2;\n    if (bVar2) {\n      DAT_ffffa95a = 0;\n    }\n    bVar2 = 0xfffd < DAT_ffffa95e;\n    DAT_ffffa95e = DAT_ffffa95e + 2;\n    if (bVar2) {\n      DAT_ffffa95e = 0xffff;\n    }\n    DAT_ffffa96b = DAT_ffffa3ac == '\\0';\n    if (((DAT_ffffa96c != '\\0') && (!(bool)DAT_ffffa96b)) && (DAT_ffffa95a == 0)) {\n      DAT_ffffa95e = 0;\n    }\n    if (((DAT_ffffa95e == 0) && (DAT_ffffa94c != 0)) &&\n       ((DAT_ffffa94c < DAT_0000bb3e && (DAT_ffffa938 == '\\0')))) {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = DAT_0000bb3c;\n      DAT_ffffa952 = 0;\n    }\n    else if ((((bool)DAT_ffffa96b) || (DAT_ffffa938 != '\\0')) ||\n            ((DAT_ffffa94c != 0 || ((DAT_0000bb3e <= DAT_ffffa95e || (DAT_ffffa95a != 0)))))) {\n      if (((bool)DAT_ffffa96b) && (DAT_ffffa938 == '\\0')) {\n        DAT_ffffa936 = '\\0';\n      }\n    }\n    else {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = DAT_0000bb3c - DAT_ffffa95e;\n      if (DAT_0000bb3c < DAT_ffffa95e) {\n        DAT_ffffa95a = 0;\n      }\n      DAT_ffffa952 = DAT_ffffa95e;\n    }\n    DAT_ffffa96c = DAT_ffffa96b;\n  }\n  else if (DAT_ffffa936 != '\\0') {\n    DAT_ffffa936 = '\\0';\n  }\n  FUN_3090C();\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "selector": "0x30566",
+      "signature": "undefined8(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    },
+    {
+      "address": "0x39f12",
+      "annotations": [
+        {
+          "address": "0x39f12",
+          "aliases": [
+            "sub_39F12"
+          ],
+          "name": "sub_39F12",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_39F12"
+        },
+        {
+          "address": "0x3cd16",
+          "aliases": [
+            "sub_3CD16"
+          ],
+          "name": "sub_3CD16",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3cd16"
+        },
+        {
+          "address": "0x3cd16",
+          "aliases": [
+            "sub_3CD16"
+          ],
+          "name": "sub_3CD16",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3cd16"
+        },
+        {
+          "address": "0x276d4",
+          "aliases": [
+            "sub_276D4"
+          ],
+          "name": "sub_276D4",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_276d4"
+        },
+        {
+          "address": "0x3cd16",
+          "aliases": [
+            "sub_3CD16"
+          ],
+          "name": "sub_3CD16",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3cd16"
+        },
+        {
+          "address": "0x276d4",
+          "aliases": [
+            "sub_276D4"
+          ],
+          "name": "sub_276D4",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_276d4"
+        },
+        {
+          "address": "0x3cd16",
+          "aliases": [
+            "sub_3CD16"
+          ],
+          "name": "sub_3CD16",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3cd16"
+        },
+        {
+          "address": "0x3cd16",
+          "aliases": [
+            "sub_3CD16"
+          ],
+          "name": "sub_3CD16",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3cd16"
+        },
+        {
+          "address": "0x3cd16",
+          "aliases": [
+            "sub_3CD16"
+          ],
+          "name": "sub_3CD16",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3cd16"
+        },
+        {
+          "address": "0x12fd4",
+          "aliases": [
+            "SPARK_ADVANCE_KE_SHIFT_DR_TO_PN_RAMP"
+          ],
+          "name": "SPARK_ADVANCE_KE_SHIFT_DR_TO_PN_RAMP",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00012fd4"
+        },
+        {
+          "address": "0x3cd16",
+          "aliases": [
+            "sub_3CD16"
+          ],
+          "name": "sub_3CD16",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3cd16"
+        },
+        {
+          "address": "0x12fd8",
+          "aliases": [
+            "SPARK_ADVANCE_KE_SHIFT_PN_TO_DR_RAMP"
+          ],
+          "name": "SPARK_ADVANCE_KE_SHIFT_PN_TO_DR_RAMP",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00012fd8"
+        },
+        {
+          "address": "0x26994",
+          "aliases": [
+            "SurfaceTableLookup"
+          ],
+          "name": "SurfaceTableLookup",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_26994"
+        },
+        {
+          "address": "0x26994",
+          "aliases": [
+            "SurfaceTableLookup"
+          ],
+          "name": "SurfaceTableLookup",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_26994"
+        }
+      ],
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_39F12",
+      "name_aliases": [
+        "sub_39F12"
+      ],
+      "name_source": "symbol_annotation",
+      "pseudocode": "\nundefined8 sub_39F12(void)\n\n{\n  undefined4 in_D0;\n  int iVar1;\n  char cVar2;\n  undefined4 in_D1;\n  short extraout_A1w;\n  bool bVar3;\n  \n  bVar3 = 4 < DAT_ffffa3af;\n  if (((((DAT_ffff984e == '\\0') && (bVar3)) && (DAT_ffff98d0 != '\\0')) &&\n      ((DAT_ffff98d3 != '\\0' && (DAT_ffff98d7 != '\\0')))) ||\n     ((((DAT_ffff984e == '\\0' && ((!bVar3 && (DAT_ffff98d0 == '\\0')))) && (DAT_ffff98d3 != '\\0')) &&\n      (DAT_ffff98d7 != '\\0')))) {\n    DAT_ffff983a = sub_3CD16();\n    DAT_ffff98d5 = '\\0';\n    DAT_ffff98d2 = '\\0';\n    DAT_ffff98d4 = '\\0';\n    DAT_ffff98d8 = '\\0';\n    DAT_ffff98d9 = '\\0';\n    DAT_ffff98d6 = '\\0';\n    DAT_ffff984a = DAT_ffff983a;\n    DAT_ffff98d0 = bVar3;\n    goto LAB_3a2a2;\n  }\n  if (DAT_ffff984e == '\\0') {\n    if ((((!bVar3) && (DAT_ffff98d0 != '\\0')) && (DAT_ffff98d3 != '\\0')) &&\n       ((DAT_ffff98d5 == '\\0' && (DAT_ffff98d2 == '\\0')))) {\n      DAT_ffff983a = sub_3CD16();\n      DAT_ffff98d5 = '\\x01';\n      DAT_ffff98d3 = '\\0';\n      DAT_ffff98a0 = DAT_ffffb544;\n      DAT_ffff984a = DAT_ffff983a;\n      goto LAB_3a2a2;\n    }\n    if (((!bVar3) && (DAT_ffff98d0 != '\\0')) && ((DAT_ffff98d5 != '\\0' && (DAT_ffff98d2 == '\\0'))))\n    {\n      cVar2 = sub_276D4();\n      if (cVar2 != '\\0') {\n        DAT_ffff98d5 = '\\0';\n        DAT_ffff98d4 = '\\x01';\n      }\n      goto LAB_3a2a2;\n    }\n    if ((((bVar3) || (DAT_ffff98d0 == '\\0')) || (DAT_ffff98d4 == '\\0')) ||\n       ((DAT_ffff98d2 != '\\0' || (DAT_ffff98d3 != '\\0')))) {\n      if (((bVar3) && ((DAT_ffff98d0 == '\\0' && (DAT_ffff98d7 != '\\0')))) &&\n         ((DAT_ffff98d9 == '\\0' && (DAT_ffff98d6 == '\\0')))) {\n        DAT_ffff983a = sub_3CD16();\n        DAT_ffff98d9 = '\\x01';\n        DAT_ffff98d7 = '\\0';\n        DAT_ffff9882 = DAT_ffffb544;\n        DAT_ffff984a = DAT_ffff983a;\n        goto LAB_3a2a2;\n      }\n      if ((((bVar3) && (DAT_ffff98d0 == '\\0')) && (DAT_ffff98d9 != '\\0')) && (DAT_ffff98d6 == '\\0'))\n      {\n        cVar2 = sub_276D4();\n        if (cVar2 != '\\0') {\n          DAT_ffff98d9 = '\\0';\n          DAT_ffff98d8 = '\\x01';\n        }\n        goto LAB_3a2a2;\n      }\n      if (((!bVar3) || (DAT_ffff98d0 != '\\0')) ||\n         ((DAT_ffff98d8 == '\\0' || ((DAT_ffff98d6 != '\\0' || (DAT_ffff98d7 != '\\0')))))) {\n        if ((bVar3) &&\n           ((DAT_ffff98d0 != '\\0' &&\n            (((DAT_ffff98d5 != '\\0' || (DAT_ffff98d4 == '\\0')) || (DAT_ffff98d2 == '\\0')))))) {\n          DAT_ffff983a = sub_3CD16();\n          DAT_ffff98d3 = '\\x01';\n          DAT_ffff984a = DAT_ffff983a;\n        }\n        else if (((!bVar3) && (DAT_ffff98d0 == '\\0')) &&\n                ((DAT_ffff98d9 != '\\0' || ((DAT_ffff98d8 == '\\0' || (DAT_ffff98d6 == '\\0')))))) {\n          DAT_ffff983a = sub_3CD16();\n          DAT_ffff98d7 = '\\x01';\n          DAT_ffff984a = DAT_ffff983a;\n        }\n        goto LAB_3a2a2;\n      }\n      DAT_ffff984a = sub_3CD16();\n      DAT_ffff983a = DAT_ffff983a - SPARK_ADVANCE_KE_SHIFT_DR_TO_PN_RAMP;\n      if (DAT_ffff983a <= DAT_ffff984a) {\n        DAT_ffff98d6 = '\\x01';\n        DAT_ffff983a = DAT_ffff984a;\n        goto LAB_3a210;\n      }\n    }\n    else {\n      DAT_ffff984a = sub_3CD16();\n      DAT_ffff983a = SPARK_ADVANCE_KE_SHIFT_PN_TO_DR_RAMP + DAT_ffff983a;\n      if (DAT_ffff984a <= DAT_ffff983a) {\n        DAT_ffff98d2 = '\\x01';\n        DAT_ffff98d3 = '\\x01';\n        DAT_ffff983a = DAT_ffff984a;\n        goto LAB_3a116;\n      }\n    }\n    DAT_ffff984a = DAT_ffff983a;\n  }\n  else {\n    SurfaceTableLookup();\n    DAT_ffff984a = SurfaceTableLookup();\n    DAT_ffff9858 = (short)((uint)(ushort)(0x1000 - DAT_ffff82da) * (uint)DAT_ffff989a >> 0xc);\n    iVar1 = (int)(short)(DAT_ffff984a - extraout_A1w) * (int)DAT_ffff9858;\n    if (iVar1 < 0) {\n      iVar1 = iVar1 + 0xfff;\n    }\n    DAT_ffff98a0 = DAT_ffffb544 + 800;\n    DAT_ffff9882 = DAT_ffffb544 + 800;\n    DAT_ffff98d3 = '\\x01';\n    DAT_ffff983a = DAT_ffff984a - (short)(iVar1 >> 0xc);\nLAB_3a210:\n    DAT_ffff98d7 = '\\x01';\nLAB_3a116:\n    DAT_ffff98d0 = bVar3;\n  }\nLAB_3a2a2:\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "raw_name": "FUN_39F12",
+      "raw_pseudocode": "\nundefined8 FUN_39F12(void)\n\n{\n  undefined4 in_D0;\n  int iVar1;\n  char cVar2;\n  undefined4 in_D1;\n  short extraout_A1w;\n  bool bVar3;\n  \n  bVar3 = 4 < DAT_ffffa3af;\n  if (((((DAT_ffff984e == '\\0') && (bVar3)) && (DAT_ffff98d0 != '\\0')) &&\n      ((DAT_ffff98d3 != '\\0' && (DAT_ffff98d7 != '\\0')))) ||\n     ((((DAT_ffff984e == '\\0' && ((!bVar3 && (DAT_ffff98d0 == '\\0')))) && (DAT_ffff98d3 != '\\0')) &&\n      (DAT_ffff98d7 != '\\0')))) {\n    DAT_ffff983a = FUN_3cd16();\n    DAT_ffff98d5 = '\\0';\n    DAT_ffff98d2 = '\\0';\n    DAT_ffff98d4 = '\\0';\n    DAT_ffff98d8 = '\\0';\n    DAT_ffff98d9 = '\\0';\n    DAT_ffff98d6 = '\\0';\n    DAT_ffff984a = DAT_ffff983a;\n    DAT_ffff98d0 = bVar3;\n    goto LAB_3a2a2;\n  }\n  if (DAT_ffff984e == '\\0') {\n    if ((((!bVar3) && (DAT_ffff98d0 != '\\0')) && (DAT_ffff98d3 != '\\0')) &&\n       ((DAT_ffff98d5 == '\\0' && (DAT_ffff98d2 == '\\0')))) {\n      DAT_ffff983a = FUN_3cd16();\n      DAT_ffff98d5 = '\\x01';\n      DAT_ffff98d3 = '\\0';\n      DAT_ffff98a0 = DAT_ffffb544;\n      DAT_ffff984a = DAT_ffff983a;\n      goto LAB_3a2a2;\n    }\n    if (((!bVar3) && (DAT_ffff98d0 != '\\0')) && ((DAT_ffff98d5 != '\\0' && (DAT_ffff98d2 == '\\0'))))\n    {\n      cVar2 = FUN_276d4();\n      if (cVar2 != '\\0') {\n        DAT_ffff98d5 = '\\0';\n        DAT_ffff98d4 = '\\x01';\n      }\n      goto LAB_3a2a2;\n    }\n    if ((((bVar3) || (DAT_ffff98d0 == '\\0')) || (DAT_ffff98d4 == '\\0')) ||\n       ((DAT_ffff98d2 != '\\0' || (DAT_ffff98d3 != '\\0')))) {\n      if (((bVar3) && ((DAT_ffff98d0 == '\\0' && (DAT_ffff98d7 != '\\0')))) &&\n         ((DAT_ffff98d9 == '\\0' && (DAT_ffff98d6 == '\\0')))) {\n        DAT_ffff983a = FUN_3cd16();\n        DAT_ffff98d9 = '\\x01';\n        DAT_ffff98d7 = '\\0';\n        DAT_ffff9882 = DAT_ffffb544;\n        DAT_ffff984a = DAT_ffff983a;\n        goto LAB_3a2a2;\n      }\n      if ((((bVar3) && (DAT_ffff98d0 == '\\0')) && (DAT_ffff98d9 != '\\0')) && (DAT_ffff98d6 == '\\0'))\n      {\n        cVar2 = FUN_276d4();\n        if (cVar2 != '\\0') {\n          DAT_ffff98d9 = '\\0';\n          DAT_ffff98d8 = '\\x01';\n        }\n        goto LAB_3a2a2;\n      }\n      if (((!bVar3) || (DAT_ffff98d0 != '\\0')) ||\n         ((DAT_ffff98d8 == '\\0' || ((DAT_ffff98d6 != '\\0' || (DAT_ffff98d7 != '\\0')))))) {\n        if ((bVar3) &&\n           ((DAT_ffff98d0 != '\\0' &&\n            (((DAT_ffff98d5 != '\\0' || (DAT_ffff98d4 == '\\0')) || (DAT_ffff98d2 == '\\0')))))) {\n          DAT_ffff983a = FUN_3cd16();\n          DAT_ffff98d3 = '\\x01';\n          DAT_ffff984a = DAT_ffff983a;\n        }\n        else if (((!bVar3) && (DAT_ffff98d0 == '\\0')) &&\n                ((DAT_ffff98d9 != '\\0' || ((DAT_ffff98d8 == '\\0' || (DAT_ffff98d6 == '\\0')))))) {\n          DAT_ffff983a = FUN_3cd16();\n          DAT_ffff98d7 = '\\x01';\n          DAT_ffff984a = DAT_ffff983a;\n        }\n        goto LAB_3a2a2;\n      }\n      DAT_ffff984a = FUN_3cd16();\n      DAT_ffff983a = DAT_ffff983a - DAT_00012fd4;\n      if (DAT_ffff983a <= DAT_ffff984a) {\n        DAT_ffff98d6 = '\\x01';\n        DAT_ffff983a = DAT_ffff984a;\n        goto LAB_3a210;\n      }\n    }\n    else {\n      DAT_ffff984a = FUN_3cd16();\n      DAT_ffff983a = DAT_00012fd8 + DAT_ffff983a;\n      if (DAT_ffff984a <= DAT_ffff983a) {\n        DAT_ffff98d2 = '\\x01';\n        DAT_ffff98d3 = '\\x01';\n        DAT_ffff983a = DAT_ffff984a;\n        goto LAB_3a116;\n      }\n    }\n    DAT_ffff984a = DAT_ffff983a;\n  }\n  else {\n    FUN_26994();\n    DAT_ffff984a = FUN_26994();\n    DAT_ffff9858 = (short)((uint)(ushort)(0x1000 - DAT_ffff82da) * (uint)DAT_ffff989a >> 0xc);\n    iVar1 = (int)(short)(DAT_ffff984a - extraout_A1w) * (int)DAT_ffff9858;\n    if (iVar1 < 0) {\n      iVar1 = iVar1 + 0xfff;\n    }\n    DAT_ffff98a0 = DAT_ffffb544 + 800;\n    DAT_ffff9882 = DAT_ffffb544 + 800;\n    DAT_ffff98d3 = '\\x01';\n    DAT_ffff983a = DAT_ffff984a - (short)(iVar1 >> 0xc);\nLAB_3a210:\n    DAT_ffff98d7 = '\\x01';\nLAB_3a116:\n    DAT_ffff98d0 = bVar3;\n  }\nLAB_3a2a2:\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "selector": "0x39f12",
+      "signature": "undefined8(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    },
+    {
+      "address": "0x3a754",
+      "annotations": [
+        {
+          "address": "0x3a754",
+          "aliases": [
+            "sub_3A754"
+          ],
+          "name": "sub_3A754",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_3A754"
+        },
+        {
+          "address": "0x26994",
+          "aliases": [
+            "SurfaceTableLookup"
+          ],
+          "name": "SurfaceTableLookup",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_26994"
+        },
+        {
+          "address": "0x2696e",
+          "aliases": [
+            "sub_2696E"
+          ],
+          "name": "sub_2696E",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_2696e"
+        }
+      ],
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_3A754",
+      "name_aliases": [
+        "sub_3A754"
+      ],
+      "name_source": "symbol_annotation",
+      "pseudocode": "\nundefined8 sub_3A754(void)\n\n{\n  undefined4 in_D0;\n  short sVar1;\n  undefined4 in_D1;\n  ushort uVar2;\n  int iVar3;\n  short sVar4;\n  \n  sVar1 = SurfaceTableLookup();\n  iVar3 = (int)sVar1 * (int)DAT_ffff9fc8;\n  if (iVar3 < 0) {\n    iVar3 = iVar3 + 0xfff;\n  }\n  sVar1 = sub_2696E();\n  sVar4 = (short)(iVar3 >> 0xc);\n  uVar2 = sVar4 + sVar1;\n  if (SCARRY2(sVar4,sVar1)) {\n    if ((int)((uint)uVar2 << 0x10) < 0) {\n      uVar2 = 0x7fff;\n    }\n    else {\n      uVar2 = 0x8000;\n    }\n  }\n  DAT_ffff9834 = uVar2 - DAT_ffff9848;\n  if (SBORROW2(uVar2,DAT_ffff9848)) {\n    if ((int)((uint)DAT_ffff9834 << 0x10) < 0) {\n      DAT_ffff9834 = 0x7fff;\n    }\n    else {\n      DAT_ffff9834 = 0x8000;\n    }\n  }\n  DAT_ffff9836 = uVar2 - DAT_ffff98c4;\n  if (SBORROW2(uVar2,DAT_ffff98c4)) {\n    if ((int)((uint)DAT_ffff9836 << 0x10) < 0) {\n      DAT_ffff9836 = 0x7fff;\n    }\n    else {\n      DAT_ffff9836 = 0x8000;\n    }\n  }\n  DAT_ffff9838 = DAT_ffff9884 + DAT_ffff9834;\n  if (SCARRY2(DAT_ffff9884,DAT_ffff9834)) {\n    if ((int)((uint)DAT_ffff9838 << 0x10) < 0) {\n      DAT_ffff9838 = 0x7fff;\n    }\n    else {\n      DAT_ffff9838 = 0x8000;\n    }\n  }\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "raw_name": "FUN_3A754",
+      "raw_pseudocode": "\nundefined8 FUN_3A754(void)\n\n{\n  undefined4 in_D0;\n  short sVar1;\n  undefined4 in_D1;\n  ushort uVar2;\n  int iVar3;\n  short sVar4;\n  \n  sVar1 = FUN_26994();\n  iVar3 = (int)sVar1 * (int)DAT_ffff9fc8;\n  if (iVar3 < 0) {\n    iVar3 = iVar3 + 0xfff;\n  }\n  sVar1 = FUN_2696e();\n  sVar4 = (short)(iVar3 >> 0xc);\n  uVar2 = sVar4 + sVar1;\n  if (SCARRY2(sVar4,sVar1)) {\n    if ((int)((uint)uVar2 << 0x10) < 0) {\n      uVar2 = 0x7fff;\n    }\n    else {\n      uVar2 = 0x8000;\n    }\n  }\n  DAT_ffff9834 = uVar2 - DAT_ffff9848;\n  if (SBORROW2(uVar2,DAT_ffff9848)) {\n    if ((int)((uint)DAT_ffff9834 << 0x10) < 0) {\n      DAT_ffff9834 = 0x7fff;\n    }\n    else {\n      DAT_ffff9834 = 0x8000;\n    }\n  }\n  DAT_ffff9836 = uVar2 - DAT_ffff98c4;\n  if (SBORROW2(uVar2,DAT_ffff98c4)) {\n    if ((int)((uint)DAT_ffff9836 << 0x10) < 0) {\n      DAT_ffff9836 = 0x7fff;\n    }\n    else {\n      DAT_ffff9836 = 0x8000;\n    }\n  }\n  DAT_ffff9838 = DAT_ffff9884 + DAT_ffff9834;\n  if (SCARRY2(DAT_ffff9884,DAT_ffff9834)) {\n    if ((int)((uint)DAT_ffff9838 << 0x10) < 0) {\n      DAT_ffff9838 = 0x7fff;\n    }\n    else {\n      DAT_ffff9838 = 0x8000;\n    }\n  }\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "selector": "0x3a754",
+      "signature": "undefined8(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    },
+    {
+      "address": "0x83986",
+      "annotations": [
+        {
+          "address": "0x83986",
+          "aliases": [
+            "sub_83986"
+          ],
+          "name": "sub_83986",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_83986"
+        },
+        {
+          "address": "0x1961e",
+          "aliases": [
+            "TRANS_IO_KE_TRANSMISSION_TYPE"
+          ],
+          "name": "TRANS_IO_KE_TRANSMISSION_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001961e"
+        },
+        {
+          "address": "0x1961e",
+          "aliases": [
+            "TRANS_IO_KE_TRANSMISSION_TYPE"
+          ],
+          "name": "TRANS_IO_KE_TRANSMISSION_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001961e"
+        },
+        {
+          "address": "0x1f77a",
+          "aliases": [
+            "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT"
+          ],
+          "name": "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77a"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        },
+        {
+          "address": "0x276d4",
+          "aliases": [
+            "sub_276D4"
+          ],
+          "name": "sub_276D4",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_276d4"
+        },
+        {
+          "address": "0x276d4",
+          "aliases": [
+            "sub_276D4"
+          ],
+          "name": "sub_276D4",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_276d4"
+        },
+        {
+          "address": "0x1f77a",
+          "aliases": [
+            "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT"
+          ],
+          "name": "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77a"
+        },
+        {
+          "address": "0x1f77a",
+          "aliases": [
+            "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT"
+          ],
+          "name": "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77a"
+        },
+        {
+          "address": "0x1f77a",
+          "aliases": [
+            "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT"
+          ],
+          "name": "VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77a"
+        },
+        {
+          "address": "0x276d4",
+          "aliases": [
+            "sub_276D4"
+          ],
+          "name": "sub_276D4",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_276d4"
+        },
+        {
+          "address": "0x276d4",
+          "aliases": [
+            "sub_276D4"
+          ],
+          "name": "sub_276D4",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_276d4"
+        },
+        {
+          "address": "0x19667",
+          "aliases": [
+            "TRANS_IO_KE_MNP_TYPE"
+          ],
+          "name": "TRANS_IO_KE_MNP_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019667"
+        },
+        {
+          "address": "0x19667",
+          "aliases": [
+            "TRANS_IO_KE_MNP_TYPE"
+          ],
+          "name": "TRANS_IO_KE_MNP_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019667"
+        },
+        {
+          "address": "0x1f77d",
+          "aliases": [
+            "VEH_SYS_KE_PLATFORM"
+          ],
+          "name": "VEH_SYS_KE_PLATFORM",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77d"
+        },
+        {
+          "address": "0x838ca",
+          "aliases": [
+            "sub_838CA"
+          ],
+          "name": "sub_838CA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_838ca"
+        },
+        {
+          "address": "0x19667",
+          "aliases": [
+            "TRANS_IO_KE_MNP_TYPE"
+          ],
+          "name": "TRANS_IO_KE_MNP_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019667"
+        },
+        {
+          "address": "0x1f77d",
+          "aliases": [
+            "VEH_SYS_KE_PLATFORM"
+          ],
+          "name": "VEH_SYS_KE_PLATFORM",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77d"
+        },
+        {
+          "address": "0x838ca",
+          "aliases": [
+            "sub_838CA"
+          ],
+          "name": "sub_838CA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_838ca"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        },
+        {
+          "address": "0x19666",
+          "aliases": [
+            "TRANS_IO_KE_MANUAL_MODE_ALLOWED"
+          ],
+          "name": "TRANS_IO_KE_MANUAL_MODE_ALLOWED",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019666"
+        },
+        {
+          "address": "0x19667",
+          "aliases": [
+            "TRANS_IO_KE_MNP_TYPE"
+          ],
+          "name": "TRANS_IO_KE_MNP_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019667"
+        },
+        {
+          "address": "0x1961e",
+          "aliases": [
+            "TRANS_IO_KE_TRANSMISSION_TYPE"
+          ],
+          "name": "TRANS_IO_KE_TRANSMISSION_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001961e"
+        },
+        {
+          "address": "0x1961e",
+          "aliases": [
+            "TRANS_IO_KE_TRANSMISSION_TYPE"
+          ],
+          "name": "TRANS_IO_KE_TRANSMISSION_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001961e"
+        },
+        {
+          "address": "0x19624",
+          "aliases": [
+            "TRANS_IO_KE_CLUTCH_SWITCH_TYPE"
+          ],
+          "name": "TRANS_IO_KE_CLUTCH_SWITCH_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019624"
+        },
+        {
+          "address": "0x19624",
+          "aliases": [
+            "TRANS_IO_KE_CLUTCH_SWITCH_TYPE"
+          ],
+          "name": "TRANS_IO_KE_CLUTCH_SWITCH_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019624"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        },
+        {
+          "address": "0x82046",
+          "aliases": [
+            "sub_82046"
+          ],
+          "name": "sub_82046",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_82046"
+        },
+        {
+          "address": "0x8201a",
+          "aliases": [
+            "sub_8201A"
+          ],
+          "name": "sub_8201A",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_8201a"
+        },
+        {
+          "address": "0x81f74",
+          "aliases": [
+            "sub_81F74"
+          ],
+          "name": "sub_81F74",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_81f74"
+        },
+        {
+          "address": "0x81fbc",
+          "aliases": [
+            "sub_81FBC"
+          ],
+          "name": "sub_81FBC",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_81fbc"
+        },
+        {
+          "address": "0x276d4",
+          "aliases": [
+            "sub_276D4"
+          ],
+          "name": "sub_276D4",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_276d4"
+        },
+        {
+          "address": "0x19632",
+          "aliases": [
+            "TRANS_IO_KE_SF_PULSES_PER_REVOLUTION"
+          ],
+          "name": "TRANS_IO_KE_SF_PULSES_PER_REVOLUTION",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019632"
+        },
+        {
+          "address": "0x1f77c",
+          "aliases": [
+            "VEH_SYS_KE_DRIVETRAIN_TYPE"
+          ],
+          "name": "VEH_SYS_KE_DRIVETRAIN_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77c"
+        },
+        {
+          "address": "0x1f77c",
+          "aliases": [
+            "VEH_SYS_KE_DRIVETRAIN_TYPE"
+          ],
+          "name": "VEH_SYS_KE_DRIVETRAIN_TYPE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001f77c"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        },
+        {
+          "address": "0x1961c",
+          "aliases": [
+            "TRANS_IO_KE_TRANSFER_CASE_RATIO"
+          ],
+          "name": "TRANS_IO_KE_TRANSFER_CASE_RATIO",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001961c"
+        },
+        {
+          "address": "0x1962e",
+          "aliases": [
+            "TRANS_IO_KE_RPM_DROP"
+          ],
+          "name": "TRANS_IO_KE_RPM_DROP",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001962e"
+        },
+        {
+          "address": "0x19630",
+          "aliases": [
+            "TRANS_IO_KE_RPM_RISE"
+          ],
+          "name": "TRANS_IO_KE_RPM_RISE",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019630"
+        },
+        {
+          "address": "0x19636",
+          "aliases": [
+            "TRANS_IO_KE_NEUTRAL_START_SWITCH_EQUIPPED"
+          ],
+          "name": "TRANS_IO_KE_NEUTRAL_START_SWITCH_EQUIPPED",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00019636"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        }
+      ],
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_83986",
+      "name_aliases": [
+        "sub_83986"
+      ],
+      "name_source": "symbol_annotation",
+      "pseudocode": "\n/* WARNING: Removing unreachable block (ram,0x00083f72) */\n\nundefined8 sub_83986(void)\n\n{\n  undefined4 in_D0;\n  char cVar1;\n  char cVar2;\n  undefined4 in_D1;\n  undefined4 extraout_D1;\n  undefined4 uVar3;\n  byte extraout_D1b;\n  byte extraout_D1b_00;\n  byte bVar4;\n  byte extraout_D1b_01;\n  byte extraout_D1b_02;\n  byte bVar5;\n  char extraout_D1b_03;\n  char extraout_D1b_04;\n  char extraout_D1b_05;\n  short sVar7;\n  uint uVar6;\n  undefined2 uVar8;\n  undefined4 *puVar9;\n  int extraout_A1;\n  int extraout_A1_00;\n  int extraout_A1_01;\n  int iVar10;\n  int extraout_A1_02;\n  undefined2 *puVar11;\n  bool bVar12;\n  undefined4 local_2c;\n  undefined4 local_28;\n  undefined4 local_24;\n  undefined4 local_20;\n  undefined4 local_1c;\n  undefined4 local_18;\n  undefined4 local_14;\n  undefined4 local_10;\n  uint local_c;\n  uint local_8;\n  \n  cVar2 = TRANS_IO_KE_TRANSMISSION_TYPE;\n  uVar3 = in_D1;\n  if ((TRANS_IO_KE_TRANSMISSION_TYPE != '\\x02') && (VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT == '\\x02')) {\n    iVar10 = DAT_00001328;\n    if (DAT_00001328 == 0) {\n      sub_54C();\n      uVar3 = extraout_D1;\n      iVar10 = extraout_A1;\n    }\n    if ((*(byte *)(iVar10 + 2) & 0x80) == 0) {\n      DAT_ffffa3c8 = '\\0';\n    }\n    else {\n      DAT_ffffa3c8 = '\\x01';\n    }\n  }\n  bVar4 = (byte)uVar3;\n  if ((cVar2 == '\\0') || (cVar2 == '\\x01')) {\n    DAT_ffffa3d4 = 0;\n    if (cVar2 != '\\x02') {\n      DAT_ffffa3d4 = (DAT_ffffbf31 & 4) == 0;\n      if ((DAT_ffffbf31 & 2) == 0) {\n        DAT_ffffa3d4 = DAT_ffffa3d4 | 2;\n      }\n      if ((DAT_ffffbf31 & 1) == 0) {\n        DAT_ffffa3d4 = DAT_ffffa3d4 | 4;\n      }\n      bVar4 = *(byte *)((short)(ushort)DAT_ffffa3d4 + 0x8a728);\n    }\n    if ((bVar4 == DAT_ffffa3c7) && (bVar4 == 7)) {\n      cVar1 = sub_276D4();\n      bVar4 = extraout_D1b;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3b1 = 3;\n        DAT_ffffa3b4 = 1;\n        DAT_ffffa3b2 = extraout_D1b;\n      }\nLAB_83a80:\n      DAT_ffffa3e0 = DAT_ffffb544;\n    }\n    else {\n      DAT_ffffa3de = DAT_ffffb544;\n      if ((bVar4 != DAT_ffffa3c7) || (bVar4 == 7)) goto LAB_83a80;\n      cVar1 = sub_276D4();\n      bVar4 = extraout_D1b_00;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3b4 = 0;\n        DAT_ffffa3b1 = extraout_D1b_00;\n        DAT_ffffa3b2 = extraout_D1b_00;\n      }\n    }\n    DAT_ffffa3c7 = bVar4;\n  }\n  bVar4 = DAT_ffffa3c6;\n  if (cVar2 == '\\x02') {\nLAB_83a8e:\n    DAT_ffffa3af = 3;\n  }\n  else if (VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT == '\\0') {\n    if ((cVar2 != '\\0') && (cVar2 != '\\x01')) goto LAB_83a8e;\n    DAT_ffffa3af = DAT_ffffa3b1;\n  }\n  else if (VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT == '\\x02') {\n    if (DAT_ffffa3c8 == '\\0') {\n      DAT_ffffa3af = 6;\n    }\n    else {\n      DAT_ffffa3af = 3;\n    }\n    DAT_ffffa3ff = DAT_ffffa3af;\n  }\n  else if (((VEH_SYS_KE_TYPE_OF_DISCRETE_GEAR_SELECT == '\\x01') &&\n           ((((((DAT_ffffbf30 & 0x80) != 0 || ((DAT_ffffbf30 & 0x40) != 0)) ||\n              ((DAT_ffffbf30 & 0x20) != 0)) ||\n             (((DAT_ffffbf30 & 0x10) != 0 || ((DAT_ffffbf31 & 4) != 0)))) ||\n            (((DAT_ffffbf31 & 2) != 0 || ((DAT_ffffbf31 & 1) != 0)))))) &&\n          ((0x500 < DAT_ffffb4a2 || ((DAT_ffffbf32 & 0x80) != 0)))) {\n    DAT_ffffa3d3 = (DAT_ffffbf30 & 0x80) == 0;\n    if ((DAT_ffffbf30 & 0x40) == 0) {\n      DAT_ffffa3d3 = DAT_ffffa3d3 | 2;\n    }\n    if ((DAT_ffffbf30 & 0x20) == 0) {\n      DAT_ffffa3d3 = DAT_ffffa3d3 | 4;\n    }\n    if ((DAT_ffffbf30 & 0x10) == 0) {\n      DAT_ffffa3d3 = DAT_ffffa3d3 | 8;\n    }\n    bVar5 = *(byte *)((short)(ushort)DAT_ffffa3d3 + 0x8a730);\n    DAT_ffffa3ff = bVar5;\n    if ((bVar5 == DAT_ffffa3c6) && (bVar5 == 7)) {\n      cVar1 = sub_276D4();\n      bVar5 = extraout_D1b_01;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3af = 3;\n        DAT_ffffa3aa = '\\x01';\n      }\n    }\n    else {\n      DAT_ffffa3da = DAT_ffffb544;\n    }\n    if ((bVar5 == bVar4) && (bVar5 != 7)) {\n      cVar1 = sub_276D4();\n      bVar5 = extraout_D1b_02;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3aa = '\\0';\n        DAT_ffffa3af = extraout_D1b_02;\n      }\n    }\n    else {\n      DAT_ffffa3dc = DAT_ffffb544;\n    }\n    DAT_ffffa3c6 = bVar5;\n  }\n  if ((DAT_ffff89d8 & 2) != 0) {\n    if (DAT_ffffad23 == '\\x03') {\n      if ((cVar2 == '\\0') || (cVar2 == '\\x01')) {\n        DAT_ffffa3af = DAT_ffffa3b1;\n      }\n      else {\n        DAT_ffffa3af = 3;\n      }\n    }\n    else {\n      DAT_ffffa3af = 6;\n    }\n  }\n  if ((DAT_ffffa3aa == '\\0') && ((DAT_ffff89d8 & 2) == 0)) {\n    DAT_ffffa3b0 = DAT_ffffa3af;\n  }\n  else {\n    DAT_ffffa3b0 = DAT_ffffa3ff;\n  }\n  if (TRANS_IO_KE_MNP_TYPE == '\\0') {\nLAB_83d66:\n    DAT_ffffa3b3 = '\\0';\n  }\n  else {\n    cVar2 = '\\x01';\n    if (TRANS_IO_KE_MNP_TYPE == '\\x01') {\n      if (VEH_SYS_KE_PLATFORM == '\\x02') {\n        DAT_ffffa3fd = *(char *)((short)(ushort)DAT_ffff90cd + 0xff86b8) != DAT_ffffa3fe;\n      }\n      cVar2 = sub_838CA();\n      if (DAT_ffffa3fd != '\\0' || DAT_ffffa3ca != '\\0') {\n        if (DAT_ffffa3fe == '\\0') {\n          DAT_ffffa3fe = extraout_D1b_03;\n          *(char *)((short)(ushort)DAT_ffff90cd + 0xff86b8) = extraout_D1b_03;\n        }\n        else if (extraout_D1b_03 == DAT_ffffa3fe) {\n          DAT_ffffa3fe = '\\0';\n          *(undefined1 *)((short)(ushort)DAT_ffff90cd + 0xff86b8) = 0;\n        }\n      }\n      if ((cVar2 == '\\x02') && ((DAT_ffff95e2 & 0x20) != 0)) goto LAB_83d66;\n      DAT_ffffa3b3 = DAT_ffffa3fe;\n    }\n    else if (TRANS_IO_KE_MNP_TYPE == '\\x02') {\n      if (VEH_SYS_KE_PLATFORM == '\\x02') {\n        DAT_ffffa3fd = *(char *)((short)(ushort)DAT_ffff90cd + 0xff86b8) != DAT_ffffa3fe;\n      }\n      sub_838CA();\n      iVar10 = DAT_00001328;\n      cVar2 = extraout_D1b_04;\n      if (DAT_00001328 == 0) {\n        sub_54C();\n        iVar10 = extraout_A1_00;\n        cVar2 = extraout_D1b_05;\n      }\n      if ((*(byte *)(iVar10 + 2) & 4) == 0) {\n        DAT_ffffa3cc = '\\0';\n        DAT_ffffa3cd = '\\0';\n      }\n      else if (DAT_ffffa3cd == '\\0') {\n        DAT_ffffa3cc = cVar2;\n        DAT_ffffa3cd = cVar2;\n      }\n      else {\n        DAT_ffffa3cc = '\\0';\n      }\n      if (DAT_ffffa3fd == '\\0' && DAT_ffffa3ca == '\\0') {\n        if (DAT_ffffa3cc != '\\0') {\n          if ((DAT_ffffa3b3 != '\\0') || (TRANS_IO_KE_MANUAL_MODE_ALLOWED == '\\0')) {\n            bVar12 = DAT_ffffa3b3 == '\\x02';\n            goto LAB_83d34;\n          }\n          DAT_ffffa3b3 = '\\x02';\n        }\n      }\n      else {\n        if (DAT_ffffa3b3 == '\\0') goto LAB_83d2c;\n        bVar12 = cVar2 == DAT_ffffa3b3;\nLAB_83d34:\n        if (bVar12) goto LAB_83d66;\n      }\n    }\n    else if (TRANS_IO_KE_MNP_TYPE == '\\x03') {\n      if ((DAT_ffff90f5 & DAT_ffff90f4) == 0) goto LAB_83d66;\nLAB_83d2c:\n      DAT_ffffa3b3 = cVar2;\n    }\n  }\n  cVar2 = TRANS_IO_KE_TRANSMISSION_TYPE;\n  if ((TRANS_IO_KE_TRANSMISSION_TYPE == '\\x02') && (TRANS_IO_KE_CLUTCH_SWITCH_TYPE < 2)) {\n    if (TRANS_IO_KE_CLUTCH_SWITCH_TYPE == 1) {\n      iVar10 = DAT_00001330;\n      if (DAT_00001330 == 0) {\n        sub_54C();\n        iVar10 = extraout_A1_02;\n      }\n      DAT_ffffa3ac = false;\n      if ((*(byte *)(iVar10 + 2) & 8) == 0) {\n        DAT_ffffa3ac = true;\n      }\n    }\n    else {\n      iVar10 = DAT_00001328;\n      if (DAT_00001328 == 0) {\n        sub_54C();\n        iVar10 = extraout_A1_01;\n      }\n      DAT_ffffa3ac = (*(byte *)(iVar10 + 2) & 0x10) != 0;\n    }\n  }\n  else {\n    DAT_ffffa3ac = false;\n  }\n  sub_82046();\n  cVar1 = sub_8201A();\n  if (cVar1 == '\\0') {\n    local_18 = local_20;\n    local_1c = local_24;\n    local_10 = DAT_ffffa3f8;\n    local_14 = DAT_ffffa3f4;\n  }\n  else {\n    local_18 = local_28;\n    local_1c = local_2c;\n    local_10 = DAT_ffffa3f0;\n    local_14 = DAT_ffffa3ec;\n  }\n  local_c = sub_81F74();\n  local_8 = sub_81FBC();\n  sVar7 = 7;\n  puVar9 = &local_2c;\n  puVar11 = &DAT_ffffa3ec;\n  do {\n    *puVar11 = *(undefined2 *)puVar9;\n    iVar10 = DAT_0000134c;\n    sVar7 = sVar7 + -1;\n    puVar9 = (undefined4 *)((int)puVar9 + 2);\n    puVar11 = puVar11 + 1;\n  } while (sVar7 != -1);\n  if ((short)local_c == 0) {\n    cVar1 = sub_276D4();\n    if (cVar1 == '\\0') {\n      uVar8 = DAT_ffffa3c0;\n    }\n    else {\n      uVar8 = 0;\n    }\n  }\n  else {\n    if (local_8 == 0) {\n      uVar6 = 0;\n    }\n    else {\n      uVar6 = (((uint)(ushort)(((ulonglong)((local_c & 0xffff) >> 9) << 0x20 |\n                               (ulonglong)(local_c & 0xffff) * 0x800000 & 0xffffffff) /\n                              (ulonglong)TRANS_IO_KE_SF_PULSES_PER_REVOLUTION) * 0x1093) / 7) / local_8;\n    }\n    DAT_ffffa3e4 = DAT_ffffb544;\n    uVar8 = (undefined2)uVar6;\n    DAT_ffffa3be = uVar8;\n    if ((VEH_SYS_KE_DRIVETRAIN_TYPE == '\\x01') || (VEH_SYS_KE_DRIVETRAIN_TYPE == '\\x02')) {\n      if ((DAT_ffff8aa8 & 0x40) == 0) {\nLAB_83f24:\n        iVar10 = DAT_0000134c;\n        if ((DAT_ffff8aa8 & 0x40) == 0) {\n          if ((DAT_ffff910c == '\\0') || (cVar2 != '\\x04')) {\n            bVar12 = true;\n            if (DAT_0000134c == 0) {\n              sub_54C();\n            }\n            if ((*(byte *)(iVar10 + 2) & 8) != 0) goto LAB_83f60;\n          }\n          else if (DAT_ffff9108 == '\\0') {\nLAB_83f60:\n            bVar12 = false;\n          }\n          else {\n            bVar12 = true;\n          }\n          if (bVar12) goto LAB_83f66;\n        }\n      }\n      else {\n        if ((DAT_ffffb48e & 0x80) == 0) {\n          if ((DAT_ffffb48e & 0x40) == 0) {\n            if ((DAT_ffff910c == '\\0') || (cVar2 != '\\x04')) {\n              bVar12 = true;\n              if (DAT_0000134c == 0) {\n                sub_54C();\n              }\n              if ((*(byte *)(iVar10 + 2) & 8) != 0) goto LAB_83f1e;\n            }\n            else if (DAT_ffff9108 == '\\0') {\nLAB_83f1e:\n              bVar12 = false;\n            }\n            else {\n              bVar12 = true;\n            }\n            if (bVar12) goto LAB_83f66;\n          }\n          goto LAB_83f24;\n        }\nLAB_83f66:\n        uVar8 = (short)(((uVar6 & 0xffff) * (uint)TRANS_IO_KE_TRANSFER_CASE_RATIO) / 0x1000);\n      }\n    }\n  }\n  DAT_ffffa3c0 = uVar8;\n  iVar10 = DAT_0000134c;\n  if (DAT_ffffa3af < 5) {\n    DAT_ffffa3ea = 0x7800;\n    if (DAT_ffffa3b7 != '\\0') goto LAB_83f90;\n    if (DAT_ffffa3e8 < DAT_ffffa562) {\n      DAT_ffffa3e8 = DAT_ffffa562;\n    }\n    else if (((int)(uint)DAT_ffffa562 < (int)((uint)DAT_ffffa3e8 - (uint)TRANS_IO_KE_RPM_DROP)) ||\n            (local_2c = CONCAT22(DAT_ffffa3e2,local_2c._2_2_),\n            0x1df < (ushort)(DAT_ffffb544 - DAT_ffffa3e2))) {\n      DAT_ffffa3b7 = '\\x01';\n    }\n  }\n  else {\n    DAT_ffffa3e8 = 0;\n    if (DAT_ffffa3b7 == '\\0') {\nLAB_83f90:\n      DAT_ffffa3e2 = DAT_ffffb544;\n    }\n    else if (DAT_ffffa562 < DAT_ffffa3ea) {\n      DAT_ffffa3ea = DAT_ffffa562;\n    }\n    else if (((uint)TRANS_IO_KE_RPM_RISE + (uint)DAT_ffffa3ea < (uint)DAT_ffffa562) ||\n            (local_2c = CONCAT22(DAT_ffffa3e2,local_2c._2_2_),\n            0x1df < (ushort)(DAT_ffffb544 - DAT_ffffa3e2))) {\n      DAT_ffffa3b7 = '\\0';\n    }\n  }\n  if (cVar2 == '\\x02') {\n    DAT_ffffa3b9 = DAT_ffffa3ac ^ 1;\n  }\n  else {\n    DAT_ffffa3b9 = 0;\n    if ((DAT_ffffa3b1 != 6) && (DAT_ffffa3b1 != 5)) {\n      DAT_ffffa3b9 = 1;\n    }\n  }\n  if (cVar2 == '\\x04') {\n    DAT_ffffa3ab = DAT_ffff93f1;\n  }\n  else {\n    DAT_ffffa3ab = (DAT_ffffb30b & 4) != 0;\n  }\n  if (TRANS_IO_KE_NEUTRAL_START_SWITCH_EQUIPPED != '\\0') {\n    if (DAT_0000134c == 0) {\n      sub_54C();\n    }\n    if ((*(byte *)(iVar10 + 2) & 0x20) == 0) {\n      DAT_ffffa3c4 = 1;\n      goto LAB_8409a;\n    }\n  }\n  DAT_ffffa3c4 = 0;\nLAB_8409a:\n  DAT_ffffa3b5 = DAT_ffff95dd == '\\x04';\n  DAT_ffffa3bb = DAT_ffff95e9;\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "raw_name": "FUN_83986",
+      "raw_pseudocode": "\n/* WARNING: Removing unreachable block (ram,0x00083f72) */\n\nundefined8 FUN_83986(void)\n\n{\n  undefined4 in_D0;\n  char cVar1;\n  char cVar2;\n  undefined4 in_D1;\n  undefined4 extraout_D1;\n  undefined4 uVar3;\n  byte extraout_D1b;\n  byte extraout_D1b_00;\n  byte bVar4;\n  byte extraout_D1b_01;\n  byte extraout_D1b_02;\n  byte bVar5;\n  char extraout_D1b_03;\n  char extraout_D1b_04;\n  char extraout_D1b_05;\n  short sVar7;\n  uint uVar6;\n  undefined2 uVar8;\n  undefined4 *puVar9;\n  int extraout_A1;\n  int extraout_A1_00;\n  int extraout_A1_01;\n  int iVar10;\n  int extraout_A1_02;\n  undefined2 *puVar11;\n  bool bVar12;\n  undefined4 local_2c;\n  undefined4 local_28;\n  undefined4 local_24;\n  undefined4 local_20;\n  undefined4 local_1c;\n  undefined4 local_18;\n  undefined4 local_14;\n  undefined4 local_10;\n  uint local_c;\n  uint local_8;\n  \n  cVar2 = DAT_0001961e;\n  uVar3 = in_D1;\n  if ((DAT_0001961e != '\\x02') && (DAT_0001f77a == '\\x02')) {\n    iVar10 = DAT_00001328;\n    if (DAT_00001328 == 0) {\n      FUN_54C();\n      uVar3 = extraout_D1;\n      iVar10 = extraout_A1;\n    }\n    if ((*(byte *)(iVar10 + 2) & 0x80) == 0) {\n      DAT_ffffa3c8 = '\\0';\n    }\n    else {\n      DAT_ffffa3c8 = '\\x01';\n    }\n  }\n  bVar4 = (byte)uVar3;\n  if ((cVar2 == '\\0') || (cVar2 == '\\x01')) {\n    DAT_ffffa3d4 = 0;\n    if (cVar2 != '\\x02') {\n      DAT_ffffa3d4 = (DAT_ffffbf31 & 4) == 0;\n      if ((DAT_ffffbf31 & 2) == 0) {\n        DAT_ffffa3d4 = DAT_ffffa3d4 | 2;\n      }\n      if ((DAT_ffffbf31 & 1) == 0) {\n        DAT_ffffa3d4 = DAT_ffffa3d4 | 4;\n      }\n      bVar4 = *(byte *)((short)(ushort)DAT_ffffa3d4 + 0x8a728);\n    }\n    if ((bVar4 == DAT_ffffa3c7) && (bVar4 == 7)) {\n      cVar1 = FUN_276d4();\n      bVar4 = extraout_D1b;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3b1 = 3;\n        DAT_ffffa3b4 = 1;\n        DAT_ffffa3b2 = extraout_D1b;\n      }\nLAB_83a80:\n      DAT_ffffa3e0 = DAT_ffffb544;\n    }\n    else {\n      DAT_ffffa3de = DAT_ffffb544;\n      if ((bVar4 != DAT_ffffa3c7) || (bVar4 == 7)) goto LAB_83a80;\n      cVar1 = FUN_276d4();\n      bVar4 = extraout_D1b_00;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3b4 = 0;\n        DAT_ffffa3b1 = extraout_D1b_00;\n        DAT_ffffa3b2 = extraout_D1b_00;\n      }\n    }\n    DAT_ffffa3c7 = bVar4;\n  }\n  bVar4 = DAT_ffffa3c6;\n  if (cVar2 == '\\x02') {\nLAB_83a8e:\n    DAT_ffffa3af = 3;\n  }\n  else if (DAT_0001f77a == '\\0') {\n    if ((cVar2 != '\\0') && (cVar2 != '\\x01')) goto LAB_83a8e;\n    DAT_ffffa3af = DAT_ffffa3b1;\n  }\n  else if (DAT_0001f77a == '\\x02') {\n    if (DAT_ffffa3c8 == '\\0') {\n      DAT_ffffa3af = 6;\n    }\n    else {\n      DAT_ffffa3af = 3;\n    }\n    DAT_ffffa3ff = DAT_ffffa3af;\n  }\n  else if (((DAT_0001f77a == '\\x01') &&\n           ((((((DAT_ffffbf30 & 0x80) != 0 || ((DAT_ffffbf30 & 0x40) != 0)) ||\n              ((DAT_ffffbf30 & 0x20) != 0)) ||\n             (((DAT_ffffbf30 & 0x10) != 0 || ((DAT_ffffbf31 & 4) != 0)))) ||\n            (((DAT_ffffbf31 & 2) != 0 || ((DAT_ffffbf31 & 1) != 0)))))) &&\n          ((0x500 < DAT_ffffb4a2 || ((DAT_ffffbf32 & 0x80) != 0)))) {\n    DAT_ffffa3d3 = (DAT_ffffbf30 & 0x80) == 0;\n    if ((DAT_ffffbf30 & 0x40) == 0) {\n      DAT_ffffa3d3 = DAT_ffffa3d3 | 2;\n    }\n    if ((DAT_ffffbf30 & 0x20) == 0) {\n      DAT_ffffa3d3 = DAT_ffffa3d3 | 4;\n    }\n    if ((DAT_ffffbf30 & 0x10) == 0) {\n      DAT_ffffa3d3 = DAT_ffffa3d3 | 8;\n    }\n    bVar5 = *(byte *)((short)(ushort)DAT_ffffa3d3 + 0x8a730);\n    DAT_ffffa3ff = bVar5;\n    if ((bVar5 == DAT_ffffa3c6) && (bVar5 == 7)) {\n      cVar1 = FUN_276d4();\n      bVar5 = extraout_D1b_01;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3af = 3;\n        DAT_ffffa3aa = '\\x01';\n      }\n    }\n    else {\n      DAT_ffffa3da = DAT_ffffb544;\n    }\n    if ((bVar5 == bVar4) && (bVar5 != 7)) {\n      cVar1 = FUN_276d4();\n      bVar5 = extraout_D1b_02;\n      if (cVar1 != '\\0') {\n        DAT_ffffa3aa = '\\0';\n        DAT_ffffa3af = extraout_D1b_02;\n      }\n    }\n    else {\n      DAT_ffffa3dc = DAT_ffffb544;\n    }\n    DAT_ffffa3c6 = bVar5;\n  }\n  if ((DAT_ffff89d8 & 2) != 0) {\n    if (DAT_ffffad23 == '\\x03') {\n      if ((cVar2 == '\\0') || (cVar2 == '\\x01')) {\n        DAT_ffffa3af = DAT_ffffa3b1;\n      }\n      else {\n        DAT_ffffa3af = 3;\n      }\n    }\n    else {\n      DAT_ffffa3af = 6;\n    }\n  }\n  if ((DAT_ffffa3aa == '\\0') && ((DAT_ffff89d8 & 2) == 0)) {\n    DAT_ffffa3b0 = DAT_ffffa3af;\n  }\n  else {\n    DAT_ffffa3b0 = DAT_ffffa3ff;\n  }\n  if (DAT_00019667 == '\\0') {\nLAB_83d66:\n    DAT_ffffa3b3 = '\\0';\n  }\n  else {\n    cVar2 = '\\x01';\n    if (DAT_00019667 == '\\x01') {\n      if (DAT_0001f77d == '\\x02') {\n        DAT_ffffa3fd = *(char *)((short)(ushort)DAT_ffff90cd + 0xff86b8) != DAT_ffffa3fe;\n      }\n      cVar2 = FUN_838ca();\n      if (DAT_ffffa3fd != '\\0' || DAT_ffffa3ca != '\\0') {\n        if (DAT_ffffa3fe == '\\0') {\n          DAT_ffffa3fe = extraout_D1b_03;\n          *(char *)((short)(ushort)DAT_ffff90cd + 0xff86b8) = extraout_D1b_03;\n        }\n        else if (extraout_D1b_03 == DAT_ffffa3fe) {\n          DAT_ffffa3fe = '\\0';\n          *(undefined1 *)((short)(ushort)DAT_ffff90cd + 0xff86b8) = 0;\n        }\n      }\n      if ((cVar2 == '\\x02') && ((DAT_ffff95e2 & 0x20) != 0)) goto LAB_83d66;\n      DAT_ffffa3b3 = DAT_ffffa3fe;\n    }\n    else if (DAT_00019667 == '\\x02') {\n      if (DAT_0001f77d == '\\x02') {\n        DAT_ffffa3fd = *(char *)((short)(ushort)DAT_ffff90cd + 0xff86b8) != DAT_ffffa3fe;\n      }\n      FUN_838ca();\n      iVar10 = DAT_00001328;\n      cVar2 = extraout_D1b_04;\n      if (DAT_00001328 == 0) {\n        FUN_54C();\n        iVar10 = extraout_A1_00;\n        cVar2 = extraout_D1b_05;\n      }\n      if ((*(byte *)(iVar10 + 2) & 4) == 0) {\n        DAT_ffffa3cc = '\\0';\n        DAT_ffffa3cd = '\\0';\n      }\n      else if (DAT_ffffa3cd == '\\0') {\n        DAT_ffffa3cc = cVar2;\n        DAT_ffffa3cd = cVar2;\n      }\n      else {\n        DAT_ffffa3cc = '\\0';\n      }\n      if (DAT_ffffa3fd == '\\0' && DAT_ffffa3ca == '\\0') {\n        if (DAT_ffffa3cc != '\\0') {\n          if ((DAT_ffffa3b3 != '\\0') || (DAT_00019666 == '\\0')) {\n            bVar12 = DAT_ffffa3b3 == '\\x02';\n            goto LAB_83d34;\n          }\n          DAT_ffffa3b3 = '\\x02';\n        }\n      }\n      else {\n        if (DAT_ffffa3b3 == '\\0') goto LAB_83d2c;\n        bVar12 = cVar2 == DAT_ffffa3b3;\nLAB_83d34:\n        if (bVar12) goto LAB_83d66;\n      }\n    }\n    else if (DAT_00019667 == '\\x03') {\n      if ((DAT_ffff90f5 & DAT_ffff90f4) == 0) goto LAB_83d66;\nLAB_83d2c:\n      DAT_ffffa3b3 = cVar2;\n    }\n  }\n  cVar2 = DAT_0001961e;\n  if ((DAT_0001961e == '\\x02') && (DAT_00019624 < 2)) {\n    if (DAT_00019624 == 1) {\n      iVar10 = DAT_00001330;\n      if (DAT_00001330 == 0) {\n        FUN_54C();\n        iVar10 = extraout_A1_02;\n      }\n      DAT_ffffa3ac = false;\n      if ((*(byte *)(iVar10 + 2) & 8) == 0) {\n        DAT_ffffa3ac = true;\n      }\n    }\n    else {\n      iVar10 = DAT_00001328;\n      if (DAT_00001328 == 0) {\n        FUN_54C();\n        iVar10 = extraout_A1_01;\n      }\n      DAT_ffffa3ac = (*(byte *)(iVar10 + 2) & 0x10) != 0;\n    }\n  }\n  else {\n    DAT_ffffa3ac = false;\n  }\n  FUN_82046();\n  cVar1 = FUN_8201a();\n  if (cVar1 == '\\0') {\n    local_18 = local_20;\n    local_1c = local_24;\n    local_10 = DAT_ffffa3f8;\n    local_14 = DAT_ffffa3f4;\n  }\n  else {\n    local_18 = local_28;\n    local_1c = local_2c;\n    local_10 = DAT_ffffa3f0;\n    local_14 = DAT_ffffa3ec;\n  }\n  local_c = FUN_81f74();\n  local_8 = FUN_81fbc();\n  sVar7 = 7;\n  puVar9 = &local_2c;\n  puVar11 = &DAT_ffffa3ec;\n  do {\n    *puVar11 = *(undefined2 *)puVar9;\n    iVar10 = DAT_0000134c;\n    sVar7 = sVar7 + -1;\n    puVar9 = (undefined4 *)((int)puVar9 + 2);\n    puVar11 = puVar11 + 1;\n  } while (sVar7 != -1);\n  if ((short)local_c == 0) {\n    cVar1 = FUN_276d4();\n    if (cVar1 == '\\0') {\n      uVar8 = DAT_ffffa3c0;\n    }\n    else {\n      uVar8 = 0;\n    }\n  }\n  else {\n    if (local_8 == 0) {\n      uVar6 = 0;\n    }\n    else {\n      uVar6 = (((uint)(ushort)(((ulonglong)((local_c & 0xffff) >> 9) << 0x20 |\n                               (ulonglong)(local_c & 0xffff) * 0x800000 & 0xffffffff) /\n                              (ulonglong)DAT_00019632) * 0x1093) / 7) / local_8;\n    }\n    DAT_ffffa3e4 = DAT_ffffb544;\n    uVar8 = (undefined2)uVar6;\n    DAT_ffffa3be = uVar8;\n    if ((DAT_0001f77c == '\\x01') || (DAT_0001f77c == '\\x02')) {\n      if ((DAT_ffff8aa8 & 0x40) == 0) {\nLAB_83f24:\n        iVar10 = DAT_0000134c;\n        if ((DAT_ffff8aa8 & 0x40) == 0) {\n          if ((DAT_ffff910c == '\\0') || (cVar2 != '\\x04')) {\n            bVar12 = true;\n            if (DAT_0000134c == 0) {\n              FUN_54C();\n            }\n            if ((*(byte *)(iVar10 + 2) & 8) != 0) goto LAB_83f60;\n          }\n          else if (DAT_ffff9108 == '\\0') {\nLAB_83f60:\n            bVar12 = false;\n          }\n          else {\n            bVar12 = true;\n          }\n          if (bVar12) goto LAB_83f66;\n        }\n      }\n      else {\n        if ((DAT_ffffb48e & 0x80) == 0) {\n          if ((DAT_ffffb48e & 0x40) == 0) {\n            if ((DAT_ffff910c == '\\0') || (cVar2 != '\\x04')) {\n              bVar12 = true;\n              if (DAT_0000134c == 0) {\n                FUN_54C();\n              }\n              if ((*(byte *)(iVar10 + 2) & 8) != 0) goto LAB_83f1e;\n            }\n            else if (DAT_ffff9108 == '\\0') {\nLAB_83f1e:\n              bVar12 = false;\n            }\n            else {\n              bVar12 = true;\n            }\n            if (bVar12) goto LAB_83f66;\n          }\n          goto LAB_83f24;\n        }\nLAB_83f66:\n        uVar8 = (short)(((uVar6 & 0xffff) * (uint)DAT_0001961c) / 0x1000);\n      }\n    }\n  }\n  DAT_ffffa3c0 = uVar8;\n  iVar10 = DAT_0000134c;\n  if (DAT_ffffa3af < 5) {\n    DAT_ffffa3ea = 0x7800;\n    if (DAT_ffffa3b7 != '\\0') goto LAB_83f90;\n    if (DAT_ffffa3e8 < DAT_ffffa562) {\n      DAT_ffffa3e8 = DAT_ffffa562;\n    }\n    else if (((int)(uint)DAT_ffffa562 < (int)((uint)DAT_ffffa3e8 - (uint)DAT_0001962e)) ||\n            (local_2c = CONCAT22(DAT_ffffa3e2,local_2c._2_2_),\n            0x1df < (ushort)(DAT_ffffb544 - DAT_ffffa3e2))) {\n      DAT_ffffa3b7 = '\\x01';\n    }\n  }\n  else {\n    DAT_ffffa3e8 = 0;\n    if (DAT_ffffa3b7 == '\\0') {\nLAB_83f90:\n      DAT_ffffa3e2 = DAT_ffffb544;\n    }\n    else if (DAT_ffffa562 < DAT_ffffa3ea) {\n      DAT_ffffa3ea = DAT_ffffa562;\n    }\n    else if (((uint)DAT_00019630 + (uint)DAT_ffffa3ea < (uint)DAT_ffffa562) ||\n            (local_2c = CONCAT22(DAT_ffffa3e2,local_2c._2_2_),\n            0x1df < (ushort)(DAT_ffffb544 - DAT_ffffa3e2))) {\n      DAT_ffffa3b7 = '\\0';\n    }\n  }\n  if (cVar2 == '\\x02') {\n    DAT_ffffa3b9 = DAT_ffffa3ac ^ 1;\n  }\n  else {\n    DAT_ffffa3b9 = 0;\n    if ((DAT_ffffa3b1 != 6) && (DAT_ffffa3b1 != 5)) {\n      DAT_ffffa3b9 = 1;\n    }\n  }\n  if (cVar2 == '\\x04') {\n    DAT_ffffa3ab = DAT_ffff93f1;\n  }\n  else {\n    DAT_ffffa3ab = (DAT_ffffb30b & 4) != 0;\n  }\n  if (DAT_00019636 != '\\0') {\n    if (DAT_0000134c == 0) {\n      FUN_54C();\n    }\n    if ((*(byte *)(iVar10 + 2) & 0x20) == 0) {\n      DAT_ffffa3c4 = 1;\n      goto LAB_8409a;\n    }\n  }\n  DAT_ffffa3c4 = 0;\nLAB_8409a:\n  DAT_ffffa3b5 = DAT_ffff95dd == '\\x04';\n  DAT_ffffa3bb = DAT_ffff95e9;\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "selector": "0x83986",
+      "signature": "undefined8(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    },
+    {
+      "address": "0xaa0",
+      "annotations": [
+        {
+          "address": "0xaa0",
+          "aliases": [
+            "sub_AA0"
+          ],
+          "name": "sub_AA0",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_AA0"
+        },
+        {
+          "address": "0x7e2",
+          "aliases": [
+            "sub_7E2"
+          ],
+          "name": "sub_7E2",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_7E2"
+        },
+        {
+          "address": "0xd6e",
+          "aliases": [
+            "sub_D6E"
+          ],
+          "name": "sub_D6E",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_D6E"
+        },
+        {
+          "address": "0xa52",
+          "aliases": [
+            "sub_A52"
+          ],
+          "name": "sub_A52",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_A52"
+        },
+        {
+          "address": "0x1626",
+          "aliases": [
+            "sub_1626"
+          ],
+          "name": "sub_1626",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_1626"
+        },
+        {
+          "address": "0x1634",
+          "aliases": [
+            "sub_1634"
+          ],
+          "name": "sub_1634",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_1634"
+        },
+        {
+          "address": "0xa52",
+          "aliases": [
+            "sub_A52"
+          ],
+          "name": "sub_A52",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_A52"
+        },
+        {
+          "address": "0xa52",
+          "aliases": [
+            "sub_A52"
+          ],
+          "name": "sub_A52",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_A52"
+        },
+        {
+          "address": "0x1626",
+          "aliases": [
+            "sub_1626"
+          ],
+          "name": "sub_1626",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_1626"
+        },
+        {
+          "address": "0x1634",
+          "aliases": [
+            "sub_1634"
+          ],
+          "name": "sub_1634",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_1634"
+        },
+        {
+          "address": "0x76a",
+          "aliases": [
+            "sub_76A"
+          ],
+          "name": "sub_76A",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_76A"
+        },
+        {
+          "address": "0x77a",
+          "aliases": [
+            "sub_77A"
+          ],
+          "name": "sub_77A",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_77A"
+        },
+        {
+          "address": "0xd6e",
+          "aliases": [
+            "sub_D6E"
+          ],
+          "name": "sub_D6E",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_D6E"
+        },
+        {
+          "address": "0xd6e",
+          "aliases": [
+            "sub_D6E"
+          ],
+          "name": "sub_D6E",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_D6E"
+        },
+        {
+          "address": "0x54c",
+          "aliases": [
+            "sub_54C"
+          ],
+          "name": "sub_54C",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_54C"
+        }
+      ],
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_AA0",
+      "name_aliases": [
+        "sub_AA0"
+      ],
+      "name_source": "symbol_annotation",
+      "pseudocode": "\nundefined8 sub_AA0(void)\n\n{\n  code *pcVar1;\n  undefined4 in_D0;\n  code cVar3;\n  short sVar2;\n  undefined4 in_D1;\n  uint uVar4;\n  uint extraout_D1;\n  char extraout_D1b;\n  char extraout_D1b_00;\n  char cVar5;\n  byte bVar6;\n  bool bVar7;\n  code *local_1a;\n  char local_11;\n  short local_6;\n  \n  if ((DAT_ffffbe5e != '\\x10') && (DAT_ffffbe5e != -2)) goto LAB_d64;\n  if (DAT_ffffbe60 != '6') {\n    if (DAT_ffffbe60 != -0x60) {\n      if (DAT_ffffbe60 == -0x5f) {\n        DAT_ffffbe6c = 0;\n        sub_7E2();\n        DAT_ffffbe71 = 1;\n        goto LAB_d64;\n      }\n      if (((DAT_ffffbe60 != '(') && (DAT_ffffbe60 != '\\'')) && (DAT_ffffbe60 != '4')) goto LAB_d64;\n    }\n    sub_D6E();\n    goto LAB_d64;\n  }\n  local_6 = 0;\n  bVar6 = 5;\n  do {\n    local_6 = local_6 + (ushort)*(byte *)((short)(ushort)bVar6 + -0x41a4);\n    bVar6 = bVar6 + 1;\n  } while (bVar6 < 0xb);\n  uVar4 = (uint)CONCAT11(DAT_ffffbe62,DAT_ffffbe63);\n  pcVar1 = (code *)((uint)DAT_ffffbe66 + (uint)DAT_ffffbe65 * 0x100 + (uint)DAT_ffffbe64 * 0x10000);\n  local_1a = pcVar1;\n  while ((short)uVar4 != 0) {\n    cVar3 = (code)sub_A52();\n    *local_1a = cVar3;\n    local_6 = local_6 + (ushort)(byte)cVar3;\n    local_1a = local_1a + 1;\n    sub_1626();\n    sub_1634();\n    uVar4 = extraout_D1;\n  }\n  DAT_ffffbe67 = sub_A52();\n  DAT_ffffbe68 = sub_A52();\n  do {\n    sub_1626();\n    sub_1634();\n    sVar2 = sub_76A();\n    bVar7 = (DAT_ffffbe74 & 8) != 0;\n    if (bVar7 != (bool)DAT_ffffbe6e) {\n      DAT_ffffbe6e = bVar7;\n    }\n    if (DAT_ffffbe6e != '\\0') {\n      sVar2 = sub_77A();\n    }\n    bVar7 = false;\n    bVar6 = DAT_ffffbe74 >> 5;\n    if (((bVar6 == 5) || (bVar6 == 6)) || (bVar6 == 7)) {\n      bVar7 = true;\n    }\n    if (bVar7) {\n      DAT_ffffbe76 = DAT_ffffbe75;\n      if ((((DAT_ffffbe75 & 0x80) == 0) || ((DAT_ffffbe75 & 3) != 3)) || (DAT_ffffbe6d != '\\0')) {\n        DAT_ffffbe6c = 0;\n      }\n      else {\n        DAT_ffffab1e = 0xa0;\n        DAT_ffffab1c = DAT_ffffb544;\n        DAT_ffffbe71 = 0;\n        DAT_ffffbe6c = 1;\n      }\n    }\n  } while (!bVar7);\n  if ((DAT_ffffbe76 & 0x80) == 0) {\n    if (sVar2 != local_6) {\n      local_11 = 'w';\n      goto LAB_c3a;\n    }\n    local_11 = 's';\n    sub_D6E();\n    cVar5 = extraout_D1b_00;\n  }\n  else {\n    local_11 = 'r';\nLAB_c3a:\n    sub_D6E();\n    sub_54C();\n    cVar5 = extraout_D1b;\n  }\n  if ((DAT_ffffbe61 == -0x80) && (cVar5 == local_11)) {\n    (*pcVar1)();\n  }\nLAB_d64:\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "raw_name": "FUN_AA0",
+      "raw_pseudocode": "\nundefined8 FUN_AA0(void)\n\n{\n  code *pcVar1;\n  undefined4 in_D0;\n  code cVar3;\n  short sVar2;\n  undefined4 in_D1;\n  uint uVar4;\n  uint extraout_D1;\n  char extraout_D1b;\n  char extraout_D1b_00;\n  char cVar5;\n  byte bVar6;\n  bool bVar7;\n  code *local_1a;\n  char local_11;\n  short local_6;\n  \n  if ((DAT_ffffbe5e != '\\x10') && (DAT_ffffbe5e != -2)) goto LAB_d64;\n  if (DAT_ffffbe60 != '6') {\n    if (DAT_ffffbe60 != -0x60) {\n      if (DAT_ffffbe60 == -0x5f) {\n        DAT_ffffbe6c = 0;\n        FUN_7E2();\n        DAT_ffffbe71 = 1;\n        goto LAB_d64;\n      }\n      if (((DAT_ffffbe60 != '(') && (DAT_ffffbe60 != '\\'')) && (DAT_ffffbe60 != '4')) goto LAB_d64;\n    }\n    FUN_D6E();\n    goto LAB_d64;\n  }\n  local_6 = 0;\n  bVar6 = 5;\n  do {\n    local_6 = local_6 + (ushort)*(byte *)((short)(ushort)bVar6 + -0x41a4);\n    bVar6 = bVar6 + 1;\n  } while (bVar6 < 0xb);\n  uVar4 = (uint)CONCAT11(DAT_ffffbe62,DAT_ffffbe63);\n  pcVar1 = (code *)((uint)DAT_ffffbe66 + (uint)DAT_ffffbe65 * 0x100 + (uint)DAT_ffffbe64 * 0x10000);\n  local_1a = pcVar1;\n  while ((short)uVar4 != 0) {\n    cVar3 = (code)FUN_A52();\n    *local_1a = cVar3;\n    local_6 = local_6 + (ushort)(byte)cVar3;\n    local_1a = local_1a + 1;\n    FUN_1626();\n    FUN_1634();\n    uVar4 = extraout_D1;\n  }\n  DAT_ffffbe67 = FUN_A52();\n  DAT_ffffbe68 = FUN_A52();\n  do {\n    FUN_1626();\n    FUN_1634();\n    sVar2 = FUN_76A();\n    bVar7 = (DAT_ffffbe74 & 8) != 0;\n    if (bVar7 != (bool)DAT_ffffbe6e) {\n      DAT_ffffbe6e = bVar7;\n    }\n    if (DAT_ffffbe6e != '\\0') {\n      sVar2 = FUN_77A();\n    }\n    bVar7 = false;\n    bVar6 = DAT_ffffbe74 >> 5;\n    if (((bVar6 == 5) || (bVar6 == 6)) || (bVar6 == 7)) {\n      bVar7 = true;\n    }\n    if (bVar7) {\n      DAT_ffffbe76 = DAT_ffffbe75;\n      if ((((DAT_ffffbe75 & 0x80) == 0) || ((DAT_ffffbe75 & 3) != 3)) || (DAT_ffffbe6d != '\\0')) {\n        DAT_ffffbe6c = 0;\n      }\n      else {\n        DAT_ffffab1e = 0xa0;\n        DAT_ffffab1c = DAT_ffffb544;\n        DAT_ffffbe71 = 0;\n        DAT_ffffbe6c = 1;\n      }\n    }\n  } while (!bVar7);\n  if ((DAT_ffffbe76 & 0x80) == 0) {\n    if (sVar2 != local_6) {\n      local_11 = 'w';\n      goto LAB_c3a;\n    }\n    local_11 = 's';\n    FUN_D6E();\n    cVar5 = extraout_D1b_00;\n  }\n  else {\n    local_11 = 'r';\nLAB_c3a:\n    FUN_D6E();\n    FUN_54C();\n    cVar5 = extraout_D1b;\n  }\n  if ((DAT_ffffbe61 == -0x80) && (cVar5 == local_11)) {\n    (*pcVar1)();\n  }\nLAB_d64:\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "selector": "0xaa0",
+      "signature": "undefined8(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    }
+  ],
+  "limitations": [
+    "A WebAssembly module is lifted in-process by the in-tree expression lifter covering the integer/control/memory subset; opcodes outside that subset stop their body with a named UNSUPPORTED_OPCODE row rather than a guessed decompile.",
+    "Pseudocode comes from the JVM-free Rust port of the Ghidra decompiler (ghidra-decompiler 2.1.0), not from Java Ghidra; output can differ from Java Ghidra's, and one engine is not corroborated by another here.",
+    "The function inventory is selected by `LOCUTUS_DECOMPILE_INVENTORY`: default `analysis` (our scan), `loader` (loader symbols, PE exports and entry point) or `pdb` (sidecar-PDB named functions, no full-image scan). A function missing from the selected inventory cannot be decompiled by name; headerless blobs and custom-section code will under-perform Java Ghidra's full auto-analysis.",
+    "Non-returning call detection is limited to hardcoded Ghidra/Itanium lists, references come from one linear p-code constant-propagation pass (no indirect targets, nothing through memory), strings are NUL-terminated UTF-8 in data sections only, and pseudocode is order-dependent: earlier decompiles change later output on the same target.",
+    "The decompile runs under a wall-clock budget (`max_wall_seconds`, default 120, 0 disables it), enforced inside the engine at its analysis loop heads: an analysis that would run past the budget is STOPPED and refused by name (`analysis-budget-exhausted`, with the item's error_message or the call's error carrying elapsed and budget), never hung. `elapsed_ms` is the measured per-call wall clock this budget accounts against (equal to `duration_ms`, carried under the budget's own name).",
+    "narrow selector inventory (skip_inventory): only 5 explicit 0x address                  selector(s) were seeded; no full analysis inventory scan ran, so name selectors                  cannot resolve and no symbol/type provenance rows are claimed — pass                  inventory_path or drop skip_inventory for those",
+    "5 signature(s) rendered under the engine's own inference (type_source `engine-native`): the decompile pass's post-analysis prototype (ActionInferTypes propagation + call-model parameter assignment, storage classes included), never the sidecar's word and never the call-site counts — the honest engine guess the pseudocode header already showed, now named"
+  ],
+  "not_attempted": 0,
+  "not_found": 0,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\wrapped-m68k.elf",
+  "provider": "ghidra-rust",
+  "refusal": null,
+  "resolved": 5,
+  "setup_budget_share": 90000,
+  "setup_budget_share_pct": 50,
+  "setup_ms": 171,
+  "setup_overran_share": false,
+  "symbol_map_entries": 6700,
+  "worker_sha256": "59606dfc1bd434d78be82662e0138c48841bbec5a42d10b9a5297a2d7780c070"
+}

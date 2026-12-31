@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "kind": "locutus-investigate-journal",
+  "generator": "locutus investigate v0.1.0",
+  "target": {
+    "path": "\\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+    "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da",
+    "blake3": "b476cd9cd97e9ddff327ba7c9a09c50c47294782beb5d20197151ff33fcca59e",
+    "size": 1048576
+  },
+  "runs": [
+    {
+      "started_at": "2026-12-31T20:04:08Z",
+      "mode": "initial",
+      "budget": {
+        "calls_limit": 2,
+        "rounds_limit": 8,
+        "calls_used": 2,
+        "rounds_used": 2,
+        "exhausted": true
+      },
+      "stopped": "budget",
+      "frame": "generic",
+      "frame_source": "file-identify",
+      "plan": [
+        "digest",
+        "file_identify",
+        "binary_overview",
+        "firmware",
+        "entropy",
+        "strings"
+      ],
+      "skipped_answered": [],
+      "audit_rows": [
+        {
+          "seq": 1,
+          "tool": "digest",
+          "input": {
+            "path": "binaries/12587603-2004-Corvette-M6.bin"
+          },
+          "provider": "native",
+          "duration_ms": 3,
+          "outcome": "ok",
+          "evidence_ids": [
+            "ev-6dbecf847571f367",
+            "ev-f472b0ea60ecfd9a",
+            "ev-a9b2f3992dc4f2f3",
+            "ev-ce28874c19a7d53c"
+          ]
+        },
+        {
+          "seq": 2,
+          "tool": "file_identify",
+          "input": {
+            "path": "binaries/12587603-2004-Corvette-M6.bin"
+          },
+          "provider": "file",
+          "duration_ms": 86,
+          "outcome": "ok",
+          "evidence_ids": [
+            "ev-51091c8fea3f4d99",
+            "ev-9c1aaee97b73ff88"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q-ce91178aa91a9677",
+          "origin": "seeded",
+          "lens": "identity",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "digest",
+          "text": "What are the exact content digests (BLAKE3, SHA-256) and byte size of `12587603-2004-Corvette-M6.bin`?",
+          "status": "answered",
+          "evidence": "ev-f472b0ea60ecfd9a",
+          "answer_tool": "digest",
+          "partial": false,
+          "cost": 1
+        },
+        {
+          "id": "q-c254793bf077a317",
+          "origin": "seeded",
+          "lens": "structure",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "binary_overview",
+          "text": "What container format, architecture and section layout does `12587603-2004-Corvette-M6.bin`'s own header claim?",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call binary_overview {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-46eaebf9f1bc1a32",
+          "origin": "seeded",
+          "lens": "mitigations",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "audit",
+          "text": "Which compile-time mitigations do `12587603-2004-Corvette-M6.bin`'s headers claim (DEP, ASLR, CFG, stack cookie)?",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call audit {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-ad3d35efa2873ccf",
+          "origin": "seeded",
+          "lens": "entropy",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "entropy",
+          "text": "What is the Shannon-entropy profile of `12587603-2004-Corvette-M6.bin` and of each section its header names?",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call entropy {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-e3cc90ded86cf936",
+          "origin": "seeded",
+          "lens": "strings",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "strings",
+          "text": "What printable runs, and which embedded URLs, does `12587603-2004-Corvette-M6.bin` contain?",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call strings {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-fc0c52498a1cb5f7",
+          "origin": "seeded",
+          "lens": "resources",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "pe_resources",
+          "text": "What resource tree does `12587603-2004-Corvette-M6.bin`'s own resource directory describe?",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call pe_resources {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-126cd43ad5eba64f",
+          "origin": "digest",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "unverified:Digests_establish_the_identity_of_these_exact_bytes._They_sa",
+          "text": "Digests establish the identity of these exact bytes. They say nothing about provenance or safety: two files with equal content are indistinguishable here, and a digest matching a known-good value does not make this file trustworthy.",
+          "status": "refused",
+          "partial": false,
+          "note": "doc-cited: the limitations row for `digest` states this scope (external ground: the registry catalogue — `locutus call describe_tool {\"tool\":\"digest\"}`)",
+          "next_call": "an external trust anchor (signed hash list) is needed — the current registry has no such tool",
+          "cost": 1,
+          "kind": "doc-cited-refusal",
+          "ground": "the registry limitations row for `digest` (external ground: `locutus call describe_tool {\"tool\":\"digest\"}`; the audit row 1 of the successful call emitted no refusal)"
+        },
+        {
+          "id": "q-5855a68232eefe4c",
+          "origin": "file_identify",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "unverified:Identification_matches_magic_bytes_against_a_database_or_she",
+          "text": "Identification matches magic bytes against a database or shells out to the system `file`. A match names a plausible container, not a verified parse: the content is never walked, and an unrecognised file means only that no signature matched.",
+          "status": "refused",
+          "partial": false,
+          "note": "doc-cited: the limitations row for `file_identify` states this scope (external ground: the registry catalogue)",
+          "next_call": "re-running `locutus call file_identify {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}` repeats the limitation; a tool that establishes this is not registered",
+          "cost": 1,
+          "kind": "doc-cited-refusal",
+          "ground": "the registry limitations row for `file_identify` (external ground: `locutus call describe_tool {\"tool\":\"file_identify\"}`; the audit row 2 of the successful call emitted no refusal)"
+        },
+        {
+          "id": "q-b9045b5792a00f29",
+          "origin": "binary_overview",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "unverified:Format,_architecture_and_section_boundaries_come_from_the_fi",
+          "text": "Format, architecture and section boundaries come from the file's own headers. A deliberately malformed or hostile header can be misidentified or rejected outright. The section list reports what the header claims, not verified byte ranges, so a lying header yields a confidently wrong map. Delphi binary TPF0 form resources and `.smLng` form/component tables are decoded only when explicitly requested through `pe_resources` (`decode_dfm`, `smlng_path`); `binary_overview` does not decode them, and Delphi native VMT/RTTI tables are not modelled by this build.",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call binary_overview {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-a356d4e62b040064",
+          "origin": "entropy",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "unverified:Entropy_is_a_statistical_summary._High_entropy_is_consistent",
+          "text": "Entropy is a statistical summary. High entropy is consistent with compression or encryption but cannot distinguish between them, nor prove either. Section attribution uses the header's boundaries, so a lying header defeats the per-section figures.",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call entropy {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-21e8fe82384c982e",
+          "origin": "strings",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "unverified:Printable-run_extraction_finds_byte_sequences_that_look_like",
+          "text": "Printable-run extraction finds byte sequences that look like text. It does not prove they are meaningful, referenced, or ever executed. Absence of strings is not absence of text — compressed or encoded payloads yield none even when they are full of language.",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call strings {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        },
+        {
+          "id": "q-26dc49be1bbddfc3",
+          "origin": "strings",
+          "subject": "file:12587603-2004-Corvette-M6.bin",
+          "predicate": "unverified:Default_encoding_is_printable_ASCII_only._Opt-in_wide_modes",
+          "text": "Default encoding is printable ASCII only. Opt-in wide modes add UTF-16LE/BE and UTF-32LE/BE Unicode-printable runs (surrogate pairs supported); min_length counts characters and offset is the byte offset. Wide scanning tries all byte alignments and resolves overlapping candidates by ASCII/character score, suppressing raw-ASCII-byte runs that would look like wide CJK text, so a wide string can be reported once at one alignment and adjacent wide runs without non-printable separators can merge or be dropped.",
+          "status": "pending",
+          "partial": false,
+          "next_call": "`locutus call strings {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+          "cost": 1
+        }
+      ]
+    }
+  ],
+  "seal": {
+    "kind": "locutus-investigate-seal",
+    "bundle_hash": "1861a3ac5eb1484bcef82b5f846f2c8cfed727629a15c5308372514f0f6afbff",
+    "bundle": {
+      "schema_version": 2,
+      "created_at": "2026-12-31T20:04:08Z",
+      "artifact": {
+        "path": "\\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+        "size": 1048576,
+        "blake3": "b476cd9cd97e9ddff327ba7c9a09c50c47294782beb5d20197151ff33fcca59e"
+      },
+      "claims": [
+        {
+          "id": "audit.1.digest",
+          "statement": "The `digest` tool ran on `\\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin` through provider `native` in 3ms and produced 4 statement(s).",
+          "value": {
+            "duration_ms": 3,
+            "evidence_ids": [
+              "ev-6dbecf847571f367",
+              "ev-f472b0ea60ecfd9a",
+              "ev-a9b2f3992dc4f2f3",
+              "ev-ce28874c19a7d53c"
+            ],
+            "input": {
+              "path": "binaries/12587603-2004-Corvette-M6.bin"
+            },
+            "outcome": "ok",
+            "provider": "native",
+            "seq": 1,
+            "tool": "digest"
+          },
+          "source": "native",
+          "limitations": [
+            "Digests establish the identity of these exact bytes. They say nothing about provenance or safety: two files with equal content are indistinguishable here, and a digest matching a known-good value does not make this file trustworthy."
+          ]
+        },
+        {
+          "id": "audit.2.file_identify",
+          "statement": "The `file_identify` tool ran on `\\\\?\\F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin` through provider `file` in 86ms and produced 2 statement(s).",
+          "value": {
+            "duration_ms": 86,
+            "evidence_ids": [
+              "ev-51091c8fea3f4d99",
+              "ev-9c1aaee97b73ff88"
+            ],
+            "input": {
+              "path": "binaries/12587603-2004-Corvette-M6.bin"
+            },
+            "outcome": "ok",
+            "provider": "file",
+            "seq": 2,
+            "tool": "file_identify"
+          },
+          "source": "file",
+          "limitations": [
+            "Identification matches magic bytes against a database or shells out to the system `file`. A match names a plausible container, not a verified parse: the content is never walked, and an unrecognised file means only that no signature matched."
+          ]
+        },
+        {
+          "id": "question.q-ce91178aa91a9677",
+          "statement": "What are the exact content digests (BLAKE3, SHA-256) and byte size of `12587603-2004-Corvette-M6.bin`?",
+          "value": {
+            "evidence": "ev-f472b0ea60ecfd9a",
+            "ground": null,
+            "kind": null,
+            "next_call": null,
+            "note": null,
+            "partial": false,
+            "status": "answered"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-c254793bf077a317",
+          "statement": "What container format, architecture and section layout does `12587603-2004-Corvette-M6.bin`'s own header claim?",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call binary_overview {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-46eaebf9f1bc1a32",
+          "statement": "Which compile-time mitigations do `12587603-2004-Corvette-M6.bin`'s headers claim (DEP, ASLR, CFG, stack cookie)?",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call audit {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-ad3d35efa2873ccf",
+          "statement": "What is the Shannon-entropy profile of `12587603-2004-Corvette-M6.bin` and of each section its header names?",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call entropy {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-e3cc90ded86cf936",
+          "statement": "What printable runs, and which embedded URLs, does `12587603-2004-Corvette-M6.bin` contain?",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call strings {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-fc0c52498a1cb5f7",
+          "statement": "What resource tree does `12587603-2004-Corvette-M6.bin`'s own resource directory describe?",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call pe_resources {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-126cd43ad5eba64f",
+          "statement": "Digests establish the identity of these exact bytes. They say nothing about provenance or safety: two files with equal content are indistinguishable here, and a digest matching a known-good value does not make this file trustworthy.",
+          "value": {
+            "evidence": null,
+            "ground": "the registry limitations row for `digest` (external ground: `locutus call describe_tool {\"tool\":\"digest\"}`; the audit row 1 of the successful call emitted no refusal)",
+            "kind": "doc-cited-refusal",
+            "next_call": "an external trust anchor (signed hash list) is needed — the current registry has no such tool",
+            "note": "doc-cited: the limitations row for `digest` states this scope (external ground: the registry catalogue — `locutus call describe_tool {\"tool\":\"digest\"}`)",
+            "partial": false,
+            "status": "refused"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-5855a68232eefe4c",
+          "statement": "Identification matches magic bytes against a database or shells out to the system `file`. A match names a plausible container, not a verified parse: the content is never walked, and an unrecognised file means only that no signature matched.",
+          "value": {
+            "evidence": null,
+            "ground": "the registry limitations row for `file_identify` (external ground: `locutus call describe_tool {\"tool\":\"file_identify\"}`; the audit row 2 of the successful call emitted no refusal)",
+            "kind": "doc-cited-refusal",
+            "next_call": "re-running `locutus call file_identify {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}` repeats the limitation; a tool that establishes this is not registered",
+            "note": "doc-cited: the limitations row for `file_identify` states this scope (external ground: the registry catalogue)",
+            "partial": false,
+            "status": "refused"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-b9045b5792a00f29",
+          "statement": "Format, architecture and section boundaries come from the file's own headers. A deliberately malformed or hostile header can be misidentified or rejected outright. The section list reports what the header claims, not verified byte ranges, so a lying header yields a confidently wrong map. Delphi binary TPF0 form resources and `.smLng` form/component tables are decoded only when explicitly requested through `pe_resources` (`decode_dfm`, `smlng_path`); `binary_overview` does not decode them, and Delphi native VMT/RTTI tables are not modelled by this build.",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call binary_overview {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-a356d4e62b040064",
+          "statement": "Entropy is a statistical summary. High entropy is consistent with compression or encryption but cannot distinguish between them, nor prove either. Section attribution uses the header's boundaries, so a lying header defeats the per-section figures.",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call entropy {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-21e8fe82384c982e",
+          "statement": "Printable-run extraction finds byte sequences that look like text. It does not prove they are meaningful, referenced, or ever executed. Absence of strings is not absence of text — compressed or encoded payloads yield none even when they are full of language.",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call strings {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "question.q-26dc49be1bbddfc3",
+          "statement": "Default encoding is printable ASCII only. Opt-in wide modes add UTF-16LE/BE and UTF-32LE/BE Unicode-printable runs (surrogate pairs supported); min_length counts characters and offset is the byte offset. Wide scanning tries all byte alignments and resolves overlapping candidates by ASCII/character score, suppressing raw-ASCII-byte runs that would look like wide CJK text, so a wide string can be reported once at one alignment and adjacent wide runs without non-printable separators can merge or be dropped.",
+          "value": {
+            "evidence": null,
+            "ground": null,
+            "kind": null,
+            "next_call": "`locutus call strings {\"path\":\"binaries/12587603-2004-Corvette-M6.bin\"}`",
+            "note": null,
+            "partial": false,
+            "status": "pending"
+          },
+          "source": "locutus",
+          "limitations": [
+            "A question row states what is not yet established, or what a tool cannot establish. It is never a finding; the audit rows in this bundle are the only findings."
+          ]
+        },
+        {
+          "id": "investigation.budget",
+          "statement": "The loop spent 2 of 2 calls over 2 rounds and stopped: budget.",
+          "value": {
+            "calls_limit": 2,
+            "calls_used": 2,
+            "exhausted": true,
+            "rounds_limit": 8,
+            "rounds_used": 2
+          },
+          "source": "locutus",
+          "limitations": [
+            "The budget is self-reported by the loop that enforced it. It is an accounting of the loop's decisions, not an independent witness to what the tools did."
+          ]
+        }
+      ],
+      "bundle_hash": "1861a3ac5eb1484bcef82b5f846f2c8cfed727629a15c5308372514f0f6afbff"
+    }
+  },
+  "exit": [
+    "budget-limited",
+    1
+  ]
+}

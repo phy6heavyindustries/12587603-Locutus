@@ -1,0 +1,91 @@
+{
+  "analysed_bytes": 1048576,
+  "analysis_budget_ms": 119900,
+  "annotation_index_total": 0,
+  "annotations": {},
+  "annotations_scope": "relevant",
+  "budget": {
+    "analysis_budget_ms": 119900,
+    "analysis_floor_ms": 60000,
+    "max_wall_seconds": 120,
+    "setup_budget_share": 60000,
+    "setup_budget_share_pct": 50,
+    "setup_ms": 100,
+    "setup_overran_share": false
+  },
+  "cache_id": "inprocess-ghidra-decompiler-2.1.0",
+  "duration_ms": 2279,
+  "elapsed_ms": 2279,
+  "engine": {
+    "engine_reuse": {
+      "build_ms": 90,
+      "built_this_call": true,
+      "hits": 0,
+      "invalidations": 0,
+      "misses": 1,
+      "mode": "resident"
+    },
+    "engine_version": "2.1.0",
+    "inventory_policy": "selector-seeded-v1",
+    "inventory_scan": {
+      "guards": [
+        "narrow selector inventory: only the explicit 0x address selectors were seeded; no analysis inventory scan ran; name selectors need the full inventory or inventory_path"
+      ],
+      "policy": "selector-seeded-v1",
+      "seeded": 1,
+      "selector_mode": true
+    },
+    "language": "68000:BE:32:CPU32:default",
+    "mode": "inprocess",
+    "protocol": "locutus-inprocess-decompile-v1",
+    "provider": "ghidra-rust"
+  },
+  "exhausted_phase": null,
+  "inventory_functions": 2,
+  "items": [
+    {
+      "address": "0x16d6",
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "FUN_16D6",
+      "name_source": null,
+      "pseudocode": "\nuint FUN_16D6(void)\n\n{\n  undefined4 in_D0;\n  undefined4 uVar1;\n  ushort in_D1w;\n  ushort unaff_D2w;\n  int iVar2;\n  undefined4 uVar3;\n  int in_A0;\n  undefined2 *puVar4;\n  \n  iVar2 = (uint)(in_D1w >> 8) * (uint)unaff_D2w;\n  puVar4 = (undefined2 *)(iVar2 + in_A0);\n  uVar1 = tableLookup(in_D0,*puVar4);\n  uVar3 = tableLookup(CONCAT22((short)((uint)iVar2 >> 0x10),(short)in_D0),\n                      *(undefined2 *)((int)puVar4 + (int)(short)unaff_D2w));\n  iVar2 = interpolate(uVar1,uVar3);\n  return iVar2 + 0x80U >> 8;\n}\n",
+      "raw_pseudocode": "\nuint FUN_16D6(void)\n\n{\n  undefined4 in_D0;\n  undefined4 uVar1;\n  ushort in_D1w;\n  ushort unaff_D2w;\n  int iVar2;\n  undefined4 uVar3;\n  int in_A0;\n  undefined2 *puVar4;\n  \n  iVar2 = (uint)(in_D1w >> 8) * (uint)unaff_D2w;\n  puVar4 = (undefined2 *)(iVar2 + in_A0);\n  uVar1 = tableLookup(in_D0,*puVar4);\n  uVar3 = tableLookup(CONCAT22((short)((uint)iVar2 >> 0x10),(short)in_D0),\n                      *(undefined2 *)((int)puVar4 + (int)(short)unaff_D2w));\n  iVar2 = interpolate(uVar1,uVar3);\n  return iVar2 + 0x80U >> 8;\n}\n",
+      "selector": "0x16d6",
+      "signature": "uint(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    }
+  ],
+  "limitations": [
+    "A WebAssembly module is lifted in-process by the in-tree expression lifter covering the integer/control/memory subset; opcodes outside that subset stop their body with a named UNSUPPORTED_OPCODE row rather than a guessed decompile.",
+    "Pseudocode comes from the JVM-free Rust port of the Ghidra decompiler (ghidra-decompiler 2.1.0), not from Java Ghidra; output can differ from Java Ghidra's, and one engine is not corroborated by another here.",
+    "The function inventory is selected by `LOCUTUS_DECOMPILE_INVENTORY`: default `analysis` (our scan), `loader` (loader symbols, PE exports and entry point) or `pdb` (sidecar-PDB named functions, no full-image scan). A function missing from the selected inventory cannot be decompiled by name; headerless blobs and custom-section code will under-perform Java Ghidra's full auto-analysis.",
+    "Non-returning call detection is limited to hardcoded Ghidra/Itanium lists, references come from one linear p-code constant-propagation pass (no indirect targets, nothing through memory), strings are NUL-terminated UTF-8 in data sections only, and pseudocode is order-dependent: earlier decompiles change later output on the same target.",
+    "The decompile runs under a wall-clock budget (`max_wall_seconds`, default 120, 0 disables it), enforced inside the engine at its analysis loop heads: an analysis that would run past the budget is STOPPED and refused by name (`analysis-budget-exhausted`, with the item's error_message or the call's error carrying elapsed and budget), never hung. `elapsed_ms` is the measured per-call wall clock this budget accounts against (equal to `duration_ms`, carried under the budget's own name).",
+    "narrow selector inventory (skip_inventory): only 1 explicit 0x address                  selector(s) were seeded; no full analysis inventory scan ran, so name selectors                  cannot resolve and no symbol/type provenance rows are claimed — pass                  inventory_path or drop skip_inventory for those",
+    "1 signature(s) rendered under the engine's own inference (type_source `engine-native`): the decompile pass's post-analysis prototype (ActionInferTypes propagation + call-model parameter assignment, storage classes included), never the sidecar's word and never the call-site counts — the honest engine guess the pseudocode header already showed, now named",
+    "flat raw image: bytes are wrapped as a minimal ELF32 BE M68k adapter with EF_M68K_CPU32 (68000:BE:32:CPU32) so the engine loads the CPU32 SLEIGH spec; selectors and inventory starts are virtual addresses (base_address + file offset), and cache_id/worker_sha256 refer to the adapter image rather than the raw file"
+  ],
+  "not_attempted": 0,
+  "not_found": 0,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "provider": "ghidra-rust",
+  "raw_image": {
+    "arch": "m68k-cpu32",
+    "base_address": 0,
+    "entry": 1088,
+    "format": "raw",
+    "language": "68000:BE:32:CPU32",
+    "size": 1048576
+  },
+  "refusal": null,
+  "resolved": 1,
+  "setup_budget_share": 60000,
+  "setup_budget_share_pct": 50,
+  "setup_ms": 100,
+  "setup_overran_share": false,
+  "symbol_map_entries": 0,
+  "worker_sha256": "e037b792a28c8d1349038c55cb4299bd927d51befcecc1b14cd81e17569e3885"
+}

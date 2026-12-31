@@ -1,0 +1,29 @@
+{
+  "captured_text": "data",
+  "container_views": [],
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "count_assert": true,
+    "populations": {
+      "engine_runs": {
+        "elements_considered": 1,
+        "elements_proved": 1,
+        "elements_skipped": 0,
+        "skipped_by_reason": {}
+      }
+    }
+  },
+  "description": "data",
+  "description_status": "complete",
+  "duration_ms": 41,
+  "exit_status": 0,
+  "limitations": [
+    "Identification matches magic bytes against a database or shells out to the system `file`. A match names a plausible container, not a verified parse: the content is never walked, and an unrecognised file means only that no signature matched."
+  ],
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "provider": "file",
+  "stderr_lost": false,
+  "stdout_lost": false,
+  "streams_complete": true,
+  "truncated": false
+}

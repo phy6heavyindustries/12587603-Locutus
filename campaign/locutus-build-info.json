@@ -1,0 +1,14 @@
+{
+  "build_utc": "2026-12-31T19:47:09Z",
+  "commit": "62e9bb8c4e10f95467d16d0f85286fe006f9ae1d",
+  "dirty": false,
+  "exe_sha256": "59606dfc1bd434d78be82662e0138c48841bbec5a42d10b9a5297a2d7780c070",
+  "limitations": [
+    "This is a DISCLOSURE surface, and the disclosure is deliberate: the tool publishes the running binary's provenance (commit + dirty state, build UTC, rustc, target triple, and the sha256 self-digest of the running executable image) to whoever can call it. The surface is defensible because the MCP server binds loopback only — a remote peer cannot reach the wire surface, and the CLI verb is local by construction — and because the fields reveal toolchain provenance, never estate data, corpus paths, or analysis content. Any future non-loopback binding must re-adjudicate this row before shipping.",
+    "Identity is only as fresh as the last build of this crate: the compile-time fields are injected by build.rs when locutus-core recompiles, so an incremental build that does not re-run the build script can serve a build_utc from an earlier compile of the same source — `exe_sha256` exists precisely to catch the resulting stale-binary mismatch (compare it against sha256sum of the on-disk exe).",
+    "When git was absent or unreachable at build time the commit field is literally `unknown` and dirty reports false: the build never fabricates a sha. `exe_sha256` reports `unknown` with an `exe_sha256_error` reason when the running image cannot be read — never a fake digest."
+  ],
+  "rustc": "rustc 1.91.1 (ed61e7d7e 2025-11-07)",
+  "target_triple": "x86_64-pc-windows-msvc",
+  "version": "0.1.0"
+}

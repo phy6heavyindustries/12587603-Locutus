@@ -1,0 +1,81 @@
+{
+  "analysis_budget_ms": 119779,
+  "annotation_index_total": 0,
+  "annotations": {},
+  "annotations_scope": "relevant",
+  "budget": {
+    "analysis_budget_ms": 119779,
+    "analysis_floor_ms": 60000,
+    "max_wall_seconds": 120,
+    "setup_budget_share": 60000,
+    "setup_budget_share_pct": 50,
+    "setup_ms": 221,
+    "setup_overran_share": false
+  },
+  "cache_id": "inprocess-ghidra-decompiler-2.1.0",
+  "duration_ms": 5167,
+  "elapsed_ms": 5167,
+  "engine": {
+    "engine_reuse": {
+      "build_ms": 217,
+      "built_this_call": true,
+      "hits": 0,
+      "invalidations": 0,
+      "misses": 1,
+      "mode": "resident"
+    },
+    "engine_version": "2.1.0",
+    "inventory_policy": "inventory-path-v1",
+    "inventory_scan": {
+      "guards": [
+        "inventory-seeded decompile: starts came from the caller-provided inventory; no analysis inventory scan ran; only the seeded addresses/names resolve"
+      ],
+      "policy": "inventory-path-v1",
+      "seeded": 1407,
+      "source": "inventory_path F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\traces\\wrap-symtab-function_scan.json"
+    },
+    "language": "68000:BE:32:default:default",
+    "mode": "inprocess",
+    "protocol": "locutus-inprocess-decompile-v1",
+    "provider": "ghidra-rust"
+  },
+  "exhausted_phase": null,
+  "inventory_functions": 1407,
+  "items": [
+    {
+      "address": "0x30566",
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_30566",
+      "name_source": null,
+      "pseudocode": "\nundefined8 sub_30566(void)\n\n{\n  undefined4 in_D0;\n  undefined4 in_D1;\n  ushort uVar1;\n  bool bVar2;\n  \n  if (DAT_0001961e == '\\x02') {\n    uVar1 = DAT_ffffa94a - DAT_ffffab66;\n    if (DAT_ffffa94a < DAT_ffffab66) {\n      uVar1 = 0;\n    }\n    if (DAT_0000bb3a < uVar1) {\n      DAT_ffffa94c = 0;\n    }\n    else {\n      bVar2 = 0xfffd < DAT_ffffa94c;\n      DAT_ffffa94c = DAT_ffffa94c + 2;\n      if (bVar2) {\n        DAT_ffffa94c = 0xffff;\n      }\n    }\n    DAT_ffffa94a = DAT_ffffa948;\n    DAT_ffffa948 = DAT_ffffab66;\n    bVar2 = DAT_ffffa95a < 2;\n    DAT_ffffa95a = DAT_ffffa95a - 2;\n    if (bVar2) {\n      DAT_ffffa95a = 0;\n    }\n    bVar2 = 0xfffd < DAT_ffffa95e;\n    DAT_ffffa95e = DAT_ffffa95e + 2;\n    if (bVar2) {\n      DAT_ffffa95e = 0xffff;\n    }\n    DAT_ffffa96b = DAT_ffffa3ac == '\\0';\n    if (((DAT_ffffa96c != '\\0') && (!(bool)DAT_ffffa96b)) && (DAT_ffffa95a == 0)) {\n      DAT_ffffa95e = 0;\n    }\n    if (((DAT_ffffa95e == 0) && (DAT_ffffa94c != 0)) &&\n       ((DAT_ffffa94c < DAT_0000bb3e && (DAT_ffffa938 == '\\0')))) {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = DAT_0000bb3c;\n      DAT_ffffa952 = 0;\n    }\n    else if ((((bool)DAT_ffffa96b) || (DAT_ffffa938 != '\\0')) ||\n            ((DAT_ffffa94c != 0 || ((DAT_0000bb3e <= DAT_ffffa95e || (DAT_ffffa95a != 0)))))) {\n      if (((bool)DAT_ffffa96b) && (DAT_ffffa938 == '\\0')) {\n        DAT_ffffa936 = '\\0';\n      }\n    }\n    else {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = DAT_0000bb3c - DAT_ffffa95e;\n      if (DAT_0000bb3c < DAT_ffffa95e) {\n        DAT_ffffa95a = 0;\n      }\n      DAT_ffffa952 = DAT_ffffa95e;\n    }\n    DAT_ffffa96c = DAT_ffffa96b;\n  }\n  else if (DAT_ffffa936 != '\\0') {\n    DAT_ffffa936 = '\\0';\n  }\n  sub_3090C();\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "raw_pseudocode": "\nundefined8 sub_30566(void)\n\n{\n  undefined4 in_D0;\n  undefined4 in_D1;\n  ushort uVar1;\n  bool bVar2;\n  \n  if (DAT_0001961e == '\\x02') {\n    uVar1 = DAT_ffffa94a - DAT_ffffab66;\n    if (DAT_ffffa94a < DAT_ffffab66) {\n      uVar1 = 0;\n    }\n    if (DAT_0000bb3a < uVar1) {\n      DAT_ffffa94c = 0;\n    }\n    else {\n      bVar2 = 0xfffd < DAT_ffffa94c;\n      DAT_ffffa94c = DAT_ffffa94c + 2;\n      if (bVar2) {\n        DAT_ffffa94c = 0xffff;\n      }\n    }\n    DAT_ffffa94a = DAT_ffffa948;\n    DAT_ffffa948 = DAT_ffffab66;\n    bVar2 = DAT_ffffa95a < 2;\n    DAT_ffffa95a = DAT_ffffa95a - 2;\n    if (bVar2) {\n      DAT_ffffa95a = 0;\n    }\n    bVar2 = 0xfffd < DAT_ffffa95e;\n    DAT_ffffa95e = DAT_ffffa95e + 2;\n    if (bVar2) {\n      DAT_ffffa95e = 0xffff;\n    }\n    DAT_ffffa96b = DAT_ffffa3ac == '\\0';\n    if (((DAT_ffffa96c != '\\0') && (!(bool)DAT_ffffa96b)) && (DAT_ffffa95a == 0)) {\n      DAT_ffffa95e = 0;\n    }\n    if (((DAT_ffffa95e == 0) && (DAT_ffffa94c != 0)) &&\n       ((DAT_ffffa94c < DAT_0000bb3e && (DAT_ffffa938 == '\\0')))) {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = DAT_0000bb3c;\n      DAT_ffffa952 = 0;\n    }\n    else if ((((bool)DAT_ffffa96b) || (DAT_ffffa938 != '\\0')) ||\n            ((DAT_ffffa94c != 0 || ((DAT_0000bb3e <= DAT_ffffa95e || (DAT_ffffa95a != 0)))))) {\n      if (((bool)DAT_ffffa96b) && (DAT_ffffa938 == '\\0')) {\n        DAT_ffffa936 = '\\0';\n      }\n    }\n    else {\n      DAT_ffffa936 = '\\x01';\n      DAT_ffffa95a = DAT_0000bb3c - DAT_ffffa95e;\n      if (DAT_0000bb3c < DAT_ffffa95e) {\n        DAT_ffffa95a = 0;\n      }\n      DAT_ffffa952 = DAT_ffffa95e;\n    }\n    DAT_ffffa96c = DAT_ffffa96b;\n  }\n  else if (DAT_ffffa936 != '\\0') {\n    DAT_ffffa936 = '\\0';\n  }\n  sub_3090C();\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "selector": "0x30566",
+      "signature": "undefined8(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    }
+  ],
+  "limitations": [
+    "A WebAssembly module is lifted in-process by the in-tree expression lifter covering the integer/control/memory subset; opcodes outside that subset stop their body with a named UNSUPPORTED_OPCODE row rather than a guessed decompile.",
+    "Pseudocode comes from the JVM-free Rust port of the Ghidra decompiler (ghidra-decompiler 2.1.0), not from Java Ghidra; output can differ from Java Ghidra's, and one engine is not corroborated by another here.",
+    "The function inventory is selected by `LOCUTUS_DECOMPILE_INVENTORY`: default `analysis` (our scan), `loader` (loader symbols, PE exports and entry point) or `pdb` (sidecar-PDB named functions, no full-image scan). A function missing from the selected inventory cannot be decompiled by name; headerless blobs and custom-section code will under-perform Java Ghidra's full auto-analysis.",
+    "Non-returning call detection is limited to hardcoded Ghidra/Itanium lists, references come from one linear p-code constant-propagation pass (no indirect targets, nothing through memory), strings are NUL-terminated UTF-8 in data sections only, and pseudocode is order-dependent: earlier decompiles change later output on the same target.",
+    "The decompile runs under a wall-clock budget (`max_wall_seconds`, default 120, 0 disables it), enforced inside the engine at its analysis loop heads: an analysis that would run past the budget is STOPPED and refused by name (`analysis-budget-exhausted`, with the item's error_message or the call's error carrying elapsed and budget), never hung. `elapsed_ms` is the measured per-call wall clock this budget accounts against (equal to `duration_ms`, carried under the budget's own name).",
+    "inventory-seeded decompile: 1407 start(s) seeded from inventory_path F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\traces\\wrap-symtab-function_scan.json (policy inventory-path-v1);                  no full analysis inventory scan ran, so only the seeded addresses/names resolve",
+    "1 signature(s) rendered under the engine's own inference (type_source `engine-native`): the decompile pass's post-analysis prototype (ActionInferTypes propagation + call-model parameter assignment, storage classes included), never the sidecar's word and never the call-site counts — the honest engine guess the pseudocode header already showed, now named"
+  ],
+  "not_attempted": 0,
+  "not_found": 0,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\wrapped-m68k-symtab.elf",
+  "provider": "ghidra-rust",
+  "refusal": null,
+  "resolved": 1,
+  "setup_budget_share": 60000,
+  "setup_budget_share_pct": 50,
+  "setup_ms": 221,
+  "setup_overran_share": false,
+  "symbol_map_entries": 0,
+  "worker_sha256": "59606dfc1bd434d78be82662e0138c48841bbec5a42d10b9a5297a2d7780c070"
+}

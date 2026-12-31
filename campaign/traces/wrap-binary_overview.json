@@ -1,0 +1,126 @@
+{
+  "arch": "m68k",
+  "bits": 32,
+  "blake3": "32e86a573b06fa08f95054a970a73c5c0e51cb0350301c87407ea412b57109c6",
+  "coverage": {
+    "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name — never a fabricated count, never a complete claim the walk did not earn",
+    "count_assert": true,
+    "populations": {
+      "parsed_sections": {
+        "elements_considered": 3,
+        "elements_proved": 3,
+        "elements_skipped": 0,
+        "skipped_by_reason": {}
+      }
+    }
+  },
+  "endian": "big",
+  "entry": 1088,
+  "format": "elf",
+  "import_count": 0,
+  "libraries": [],
+  "limitations": [
+    "Format, architecture and section boundaries come from the file's own headers. A deliberately malformed or hostile header can be misidentified or rejected outright. The section list reports what the header claims, not verified byte ranges, so a lying header yields a confidently wrong map. Delphi binary TPF0 form resources and `.smLng` form/component tables are decoded only when explicitly requested through `pe_resources` (`decode_dfm`, `smlng_path`); `binary_overview` does not decode them, and Delphi native VMT/RTTI tables are not modelled by this build."
+  ],
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\wrapped-m68k.elf",
+  "provider": "native",
+  "sections": [
+    {
+      "backed_by_file": true,
+      "file_offset": 0,
+      "kind": "0",
+      "name": "",
+      "size": 0,
+      "vma": 0
+    },
+    {
+      "backed_by_file": true,
+      "file_offset": 4096,
+      "kind": "1",
+      "name": ".text",
+      "size": 1048576,
+      "vma": 0
+    },
+    {
+      "backed_by_file": true,
+      "file_offset": 1052672,
+      "kind": "3",
+      "name": ".shstrtab",
+      "size": 17,
+      "vma": 0
+    }
+  ],
+  "sha256": "871fc94cf23e2e1378c633492ede104dc9b0ed84f303e762ca351eca98bacca0",
+  "size": 1052809,
+  "technique_playbook": {
+    "always_applicable": [
+      {
+        "basis": "always-applicable",
+        "capability_gaps": [
+          "No fully automated struct/type inference from access patterns yet; no protocol/cipher oracle library yet."
+        ],
+        "challenge": "Recover meaning beyond hex: types, structures, record layouts, data flow, protocols, ciphers, and intent.",
+        "family": "semantic",
+        "id": "fravia-semantic-recovery",
+        "limits": [
+          "Semantic labels are hypotheses until tied to observed code/data evidence; decompiler output can be wrong on obfuscated/indirect code."
+        ],
+        "next_actions": [
+          "Seed function_scan (entry, exports, .pdata/.eh_frame, datarefs, jump tables) and run xref_scan on imports/strings of interest.",
+          "Decompile high-confidence functions and feed confirmed types/structs back as sidecar definitions; use compare to diff builds and isolate changed logic.",
+          "For binary formats, derive record layouts from access patterns and verify with field samples before naming fields; use definitions sidecars for annotation-only facts.",
+          "Name protocols/ciphers by constants, S-boxes, key schedules and I/O behaviour; prove with reproducible transforms."
+        ],
+        "title": "Fravia-style semantic recovery"
+      },
+      {
+        "basis": "always-applicable",
+        "capability_gaps": [
+          "No automatic unpack/emulation sandbox or VM-protector devirtualizer yet."
+        ],
+        "challenge": "Decide whether code is packed, protected, anti-debugged, or self-modifying before trusting static maps.",
+        "family": "protection",
+        "id": "protection-triage",
+        "limits": [
+          "Packer/protector guesses from headers or strings can be wrong; confirm with layout/behaviour evidence."
+        ],
+        "next_actions": [
+          "Run binary_overview (packer verdict, entropy, sections, imports, technique_signals) and triage; check entry point section and import thinness.",
+          "Locate unpacking stubs, section-permission changes, page-fault/anti-debug checks via strings/xrefs/function_scan.",
+          "Record unpacking prerequisites and a named refusal when a protector cannot be defeated by current tools."
+        ],
+        "title": "Protection and anti-analysis triage"
+      }
+    ],
+    "always_count": 2,
+    "capability_gaps": [
+      "No fully automated struct/type inference from access patterns yet; no protocol/cipher oracle library yet.",
+      "No automatic unpack/emulation sandbox or VM-protector devirtualizer yet."
+    ],
+    "catalog_size": 10,
+    "limitations": [
+      "Playbook output is generated from technique_signals evidence only; matched modules name a technique family worth checking, not a proven protection, malware family, or attribution.",
+      "A signal can be a benign framework string, decoy, unused import, or hero artifact; confirm each module against code/xrefs/data flow before claiming behaviour.",
+      "Packed/encrypted bytes hide strings, so an unmatched module is not evidence of absence; generic always-applicable method entries stay available.",
+      "Next actions name existing Locutus tools where they exist and explicit capability_gaps where they do not; no action is executed by this report."
+    ],
+    "matched": [],
+    "matched_count": 0,
+    "note": "Playbook modules are evidence-triggered technique hypotheses and generic method entries; they are not verdicts. matched = signal evidence present; always_applicable = general RE method; capability_gaps name work Locutus cannot yet do automatically."
+  },
+  "technique_signals": {
+    "binary_marker_occurrences": 0,
+    "families": [],
+    "limit_bytes": 8388608,
+    "limitations": [
+      "string/API-name presence can be coincidence, unused import, decoy or build residue",
+      "packed/encrypted/compressed bytes hide strings from this scan; absence is not evidence of no protection",
+      "scan covers the first 8 MiB only; truncated=true names a larger input"
+    ],
+    "method": "ASCII and UTF-16LE lowercase byte-pattern search over a bounded prefix; each hit names offset, encoding and needle",
+    "note": "Presence of a string is evidence only — it may be benign, a symbol/debug leftover or a decoy; it is never proof of protection use or malicious behaviour, and nothing was executed",
+    "scanned_bytes": 1052809,
+    "total_signal_groups": 0,
+    "truncated": false
+  }
+}

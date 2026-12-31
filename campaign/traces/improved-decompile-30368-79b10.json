@@ -1,0 +1,1257 @@
+{
+  "analysed_bytes": 1048576,
+  "analysis_budget_ms": 119904,
+  "annotation_index_total": 6700,
+  "annotations": {
+    "0x1143e": {
+      "aliases": [
+        "SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO"
+      ],
+      "icf_shared": false,
+      "name": "SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x16d6": {
+      "aliases": [
+        "sub_16D6"
+      ],
+      "icf_shared": false,
+      "name": "sub_16D6",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x30368": {
+      "aliases": [
+        "sub_30368"
+      ],
+      "icf_shared": false,
+      "name": "sub_30368",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x79b10": {
+      "aliases": [
+        "sub_79B10"
+      ],
+      "icf_shared": false,
+      "name": "sub_79B10",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x7a4a8": {
+      "aliases": [
+        "GetGramsPerCylinderViaSpeedDensity"
+      ],
+      "icf_shared": false,
+      "name": "GetGramsPerCylinderViaSpeedDensity",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x7a568": {
+      "aliases": [
+        "sub_7A568"
+      ],
+      "icf_shared": false,
+      "name": "sub_7A568",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x7a65a": {
+      "aliases": [
+        "sub_7A65A"
+      ],
+      "icf_shared": false,
+      "name": "sub_7A65A",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x7a89e": {
+      "aliases": [
+        "sub_7A89E"
+      ],
+      "icf_shared": false,
+      "name": "sub_7A89E",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x80a78": {
+      "aliases": [
+        "sub_80A78"
+      ],
+      "icf_shared": false,
+      "name": "sub_80A78",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x875e": {
+      "aliases": [
+        "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8760": {
+      "aliases": [
+        "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8762": {
+      "aliases": [
+        "AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x88f8": {
+      "aliases": [
+        "AIRFLOW_K_MAXFLOW_SAFETY_FACTOR"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_MAXFLOW_SAFETY_FACTOR",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x88fc": {
+      "aliases": [
+        "AIRFLOW_K_MODEL_OF_AIR_FILTER_COEF"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_MODEL_OF_AIR_FILTER_COEF",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x88fe": {
+      "aliases": [
+        "AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8900": {
+      "aliases": [
+        "AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8902": {
+      "aliases": [
+        "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8904": {
+      "aliases": [
+        "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8906": {
+      "aliases": [
+        "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8908": {
+      "aliases": [
+        "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x890a": {
+      "aliases": [
+        "AIRFLOW_KE_IDLE_SS_COUNTER_THRESH"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_IDLE_SS_COUNTER_THRESH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x890c": {
+      "aliases": [
+        "AIRFLOW_KE_IDLE_SS_INT_THRESH"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_IDLE_SS_INT_THRESH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x890e": {
+      "aliases": [
+        "AIRFLOW_KE_IDLE_SS_MPH_THRESH"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_IDLE_SS_MPH_THRESH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8910": {
+      "aliases": [
+        "AIRFLOW_KE_IDLE_SS_TPS_THRESH"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_IDLE_SS_TPS_THRESH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8912": {
+      "aliases": [
+        "AIRFLOW_KE_IDLE_TRANS_COUNTER_THRESH"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_IDLE_TRANS_COUNTER_THRESH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8914": {
+      "aliases": [
+        "AIRFLOW_KE_IDLE_TRANS_INT_THRESH"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_IDLE_TRANS_INT_THRESH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x891c": {
+      "aliases": [
+        "AIRFLOW_K_USE_MAX_AIR_FIRST_TIME_IN_1"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_K_USE_MAX_AIR_FIRST_TIME_IN_1",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8920": {
+      "aliases": [
+        "AIRFLOW_KE_EGR_DIAG_FINISHED_TIME"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_EGR_DIAG_FINISHED_TIME",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0x8922": {
+      "aliases": [
+        "AIRFLOW_KE_CRANK_TO_RUN_RATIO"
+      ],
+      "icf_shared": false,
+      "name": "AIRFLOW_KE_CRANK_TO_RUN_RATIO",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbade": {
+      "aliases": [
+        "FUEL_CU_KE_ENGINE_OVERSPEED_TIME"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_ENGINE_OVERSPEED_TIME",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbae0": {
+      "aliases": [
+        "FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbae2": {
+      "aliases": [
+        "FUEL_CU_KE_PN_ENGINE_OVERSPEED_LOW"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_PN_ENGINE_OVERSPEED_LOW",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbae4": {
+      "aliases": [
+        "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbae6": {
+      "aliases": [
+        "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_LOW"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_LOW",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbae8": {
+      "aliases": [
+        "FUEL_CU_KV_ENGINE_OVERSPEED_HIGH"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KV_ENGINE_OVERSPEED_HIGH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbafc": {
+      "aliases": [
+        "FUEL_CU_KV_ENGINE_OVERSPEED_LOW"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KV_ENGINE_OVERSPEED_LOW",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbbfc": {
+      "aliases": [
+        "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH",
+      "sources": [
+        "symbol_map"
+      ]
+    },
+    "0xbc1c": {
+      "aliases": [
+        "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_LOW"
+      ],
+      "icf_shared": false,
+      "name": "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_LOW",
+      "sources": [
+        "symbol_map"
+      ]
+    }
+  },
+  "annotations_scope": "relevant",
+  "budget": {
+    "analysis_budget_ms": 119904,
+    "analysis_floor_ms": 60000,
+    "max_wall_seconds": 120,
+    "setup_budget_share": 60000,
+    "setup_budget_share_pct": 50,
+    "setup_ms": 96,
+    "setup_overran_share": false
+  },
+  "cache_id": "inprocess-ghidra-decompiler-2.1.0",
+  "duration_ms": 2883,
+  "elapsed_ms": 2883,
+  "engine": {
+    "engine_reuse": {
+      "build_ms": 94,
+      "built_this_call": true,
+      "hits": 0,
+      "invalidations": 0,
+      "misses": 1,
+      "mode": "resident"
+    },
+    "engine_version": "2.1.0",
+    "inventory_policy": "inventory-path-v1",
+    "inventory_scan": {
+      "guards": [
+        "inventory-seeded decompile: starts came from the caller-provided inventory; no analysis inventory scan ran; only the seeded addresses/names resolve"
+      ],
+      "policy": "inventory-path-v1",
+      "seeded": 1407,
+      "source": "inventory_path F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\traces\\wrap-symtab-function_scan.json"
+    },
+    "language": "68000:BE:32:CPU32:default",
+    "mode": "inprocess",
+    "protocol": "locutus-inprocess-decompile-v1",
+    "provider": "ghidra-rust"
+  },
+  "exhausted_phase": null,
+  "inventory_functions": 1407,
+  "items": [
+    {
+      "address": "0x30368",
+      "annotations": [
+        {
+          "address": "0xbae8",
+          "aliases": [
+            "FUEL_CU_KV_ENGINE_OVERSPEED_HIGH"
+          ],
+          "name": "FUEL_CU_KV_ENGINE_OVERSPEED_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_BAE8"
+        },
+        {
+          "address": "0xbae0",
+          "aliases": [
+            "FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH"
+          ],
+          "name": "FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bae0"
+        },
+        {
+          "address": "0xbbfc",
+          "aliases": [
+            "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH"
+          ],
+          "name": "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bbfc"
+        },
+        {
+          "address": "0xbae4",
+          "aliases": [
+            "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH"
+          ],
+          "name": "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bae4"
+        },
+        {
+          "address": "0xbae4",
+          "aliases": [
+            "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH"
+          ],
+          "name": "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bae4"
+        },
+        {
+          "address": "0xbade",
+          "aliases": [
+            "FUEL_CU_KE_ENGINE_OVERSPEED_TIME"
+          ],
+          "name": "FUEL_CU_KE_ENGINE_OVERSPEED_TIME",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bade"
+        },
+        {
+          "address": "0xbae8",
+          "aliases": [
+            "FUEL_CU_KV_ENGINE_OVERSPEED_HIGH"
+          ],
+          "name": "FUEL_CU_KV_ENGINE_OVERSPEED_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_BAE8"
+        },
+        {
+          "address": "0xbae0",
+          "aliases": [
+            "FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH"
+          ],
+          "name": "FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bae0"
+        },
+        {
+          "address": "0xbbfc",
+          "aliases": [
+            "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH"
+          ],
+          "name": "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bbfc"
+        },
+        {
+          "address": "0xbae4",
+          "aliases": [
+            "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH"
+          ],
+          "name": "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bae4"
+        },
+        {
+          "address": "0xbafc",
+          "aliases": [
+            "FUEL_CU_KV_ENGINE_OVERSPEED_LOW"
+          ],
+          "name": "FUEL_CU_KV_ENGINE_OVERSPEED_LOW",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_BAFC"
+        },
+        {
+          "address": "0xbae2",
+          "aliases": [
+            "FUEL_CU_KE_PN_ENGINE_OVERSPEED_LOW"
+          ],
+          "name": "FUEL_CU_KE_PN_ENGINE_OVERSPEED_LOW",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bae2"
+        },
+        {
+          "address": "0xbc1c",
+          "aliases": [
+            "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_LOW"
+          ],
+          "name": "FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_LOW",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bc1c"
+        },
+        {
+          "address": "0xbae6",
+          "aliases": [
+            "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_LOW"
+          ],
+          "name": "FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_LOW",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000bae6"
+        }
+      ],
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_30368",
+      "name_aliases": [
+        "sub_30368"
+      ],
+      "name_source": "symbol_annotation",
+      "pseudocode": "\n/* WARNING: Removing unreachable block (ram,0x00030480) */\n/* WARNING: Removing unreachable block (ram,0x00030490) */\n/* WARNING: Removing unreachable block (ram,0x00030488) */\n/* WARNING: Removing unreachable block (ram,0x0003049e) */\n/* WARNING: Removing unreachable block (ram,0x000304b4) */\n/* WARNING: Removing unreachable block (ram,0x000304b8) */\n/* WARNING: Removing unreachable block (ram,0x000304ba) */\n/* WARNING: Removing unreachable block (ram,0x000304c2) */\n/* WARNING: Removing unreachable block (ram,0x000304ca) */\n/* WARNING: Removing unreachable block (ram,0x000304d2) */\n\nvoid sub_30368(void)\n\n{\n  int iVar1;\n  ushort uVar2;\n  ushort uVar3;\n  short sVar5;\n  undefined4 uVar4;\n  \n  if (DAT_ffffa93c == '\\0') {\n    if (DAT_ffffadb6 < 0xe00) {\n      sVar5 = DAT_ffffadb6;\n      if (DAT_ffffadb6 < -0x400) {\n        sVar5 = -0x400;\n      }\n    }\n    else {\n      sVar5 = 0xdff;\n    }\n    if (DAT_ffffa3af < 5) {\n      uVar3 = *(ushort *)(FUEL_CU_KV_ENGINE_OVERSPEED_HIGH + (short)(ushort)DAT_ffffa3b8 * 2);\n    }\n    else {\n      uVar3 = FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH;\n    }\n    iVar1 = (int)(short)(sVar5 + 0x400) << 8;\n    uVar4 = tableLookup(iVar1 % 0x133 << 0x10 | iVar1 / 0x133 & 0xffffU,FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH);\n    if ((DAT_ffffa93e != '\\0') && ((ushort)uVar4 < uVar3)) {\n      uVar3 = (ushort)uVar4;\n    }\n    if (((((DAT_ffff8998 & 2) != 0) || ((DAT_ffff899c & 2) != 0)) || ((DAT_ffff899a & 2) != 0)) &&\n       (FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH < uVar3)) {\n      uVar3 = FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH;\n    }\n    if (DAT_ffffa562 <= uVar3) {\n      DAT_ffffa950 = DAT_ffffb544;\n      return;\n    }\n    if ((ushort)(DAT_ffffb544 - DAT_ffffa950) < FUEL_CU_KE_ENGINE_OVERSPEED_TIME) {\n      return;\n    }\n    DAT_ffffa93c = 1;\n    return;\n  }\n  if (DAT_ffffadb6 < 0xe00) {\n    sVar5 = DAT_ffffadb6;\n    if (DAT_ffffadb6 < -0x400) {\n      sVar5 = -0x400;\n    }\n  }\n  else {\n    sVar5 = 0xdff;\n  }\n  if (DAT_ffffa93c == '\\0') {\n    if (DAT_ffffa3af < 5) {\n      uVar3 = *(ushort *)(FUEL_CU_KV_ENGINE_OVERSPEED_HIGH + (short)(ushort)DAT_ffffa3b8 * 2);\n    }\n    else {\n      uVar3 = FUEL_CU_KE_PN_ENGINE_OVERSPEED_HIGH;\n    }\n    iVar1 = (int)(short)(sVar5 + 0x400) << 8;\n    uVar4 = tableLookup(iVar1 % 0x133 << 0x10 | iVar1 / 0x133 & 0xffffU,FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_HIGH);\n    if ((DAT_ffffa93e != '\\0') && ((ushort)uVar4 < uVar3)) {\n      uVar3 = (ushort)uVar4;\n    }\n    if ((((DAT_ffff8998 & 2) == 0) && ((DAT_ffff899c & 2) == 0)) && ((DAT_ffff899a & 2) == 0))\n    goto LAB_3044e;\n    uVar2 = FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_HIGH;\n  }\n  else {\n    if (DAT_ffffa3af < 5) {\n      uVar3 = *(ushort *)(FUEL_CU_KV_ENGINE_OVERSPEED_LOW + (short)(ushort)DAT_ffffa3b8 * 2);\n    }\n    else {\n      uVar3 = FUEL_CU_KE_PN_ENGINE_OVERSPEED_LOW;\n    }\n    iVar1 = (int)(short)(sVar5 + 0x400) << 8;\n    uVar4 = tableLookup(iVar1 % 0x133 << 0x10 | iVar1 / 0x133 & 0xffffU,FUEL_CU_KV_COLD_ENG_PROT_OVERSPEED_LOW);\n    if ((DAT_ffffa93e != '\\0') && ((ushort)uVar4 < uVar3)) {\n      uVar3 = (ushort)uVar4;\n    }\n    if ((((DAT_ffff8998 & 2) == 0) && ((DAT_ffff899c & 2) == 0)) && ((DAT_ffff899a & 2) == 0))\n    goto LAB_3044e;\n    uVar2 = FUEL_CU_KE_ENG_OVERSPEED_VSS_FAIL_LOW;\n  }\n  if (uVar2 < uVar3) {\n    uVar3 = uVar2;\n  }\nLAB_3044e:\n  if (DAT_ffffa562 < uVar3) {\n    DAT_ffffa950 = DAT_ffffb544;\n    DAT_ffffa93c = 0;\n    return;\n  }\n  return;\n}\n",
+      "raw_name": "sub_30368",
+      "raw_pseudocode": "\n/* WARNING: Removing unreachable block (ram,0x00030480) */\n/* WARNING: Removing unreachable block (ram,0x00030490) */\n/* WARNING: Removing unreachable block (ram,0x00030488) */\n/* WARNING: Removing unreachable block (ram,0x0003049e) */\n/* WARNING: Removing unreachable block (ram,0x000304b4) */\n/* WARNING: Removing unreachable block (ram,0x000304b8) */\n/* WARNING: Removing unreachable block (ram,0x000304ba) */\n/* WARNING: Removing unreachable block (ram,0x000304c2) */\n/* WARNING: Removing unreachable block (ram,0x000304ca) */\n/* WARNING: Removing unreachable block (ram,0x000304d2) */\n\nvoid sub_30368(void)\n\n{\n  int iVar1;\n  ushort uVar2;\n  ushort uVar3;\n  short sVar5;\n  undefined4 uVar4;\n  \n  if (DAT_ffffa93c == '\\0') {\n    if (DAT_ffffadb6 < 0xe00) {\n      sVar5 = DAT_ffffadb6;\n      if (DAT_ffffadb6 < -0x400) {\n        sVar5 = -0x400;\n      }\n    }\n    else {\n      sVar5 = 0xdff;\n    }\n    if (DAT_ffffa3af < 5) {\n      uVar3 = *(ushort *)(FUN_BAE8 + (short)(ushort)DAT_ffffa3b8 * 2);\n    }\n    else {\n      uVar3 = DAT_0000bae0;\n    }\n    iVar1 = (int)(short)(sVar5 + 0x400) << 8;\n    uVar4 = tableLookup(iVar1 % 0x133 << 0x10 | iVar1 / 0x133 & 0xffffU,DAT_0000bbfc);\n    if ((DAT_ffffa93e != '\\0') && ((ushort)uVar4 < uVar3)) {\n      uVar3 = (ushort)uVar4;\n    }\n    if (((((DAT_ffff8998 & 2) != 0) || ((DAT_ffff899c & 2) != 0)) || ((DAT_ffff899a & 2) != 0)) &&\n       (DAT_0000bae4 < uVar3)) {\n      uVar3 = DAT_0000bae4;\n    }\n    if (DAT_ffffa562 <= uVar3) {\n      DAT_ffffa950 = DAT_ffffb544;\n      return;\n    }\n    if ((ushort)(DAT_ffffb544 - DAT_ffffa950) < DAT_0000bade) {\n      return;\n    }\n    DAT_ffffa93c = 1;\n    return;\n  }\n  if (DAT_ffffadb6 < 0xe00) {\n    sVar5 = DAT_ffffadb6;\n    if (DAT_ffffadb6 < -0x400) {\n      sVar5 = -0x400;\n    }\n  }\n  else {\n    sVar5 = 0xdff;\n  }\n  if (DAT_ffffa93c == '\\0') {\n    if (DAT_ffffa3af < 5) {\n      uVar3 = *(ushort *)(FUN_BAE8 + (short)(ushort)DAT_ffffa3b8 * 2);\n    }\n    else {\n      uVar3 = DAT_0000bae0;\n    }\n    iVar1 = (int)(short)(sVar5 + 0x400) << 8;\n    uVar4 = tableLookup(iVar1 % 0x133 << 0x10 | iVar1 / 0x133 & 0xffffU,DAT_0000bbfc);\n    if ((DAT_ffffa93e != '\\0') && ((ushort)uVar4 < uVar3)) {\n      uVar3 = (ushort)uVar4;\n    }\n    if ((((DAT_ffff8998 & 2) == 0) && ((DAT_ffff899c & 2) == 0)) && ((DAT_ffff899a & 2) == 0))\n    goto LAB_3044e;\n    uVar2 = DAT_0000bae4;\n  }\n  else {\n    if (DAT_ffffa3af < 5) {\n      uVar3 = *(ushort *)(FUN_BAFC + (short)(ushort)DAT_ffffa3b8 * 2);\n    }\n    else {\n      uVar3 = DAT_0000bae2;\n    }\n    iVar1 = (int)(short)(sVar5 + 0x400) << 8;\n    uVar4 = tableLookup(iVar1 % 0x133 << 0x10 | iVar1 / 0x133 & 0xffffU,DAT_0000bc1c);\n    if ((DAT_ffffa93e != '\\0') && ((ushort)uVar4 < uVar3)) {\n      uVar3 = (ushort)uVar4;\n    }\n    if ((((DAT_ffff8998 & 2) == 0) && ((DAT_ffff899c & 2) == 0)) && ((DAT_ffff899a & 2) == 0))\n    goto LAB_3044e;\n    uVar2 = DAT_0000bae6;\n  }\n  if (uVar2 < uVar3) {\n    uVar3 = uVar2;\n  }\nLAB_3044e:\n  if (DAT_ffffa562 < uVar3) {\n    DAT_ffffa950 = DAT_ffffb544;\n    DAT_ffffa93c = 0;\n    return;\n  }\n  return;\n}\n",
+      "selector": "0x30368",
+      "signature": "void(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    },
+    {
+      "address": "0x79b10",
+      "annotations": [
+        {
+          "address": "0x80a78",
+          "aliases": [
+            "sub_80A78"
+          ],
+          "name": "sub_80A78",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_80a78"
+        },
+        {
+          "address": "0x16d6",
+          "aliases": [
+            "sub_16D6"
+          ],
+          "name": "sub_16D6",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_16D6"
+        },
+        {
+          "address": "0x8760",
+          "aliases": [
+            "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH"
+          ],
+          "name": "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008760"
+        },
+        {
+          "address": "0x875e",
+          "aliases": [
+            "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF"
+          ],
+          "name": "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000875e"
+        },
+        {
+          "address": "0x8760",
+          "aliases": [
+            "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH"
+          ],
+          "name": "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008760"
+        },
+        {
+          "address": "0x8762",
+          "aliases": [
+            "AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS"
+          ],
+          "name": "AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008762"
+        },
+        {
+          "address": "0x8760",
+          "aliases": [
+            "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH"
+          ],
+          "name": "AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008760"
+        },
+        {
+          "address": "0x8762",
+          "aliases": [
+            "AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS"
+          ],
+          "name": "AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008762"
+        },
+        {
+          "address": "0x7a65a",
+          "aliases": [
+            "sub_7A65A"
+          ],
+          "name": "sub_7A65A",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_7a65a"
+        },
+        {
+          "address": "0x891c",
+          "aliases": [
+            "AIRFLOW_K_USE_MAX_AIR_FIRST_TIME_IN_1"
+          ],
+          "name": "AIRFLOW_K_USE_MAX_AIR_FIRST_TIME_IN_1",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000891c"
+        },
+        {
+          "address": "0x8910",
+          "aliases": [
+            "AIRFLOW_KE_IDLE_SS_TPS_THRESH"
+          ],
+          "name": "AIRFLOW_KE_IDLE_SS_TPS_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008910"
+        },
+        {
+          "address": "0x890e",
+          "aliases": [
+            "AIRFLOW_KE_IDLE_SS_MPH_THRESH"
+          ],
+          "name": "AIRFLOW_KE_IDLE_SS_MPH_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000890e"
+        },
+        {
+          "address": "0x8912",
+          "aliases": [
+            "AIRFLOW_KE_IDLE_TRANS_COUNTER_THRESH"
+          ],
+          "name": "AIRFLOW_KE_IDLE_TRANS_COUNTER_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008912"
+        },
+        {
+          "address": "0x8914",
+          "aliases": [
+            "AIRFLOW_KE_IDLE_TRANS_INT_THRESH"
+          ],
+          "name": "AIRFLOW_KE_IDLE_TRANS_INT_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008914"
+        },
+        {
+          "address": "0x890c",
+          "aliases": [
+            "AIRFLOW_KE_IDLE_SS_INT_THRESH"
+          ],
+          "name": "AIRFLOW_KE_IDLE_SS_INT_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000890c"
+        },
+        {
+          "address": "0x890a",
+          "aliases": [
+            "AIRFLOW_KE_IDLE_SS_COUNTER_THRESH"
+          ],
+          "name": "AIRFLOW_KE_IDLE_SS_COUNTER_THRESH",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000890a"
+        },
+        {
+          "address": "0x8904",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008904"
+        },
+        {
+          "address": "0x8900",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008900"
+        },
+        {
+          "address": "0x88fe",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_000088fe"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8900",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008900"
+        },
+        {
+          "address": "0x88fe",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_000088fe"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8906",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008906"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8902",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008902"
+        },
+        {
+          "address": "0x8906",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008906"
+        },
+        {
+          "address": "0x8906",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008906"
+        },
+        {
+          "address": "0x8906",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008906"
+        },
+        {
+          "address": "0x8904",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008904"
+        },
+        {
+          "address": "0x8904",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008904"
+        },
+        {
+          "address": "0x8908",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008908"
+        },
+        {
+          "address": "0x8904",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008904"
+        },
+        {
+          "address": "0x8908",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008908"
+        },
+        {
+          "address": "0x8908",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008908"
+        },
+        {
+          "address": "0x8908",
+          "aliases": [
+            "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA"
+          ],
+          "name": "AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008908"
+        },
+        {
+          "address": "0x8920",
+          "aliases": [
+            "AIRFLOW_KE_EGR_DIAG_FINISHED_TIME"
+          ],
+          "name": "AIRFLOW_KE_EGR_DIAG_FINISHED_TIME",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008920"
+        },
+        {
+          "address": "0x7a568",
+          "aliases": [
+            "sub_7A568"
+          ],
+          "name": "sub_7A568",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_7a568"
+        },
+        {
+          "address": "0x88fc",
+          "aliases": [
+            "AIRFLOW_K_MODEL_OF_AIR_FILTER_COEF"
+          ],
+          "name": "AIRFLOW_K_MODEL_OF_AIR_FILTER_COEF",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_000088fc"
+        },
+        {
+          "address": "0x16d6",
+          "aliases": [
+            "sub_16D6"
+          ],
+          "name": "sub_16D6",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_16D6"
+        },
+        {
+          "address": "0x88f8",
+          "aliases": [
+            "AIRFLOW_K_MAXFLOW_SAFETY_FACTOR"
+          ],
+          "name": "AIRFLOW_K_MAXFLOW_SAFETY_FACTOR",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_000088f8"
+        },
+        {
+          "address": "0x7a89e",
+          "aliases": [
+            "sub_7A89E"
+          ],
+          "name": "sub_7A89E",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_7A89E"
+        },
+        {
+          "address": "0x875e",
+          "aliases": [
+            "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF"
+          ],
+          "name": "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000875e"
+        },
+        {
+          "address": "0x7a89e",
+          "aliases": [
+            "sub_7A89E"
+          ],
+          "name": "sub_7A89E",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_7A89E"
+        },
+        {
+          "address": "0x875e",
+          "aliases": [
+            "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF"
+          ],
+          "name": "AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0000875e"
+        },
+        {
+          "address": "0x7a4a8",
+          "aliases": [
+            "GetGramsPerCylinderViaSpeedDensity"
+          ],
+          "name": "GetGramsPerCylinderViaSpeedDensity",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_7a4a8"
+        },
+        {
+          "address": "0x8922",
+          "aliases": [
+            "AIRFLOW_KE_CRANK_TO_RUN_RATIO"
+          ],
+          "name": "AIRFLOW_KE_CRANK_TO_RUN_RATIO",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008922"
+        },
+        {
+          "address": "0x8922",
+          "aliases": [
+            "AIRFLOW_KE_CRANK_TO_RUN_RATIO"
+          ],
+          "name": "AIRFLOW_KE_CRANK_TO_RUN_RATIO",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_00008922"
+        },
+        {
+          "address": "0x7a4a8",
+          "aliases": [
+            "GetGramsPerCylinderViaSpeedDensity"
+          ],
+          "name": "GetGramsPerCylinderViaSpeedDensity",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "FUN_7a4a8"
+        },
+        {
+          "address": "0x1143e",
+          "aliases": [
+            "SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO"
+          ],
+          "name": "SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001143e"
+        },
+        {
+          "address": "0x1143e",
+          "aliases": [
+            "SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO"
+          ],
+          "name": "SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO",
+          "sources": [
+            "symbol_map"
+          ],
+          "token": "DAT_0001143e"
+        }
+      ],
+      "candidates": null,
+      "error_code": null,
+      "error_message": null,
+      "name": "sub_79B10",
+      "name_aliases": [
+        "sub_79B10"
+      ],
+      "name_source": "symbol_annotation",
+      "pseudocode": "\n/* WARNING: Removing unreachable block (ram,0x0007a1b6) */\n/* WARNING: Removing unreachable block (ram,0x0007a190) */\n/* WARNING: Removing unreachable block (ram,0x0007a008) */\n/* WARNING: Removing unreachable block (ram,0x00079b5a) */\n/* WARNING: Removing unreachable block (ram,0x00079bb2) */\n/* WARNING: Removing unreachable block (ram,0x0007a042) */\n/* WARNING: Removing unreachable block (ram,0x0007a060) */\n/* WARNING: Removing unreachable block (ram,0x0007a044) */\n/* WARNING: Removing unreachable block (ram,0x0007a1a6) */\n/* WARNING: Removing unreachable block (ram,0x0007a3c0) */\n/* WARNING: Removing unreachable block (ram,0x0007a3dc) */\n/* WARNING: Removing unreachable block (ram,0x0007a3c2) */\n/* WARNING: Removing unreachable block (ram,0x0007a27a) */\n/* WARNING: Removing unreachable block (ram,0x0007a266) */\n/* WARNING: Removing unreachable block (ram,0x0007a290) */\n/* WARNING: Removing unreachable block (ram,0x0007a2cc) */\n\nundefined8 sub_79B10(void)\n\n{\n  char cVar1;\n  short sVar2;\n  ushort uVar3;\n  undefined4 in_D0;\n  int iVar4;\n  ushort uVar5;\n  ushort uVar6;\n  undefined4 in_D1;\n  undefined2 uVar7;\n  unkbyte3 Var8;\n  undefined4 uVar9;\n  uint uVar10;\n  short sVar13;\n  int iVar11;\n  ushort uVar14;\n  uint uVar12;\n  int iVar15;\n  ushort uVar16;\n  ushort extraout_A1w;\n  bool bVar17;\n  bool bVar18;\n  undefined1 local_10;\n  ushort local_a [3];\n  \n  sub_80A78();\n  uVar14 = DAT_ffffe1cc;\n  DAT_ffffa0d0 = DAT_ffffb292;\n  if (DAT_ffffb370 == '\\0') {\n    DAT_ffffa0d8 = DAT_ffffab62;\n  }\n  else {\n    DAT_ffffa0d8 = DAT_ffffa2fa;\n  }\n  local_10 = 0;\n  DAT_ffffa0ca = (ushort)(((uint)DAT_ffffe1cc * (uint)DAT_ffffac86 * 0x11) / 0x4316);\n  DAT_ffffa0d6 = sub_16D6();\n  uVar6 = (ushort)(((uint)DAT_ffffa0d6 * (uint)DAT_ffffa0d0) / (uint)DAT_ffffa0f6);\n  DAT_ffffa0cc = uVar6 - DAT_ffffa0da;\n  uVar7 = (undefined2)(((uint)DAT_ffffa0d6 * (uint)DAT_ffffa0d0) % (uint)DAT_ffffa0f6);\n  if (uVar6 < DAT_ffffa0da) {\n    DAT_ffffa0cc = 0;\n    uVar7 = 0;\n  }\n  if ((((DAT_ffff88c8 & 2) == 0) && ((DAT_ffff88ca & 2) == 0)) && ((DAT_ffff88c6 & 2) == 0)) {\n    if ((((((DAT_ffff88cc & 2) == 0) && ((DAT_ffff88ce & 2) == 0)) &&\n         (((DAT_ffff88d0 & 2) == 0 && (((DAT_ffff88e2 & 2) == 0 && ((DAT_ffff88e4 & 2) == 0)))))) &&\n        ((DAT_ffff88de & 2) == 0)) &&\n       ((((((DAT_ffff8934 & 2) == 0 && ((DAT_ffff8a9e & 2) == 0)) && ((DAT_ffff88c4 & 2) == 0)) &&\n         (((DAT_ffff8a8c & 2) == 0 && ((DAT_ffff8a42 & 2) == 0)))) &&\n        (((DAT_ffff8a8e & 2) == 0 && ((DAT_ffff8aaa & 2) == 0)))))) {\n      if (DAT_ffffa123 == '\\0') {\n        uVar9 = CONCAT22(uVar7,DAT_ffffa562);\n        if (AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH < DAT_ffffa562) {\nLAB_79d18:\n          if (DAT_ffffa125 == '\\0') {\n            DAT_ffffa104 = DAT_ffffa0c4;\n          }\n          else {\n            uVar9 = tableLookup(CONCAT22((short)((uint)uVar9 >> 0x10),AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF),DAT_ffffa104);\n            DAT_ffffa104 = (ushort)uVar9;\n          }\n          DAT_ffffa0c6 = DAT_ffffa104;\n          DAT_ffffa0e4 = DAT_ffffa104;\n          DAT_ffffa0c4 = DAT_ffffa104;\n          DAT_ffffa0c2 = DAT_ffffa104;\n          DAT_ffffa0c8 = DAT_ffffa104;\n          DAT_ffffa125 = '\\x01';\n        }\n        else {\n          if (DAT_ffffa125 != '\\0') {\n            uVar9 = CONCAT22(uVar7,AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH - AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS);\n            if (AIRFLOW_KE_HI_SPEED_DYNA_AIR_THRESH < AIRFLOW_KE_HI_SPEED_DYNA_AIR_HYSTERESIS) {\n              uVar9 = 0;\n            }\n            if ((ushort)uVar9 < DAT_ffffa562) goto LAB_79d18;\n          }\n          uVar7 = (undefined2)((uint)uVar9 >> 0x10);\n          if (DAT_ffffa125 == '\\0') {\n            sub_7A65A();\n            DAT_ffffa0c2 = DAT_ffffa0ca;\n            if (((AIRFLOW_K_USE_MAX_AIR_FIRST_TIME_IN_1 == '\\0') || (DAT_ffffa0d4 != 1)) || (DAT_ffffa121 == '\\x01')) {\n              if ((DAT_ffffad23 == '\\x03') && (DAT_ffffa123 == '\\0')) {\n                if ((DAT_ffffa124 == '\\0') && ((DAT_ffffa122 & DAT_ffffa0f8) == 0)) {\n                  if ((DAT_ffffab66 < AIRFLOW_KE_IDLE_SS_TPS_THRESH) && (DAT_ffffaebe < AIRFLOW_KE_IDLE_SS_MPH_THRESH)) {\n                    Var8 = (unkbyte3)(CONCAT22(uVar7,DAT_ffffaebe) >> 8);\n                    uVar9 = CONCAT31(Var8,DAT_ffffa120 + 1);\n                    if (DAT_ffffa120 == 0xff) {\n                      uVar9 = CONCAT31(Var8,0xff);\n                    }\n                    DAT_ffffa120 = (byte)uVar9;\n                    DAT_ffffa11e = DAT_ffffa11e + (DAT_ffffa0d0 - DAT_ffffa11c);\n                    if (0x14ff < (short)DAT_ffffa11e) {\n                      DAT_ffffa11e = 0x14ff;\n                    }\n                    if (DAT_ffffa0f8 == 0) {\n                      if (AIRFLOW_KE_IDLE_TRANS_COUNTER_THRESH < DAT_ffffa120) {\n                        if (DAT_ffffa11e < AIRFLOW_KE_IDLE_TRANS_INT_THRESH) {\n                          DAT_ffffa0f8 = 1;\n                        }\nLAB_79ea8:\n                        DAT_ffffa120 = 0;\n                        DAT_ffffa11e = 0;\n                        DAT_ffffa11c = DAT_ffffb292;\n                      }\n                    }\n                    else {\n                      if (AIRFLOW_KE_IDLE_SS_INT_THRESH < DAT_ffffa11e) goto LAB_79fce;\n                      if (AIRFLOW_KE_IDLE_SS_COUNTER_THRESH < DAT_ffffa120) goto LAB_79ea8;\n                    }\n                  }\n                  else {\n                    DAT_ffffa120 = 0;\n                    DAT_ffffa11e = 0;\n                    DAT_ffffa11c = DAT_ffffb292;\n                    uVar6 = DAT_ffffb292 - DAT_ffffa114;\n                    uVar5 = DAT_ffffb292 - DAT_ffffa112;\n                    uVar16 = DAT_ffffb292 - DAT_ffffa110;\n                    sVar2 = DAT_ffffa0d8 - DAT_ffffa10e;\n                    if (DAT_ffffa0f8 == 0) {\n                      uVar3 = AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA;\n                      if ((DAT_ffffb292 < AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD) && (DAT_ffffa562 < AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD)) {\n                        uVar3 = AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA;\n                      }\n                      uVar9 = CONCAT22(uVar7,uVar3);\n                      if ((short)uVar6 < 0) {\n                        uVar6 = -uVar6;\n                      }\n                      if (uVar6 <= uVar3) {\n                        if ((short)uVar5 < 0) {\n                          uVar5 = -uVar5;\n                        }\n                        if (uVar5 <= uVar3) {\n                          if ((short)uVar16 < 0) {\n                            uVar16 = -uVar16;\n                          }\n                          if (uVar16 <= uVar3) goto LAB_79f48;\n                        }\n                      }\n                    }\n                    else if ((DAT_ffffa0d0 < AIRFLOW_K_STEADY_STATE_MAP_THRESHOLD) && (DAT_ffffa562 < AIRFLOW_K_STEADY_STATE_RPM_THRESHOLD)) {\n                      uVar9 = CONCAT22(uVar7,AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA);\n                      if (((short)AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA < (short)uVar5) &&\n                         ((((short)AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA < (short)(DAT_ffffa110 - DAT_ffffa112) &&\n                           ((short)AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA < (short)uVar16)) || (AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA < sVar2)))) {\n                        DAT_ffffa0f8 = 0;\n                      }\n                      if ((short)AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA < (short)-uVar5) {\n                        if (((short)-(DAT_ffffa110 - DAT_ffffa112) <= (short)AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA) ||\n                           ((short)-uVar16 <= (short)AIRFLOW_K_STEADY_STATE_LOW_MAP_DELTA)) {\n                          sVar2 = -sVar2;\n                          bVar18 = SBORROW2(sVar2,AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA);\n                          sVar13 = sVar2 - AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA;\n                          bVar17 = sVar2 == AIRFLOW_K_STEADY_STATE_LOW_TPS_DELTA;\nLAB_79fcc:\n                          if (bVar17 || bVar18 != sVar13 < 0) goto LAB_79fd2;\n                        }\nLAB_79fce:\n                        DAT_ffffa120 = 0;\n                        DAT_ffffa11e = 0;\n                        DAT_ffffa11c = DAT_ffffb292;\n                        DAT_ffffa0f8 = 0;\n                      }\n                    }\n                    else {\n                      uVar9 = CONCAT22(uVar7,AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA);\n                      if (((short)AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA < (short)uVar5) && (AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA < sVar2))\n                      goto LAB_79fce;\n                      if ((short)AIRFLOW_K_STEADY_STATE_HIGH_MAP_DELTA < (short)-uVar5) {\n                        sVar2 = -sVar2;\n                        bVar18 = SBORROW2(sVar2,AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA);\n                        sVar13 = sVar2 - AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA;\n                        bVar17 = sVar2 == AIRFLOW_K_STEADY_STATE_HIGH_TPS_DELTA;\n                        goto LAB_79fcc;\n                      }\n                    }\n                  }\n                }\n                else {\nLAB_79f48:\n                  DAT_ffffa0f8 = 1;\n                }\n              }\n              else {\n                DAT_ffffa0f8 = 0;\n                DAT_ffffa11c = DAT_ffffb292;\n                DAT_ffffa11a = AIRFLOW_KE_EGR_DIAG_FINISHED_TIME;\n              }\nLAB_79fd2:\n              if (DAT_ffffa0f8 == 0) {\n                DAT_ffffa0d2 = (ushort)(((uint)DAT_ffffa0cc * (uint)DAT_ffffa0ce) / 0x800);\n              }\n              else {\n                sub_7A568();\n                uVar9 = tableLookup(CONCAT22((short)((uint)uVar9 >> 0x10),AIRFLOW_K_MODEL_OF_AIR_FILTER_COEF),DAT_ffffa0d2\n                                   );\n                DAT_ffffa0d2 = (ushort)uVar9;\n              }\n              uVar6 = DAT_ffff82d2;\n              iVar4 = (uint)DAT_ffffa0d4 * 0x14;\n              iVar11 = ((uint)DAT_ffffa0d2 - (uint)DAT_ffffa0e4) * (uint)*(ushort *)(iVar4 + 0x8752)\n              ;\n              if (iVar11 < 0) {\n                iVar11 = iVar11 + 0x7fff;\n              }\n              uVar10 = (iVar11 >> 0xf) + (uint)DAT_ffffa0e4;\n              if ((int)uVar10 < 0) {\n                uVar10 = 0;\n              }\n              else if (0xffff < uVar10) {\n                uVar10 = 0xffff;\n              }\n              DAT_ffffa0c8 = (ushort)uVar10;\n              iVar11 = (int)*(short *)(iVar4 + 0x8762) * (int)DAT_ffffa10e * 8 +\n                       (int)*(short *)(iVar4 + 0x8760) * (int)DAT_ffffa10c * 8 +\n                       (int)*(short *)(iVar4 + 0x875e) * (int)DAT_ffffa0d8 * 8 +\n                       (int)*(short *)(iVar4 + 0x875c) * (int)(short)DAT_ffffa112 * 4 +\n                       (int)*(short *)(iVar4 + 0x875a) * (int)(short)DAT_ffffa110 * 4 +\n                       (int)*(short *)(iVar4 + 0x8758) * (int)(short)DAT_ffffa0d0 * 4 +\n                       (uint)DAT_ffffa100 * (int)*(short *)(iVar4 + 0x8756) +\n                       (uint)DAT_ffffa0c2 * (int)*(short *)(iVar4 + 0x8754);\n              iVar15 = (uint)*(ushort *)(iVar4 + 0x8764) * (uVar10 & 0xffff);\n              if (iVar15 < 0) {\nLAB_7a10c:\n                DAT_ffffa0e4 = 0xffff;\n              }\n              else {\n                uVar10 = iVar11 + iVar15;\n                if (SCARRY4(iVar11,iVar15)) {\n                  if ((int)uVar10 < 0) goto LAB_7a10c;\n                }\n                else if (uVar10 < 0x80000000) {\n                  DAT_ffffa0e4 = (ushort)(uVar10 >> 0xf);\n                  goto LAB_7a114;\n                }\n                DAT_ffffa0e4 = 0;\n              }\nLAB_7a114:\n              iVar4 = (uint)*(ushort *)(iVar4 + 0x8764) * (uint)DAT_ffffa0e4;\n              if (iVar4 < 0) {\nLAB_7a13c:\n                DAT_ffffa0c6 = 0xffff;\n              }\n              else {\n                uVar10 = iVar11 + iVar4;\n                if (SCARRY4(iVar11,iVar4)) {\n                  if ((int)uVar10 < 0) goto LAB_7a13c;\n                }\n                else if (uVar10 < 0x80000000) {\n                  DAT_ffffa0c6 = (ushort)(uVar10 >> 0xf);\n                  goto LAB_7a144;\n                }\n                DAT_ffffa0c6 = 0;\n              }\nLAB_7a144:\n              uVar5 = sub_16D6();\n              uVar10 = ((uint)uVar5 * (uint)uVar6) / (uint)DAT_ffffa0f6 & 0xffff;\n              if (0x7ff < DAT_ffffa0ce) {\n                uVar10 = (uVar10 * DAT_ffffa0ce) / 0x800 & 0xffff;\n              }\n              uVar6 = (ushort)((uVar10 * AIRFLOW_K_MAXFLOW_SAFETY_FACTOR) / 0x8000);\n              if (uVar6 < DAT_ffffa0e4) {\n                DAT_ffffa0c4 = uVar6;\n              }\n              else {\n                DAT_ffffa0c4 = DAT_ffffa0e4;\n              }\n              if (uVar6 < DAT_ffffa0c6) {\n                DAT_ffffa0c6 = uVar6;\n              }\n              if ((DAT_ffffa0e4 == 0) || (DAT_ffffa0c6 == 0)) {\n                if (DAT_ffffa0d2 == 0) {\n                  DAT_ffffa0c4 = DAT_ffffa0c2;\n                  DAT_ffffa0e4 = DAT_ffffa0c2;\n                  DAT_ffffa0c6 = DAT_ffffa0c2;\n                }\n                else {\n                  DAT_ffffa0c4 = DAT_ffffa0d2;\n                  DAT_ffffa0e4 = DAT_ffffa0d2;\n                  DAT_ffffa0c6 = DAT_ffffa0d2;\n                }\n              }\n            }\n            else {\n              DAT_ffffa0c6 = DAT_ffffa106;\n              DAT_ffffa0e4 = DAT_ffffa106;\n            }\n            DAT_ffffa100 = DAT_ffffa0c2;\n            DAT_ffffa114 = DAT_ffffa112;\n            DAT_ffffa112 = DAT_ffffa110;\n            DAT_ffffa110 = DAT_ffffa0d0;\n            DAT_ffffa10e = DAT_ffffa10c;\n            DAT_ffffa10c = DAT_ffffa0d8;\n          }\n          else {\n            DAT_ffffa125 = '\\0';\n            sub_7A89E();\n            uVar10 = tableLookup(CONCAT22(uVar7,AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF),DAT_ffffa104);\n            DAT_ffffa0c2 = (ushort)uVar10;\n            DAT_ffffa0fe = (ushort)(uVar10 >> 1) & 0x7fff;\n            DAT_ffffa11c = DAT_ffffb292;\n            DAT_ffffa120 = 0;\n            DAT_ffffa11e = 0;\n            DAT_ffffa0c4 = DAT_ffffa0c2;\n            DAT_ffffa0c6 = DAT_ffffa0c2;\n            DAT_ffffa0c8 = DAT_ffffa0c2;\n            DAT_ffffa0ce = extraout_A1w;\n            DAT_ffffa0d2 = DAT_ffffa0c2;\n            DAT_ffffa0e4 = DAT_ffffa0c2;\n            DAT_ffffa100 = DAT_ffffa0c2;\n            DAT_ffffa104 = DAT_ffffa0c2;\n          }\n        }\n      }\n      else {\n        DAT_ffffa123 = '\\0';\n        sub_7A89E();\n        DAT_ffffa102 = DAT_ffffa0cc;\n        DAT_ffffa0d2 = DAT_ffffa0cc;\n        DAT_ffffa0c6 = DAT_ffffa0cc;\n        DAT_ffffa0e4 = DAT_ffffa0cc;\n        DAT_ffffa0c4 = DAT_ffffa0cc;\n        DAT_ffffa0c2 = DAT_ffffa0ca;\n        DAT_ffffa100 = DAT_ffffa0ca;\n      }\n    }\n    else {\n      if (DAT_ffffa123 == '\\0') {\n        DAT_ffffa104 = DAT_ffffa0ca;\n      }\n      else {\n        uVar9 = tableLookup(CONCAT22(uVar7,AIRFLOW_KE_BACKUP_AIR_FLOW_FILTER_COEF),DAT_ffffa104);\n        DAT_ffffa104 = (ushort)uVar9;\n      }\n      DAT_ffffa0c6 = DAT_ffffa104;\n      DAT_ffffa0e4 = DAT_ffffa104;\n      DAT_ffffa0c8 = DAT_ffffa104;\n      DAT_ffffa0c4 = DAT_ffffa104;\n      DAT_ffffa0c2 = DAT_ffffa104;\n      DAT_ffffa123 = '\\x01';\n    }\n  }\n  else {\n    DAT_ffffa123 = '\\x01';\n    local_10 = 1;\n    DAT_ffffa0c2 = DAT_ffffa0cc;\n    DAT_ffffa0c4 = DAT_ffffa0cc;\n    DAT_ffffa0c6 = DAT_ffffa0cc;\n    DAT_ffffa0c8 = DAT_ffffa0cc;\n    DAT_ffffa0d2 = DAT_ffffa0cc;\n    DAT_ffffa0e4 = DAT_ffffa0cc;\n    DAT_ffffa102 = DAT_ffffa0cc;\n  }\n  uVar6 = DAT_ffffa0ee;\n  DAT_ffffa0ec = DAT_ffffa0ee;\n  DAT_ffffa0ee = DAT_ffffa0f0;\n  DAT_ffffa0f0 = DAT_ffffa0c8;\n  if (uVar14 == 0) {\n    DAT_ffffa0f4 = 0;\n    DAT_ffffa0e0 = 0;\n    DAT_ffffa0de = 0;\n  }\n  else {\n    DAT_ffffa0f4 = (undefined2)(((uint)DAT_ffffa0c6 * 0xfc9 >> 2) / (uint)uVar14);\n    DAT_ffffa0e0 = (undefined2)(((uint)DAT_ffffa0cc * 0xfc9 >> 2) / (uint)uVar14);\n    DAT_ffffa0de = (undefined2)(((uint)(uVar6 >> 1) * 0xfc9 >> 1) / (uint)uVar14);\n  }\n  if (DAT_ffffad23 == '\\x03') {\n    if (DAT_ffffa10a == '\\0') {\n      DAT_ffffa0e6 = DAT_ffffa0c6 >> 1;\n      DAT_ffffa0dc = DAT_ffffa0f4;\n      goto LAB_7a34c;\n    }\n    GetGramsPerCylinderViaSpeedDensity();\n    uVar6 = (ushort)((uint)(ushort)(0x100 - DAT_ffffa108) * (uint)DAT_ffffa0f2 >> 8);\n    uVar5 = (ushort)((uint)DAT_ffffa108 * (uint)DAT_ffffa0c6 >> 9);\n    DAT_ffffa0e6 = uVar6 + uVar5;\n    if (CARRY2(uVar6,uVar5)) {\n      DAT_ffffa0e6 = 0xffff;\n    }\n    DAT_ffffa108 = AIRFLOW_KE_CRANK_TO_RUN_RATIO + DAT_ffffa108;\n    if (0x100 < DAT_ffffa108) {\n      DAT_ffffa108 = 0x100;\n    }\n    DAT_ffffa10a = DAT_ffffa108 < 0x100;\n    if (uVar14 == 0) goto LAB_7a336;\nLAB_7a2be:\n    DAT_ffffa0fc = (undefined2)(((uint)DAT_ffffa0e6 * 0xfc9 >> 1) / (uint)uVar14);\n  }\n  else {\n    DAT_ffffa10a = '\\x01';\n    DAT_ffffa108 = AIRFLOW_KE_CRANK_TO_RUN_RATIO;\n    GetGramsPerCylinderViaSpeedDensity();\n    DAT_ffffa0e6 = DAT_ffffa0f2;\n    if (uVar14 != 0) goto LAB_7a2be;\nLAB_7a336:\n    DAT_ffffa0fc = 0;\n  }\n  DAT_ffffa0dc = DAT_ffffa0fc;\nLAB_7a34c:\n  local_a[0] = DAT_ffffa0f0;\n  local_a[1] = DAT_ffffa0c4;\n  local_a[2] = DAT_ffffa0c6;\n  cVar1 = (byte)((ushort)(SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO + 0x1000) >> 0xb) - 2;\n  sVar2 = SPARK_ADVANCE_KE_AIR_PER_CYLINDER_BLEND_RATIO + cVar1 * -0x800;\n  sVar13 = sVar2 * 0x10;\n  if (sVar2 < 0 != sVar13 < 0) {\n    if (sVar13 < 0) {\n      sVar13 = -0x8000;\n    }\n    else {\n      sVar13 = 0x7fff;\n    }\n  }\n  iVar11 = ((uint)local_a[(short)cVar1 + 1] - (uint)local_a[(short)cVar1]) * (int)sVar13;\n  if (iVar11 < 0) {\n    iVar11 = iVar11 + 0x7fff;\n  }\n  uVar10 = (iVar11 >> 0xf) + (uint)local_a[(short)cVar1];\n  if ((int)uVar10 < 0) {\n    DAT_ffffa0ea = 0;\n  }\n  else if (uVar10 < 0x10000) {\n    DAT_ffffa0ea = (ushort)uVar10;\n  }\n  else {\n    DAT_ffffa0ea = 0xffff;\n  }\n  uVar14 = DAT_ffffa0ea >> 1;\n  if (uVar14 < 0x148) {\n    DAT_ffffaedc = 0;\n  }\n  else if (uVar14 < 0x1333) {\n    uVar10 = (uVar14 - 0x148) * 0x1000;\n    if ((int)uVar10 < 0) {\n      DAT_ffffaedc = 0;\n    }\n    else {\n      DAT_ffffaedc = (undefined2)(uVar10 / 0xa3d);\n    }\n  }\n  else {\n    DAT_ffffaedc = 0x1c00;\n  }\n  iVar11 = (uint)(DAT_ffffa0ea >> 1) - (uint)DAT_ffffa0fe;\n  if (iVar11 < -0x8000) {\n    iVar11 = 0x8000;\n  }\n  else if (0x7fff < iVar11) {\n    iVar11 = 0x7fff;\n  }\n  DAT_ffffa0e8 = (short)iVar11;\n  DAT_ffffa0fe = DAT_ffffa0ea >> 1;\n  uVar10 = ((uint)DAT_ffffa0c6 << 0xf) / (uint)DAT_ffffa106;\n  uVar12 = uVar10 & 0xffff;\n  if (0x7fff < (ushort)uVar10) {\n    uVar12 = 0x7fff;\n  }\n  DAT_ffffa0e2 = (short)(uVar12 * 5 >> 5);\n  DAT_ffffa0f9 = local_10;\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "raw_name": "sub_79B10",
+      "raw_pseudocode": "\n/* WARNING: Removing unreachable block (ram,0x0007a1b6) */\n/* WARNING: Removing unreachable block (ram,0x0007a190) */\n/* WARNING: Removing unreachable block (ram,0x0007a008) */\n/* WARNING: Removing unreachable block (ram,0x00079b5a) */\n/* WARNING: Removing unreachable block (ram,0x00079bb2) */\n/* WARNING: Removing unreachable block (ram,0x0007a042) */\n/* WARNING: Removing unreachable block (ram,0x0007a060) */\n/* WARNING: Removing unreachable block (ram,0x0007a044) */\n/* WARNING: Removing unreachable block (ram,0x0007a1a6) */\n/* WARNING: Removing unreachable block (ram,0x0007a3c0) */\n/* WARNING: Removing unreachable block (ram,0x0007a3dc) */\n/* WARNING: Removing unreachable block (ram,0x0007a3c2) */\n/* WARNING: Removing unreachable block (ram,0x0007a27a) */\n/* WARNING: Removing unreachable block (ram,0x0007a266) */\n/* WARNING: Removing unreachable block (ram,0x0007a290) */\n/* WARNING: Removing unreachable block (ram,0x0007a2cc) */\n\nundefined8 sub_79B10(void)\n\n{\n  char cVar1;\n  short sVar2;\n  ushort uVar3;\n  undefined4 in_D0;\n  int iVar4;\n  ushort uVar5;\n  ushort uVar6;\n  undefined4 in_D1;\n  undefined2 uVar7;\n  unkbyte3 Var8;\n  undefined4 uVar9;\n  uint uVar10;\n  short sVar13;\n  int iVar11;\n  ushort uVar14;\n  uint uVar12;\n  int iVar15;\n  ushort uVar16;\n  ushort extraout_A1w;\n  bool bVar17;\n  bool bVar18;\n  undefined1 local_10;\n  ushort local_a [3];\n  \n  FUN_80a78();\n  uVar14 = DAT_ffffe1cc;\n  DAT_ffffa0d0 = DAT_ffffb292;\n  if (DAT_ffffb370 == '\\0') {\n    DAT_ffffa0d8 = DAT_ffffab62;\n  }\n  else {\n    DAT_ffffa0d8 = DAT_ffffa2fa;\n  }\n  local_10 = 0;\n  DAT_ffffa0ca = (ushort)(((uint)DAT_ffffe1cc * (uint)DAT_ffffac86 * 0x11) / 0x4316);\n  DAT_ffffa0d6 = FUN_16D6();\n  uVar6 = (ushort)(((uint)DAT_ffffa0d6 * (uint)DAT_ffffa0d0) / (uint)DAT_ffffa0f6);\n  DAT_ffffa0cc = uVar6 - DAT_ffffa0da;\n  uVar7 = (undefined2)(((uint)DAT_ffffa0d6 * (uint)DAT_ffffa0d0) % (uint)DAT_ffffa0f6);\n  if (uVar6 < DAT_ffffa0da) {\n    DAT_ffffa0cc = 0;\n    uVar7 = 0;\n  }\n  if ((((DAT_ffff88c8 & 2) == 0) && ((DAT_ffff88ca & 2) == 0)) && ((DAT_ffff88c6 & 2) == 0)) {\n    if ((((((DAT_ffff88cc & 2) == 0) && ((DAT_ffff88ce & 2) == 0)) &&\n         (((DAT_ffff88d0 & 2) == 0 && (((DAT_ffff88e2 & 2) == 0 && ((DAT_ffff88e4 & 2) == 0)))))) &&\n        ((DAT_ffff88de & 2) == 0)) &&\n       ((((((DAT_ffff8934 & 2) == 0 && ((DAT_ffff8a9e & 2) == 0)) && ((DAT_ffff88c4 & 2) == 0)) &&\n         (((DAT_ffff8a8c & 2) == 0 && ((DAT_ffff8a42 & 2) == 0)))) &&\n        (((DAT_ffff8a8e & 2) == 0 && ((DAT_ffff8aaa & 2) == 0)))))) {\n      if (DAT_ffffa123 == '\\0') {\n        uVar9 = CONCAT22(uVar7,DAT_ffffa562);\n        if (DAT_00008760 < DAT_ffffa562) {\nLAB_79d18:\n          if (DAT_ffffa125 == '\\0') {\n            DAT_ffffa104 = DAT_ffffa0c4;\n          }\n          else {\n            uVar9 = tableLookup(CONCAT22((short)((uint)uVar9 >> 0x10),DAT_0000875e),DAT_ffffa104);\n            DAT_ffffa104 = (ushort)uVar9;\n          }\n          DAT_ffffa0c6 = DAT_ffffa104;\n          DAT_ffffa0e4 = DAT_ffffa104;\n          DAT_ffffa0c4 = DAT_ffffa104;\n          DAT_ffffa0c2 = DAT_ffffa104;\n          DAT_ffffa0c8 = DAT_ffffa104;\n          DAT_ffffa125 = '\\x01';\n        }\n        else {\n          if (DAT_ffffa125 != '\\0') {\n            uVar9 = CONCAT22(uVar7,DAT_00008760 - DAT_00008762);\n            if (DAT_00008760 < DAT_00008762) {\n              uVar9 = 0;\n            }\n            if ((ushort)uVar9 < DAT_ffffa562) goto LAB_79d18;\n          }\n          uVar7 = (undefined2)((uint)uVar9 >> 0x10);\n          if (DAT_ffffa125 == '\\0') {\n            FUN_7a65a();\n            DAT_ffffa0c2 = DAT_ffffa0ca;\n            if (((DAT_0000891c == '\\0') || (DAT_ffffa0d4 != 1)) || (DAT_ffffa121 == '\\x01')) {\n              if ((DAT_ffffad23 == '\\x03') && (DAT_ffffa123 == '\\0')) {\n                if ((DAT_ffffa124 == '\\0') && ((DAT_ffffa122 & DAT_ffffa0f8) == 0)) {\n                  if ((DAT_ffffab66 < DAT_00008910) && (DAT_ffffaebe < DAT_0000890e)) {\n                    Var8 = (unkbyte3)(CONCAT22(uVar7,DAT_ffffaebe) >> 8);\n                    uVar9 = CONCAT31(Var8,DAT_ffffa120 + 1);\n                    if (DAT_ffffa120 == 0xff) {\n                      uVar9 = CONCAT31(Var8,0xff);\n                    }\n                    DAT_ffffa120 = (byte)uVar9;\n                    DAT_ffffa11e = DAT_ffffa11e + (DAT_ffffa0d0 - DAT_ffffa11c);\n                    if (0x14ff < (short)DAT_ffffa11e) {\n                      DAT_ffffa11e = 0x14ff;\n                    }\n                    if (DAT_ffffa0f8 == 0) {\n                      if (DAT_00008912 < DAT_ffffa120) {\n                        if (DAT_ffffa11e < DAT_00008914) {\n                          DAT_ffffa0f8 = 1;\n                        }\nLAB_79ea8:\n                        DAT_ffffa120 = 0;\n                        DAT_ffffa11e = 0;\n                        DAT_ffffa11c = DAT_ffffb292;\n                      }\n                    }\n                    else {\n                      if (DAT_0000890c < DAT_ffffa11e) goto LAB_79fce;\n                      if (DAT_0000890a < DAT_ffffa120) goto LAB_79ea8;\n                    }\n                  }\n                  else {\n                    DAT_ffffa120 = 0;\n                    DAT_ffffa11e = 0;\n                    DAT_ffffa11c = DAT_ffffb292;\n                    uVar6 = DAT_ffffb292 - DAT_ffffa114;\n                    uVar5 = DAT_ffffb292 - DAT_ffffa112;\n                    uVar16 = DAT_ffffb292 - DAT_ffffa110;\n                    sVar2 = DAT_ffffa0d8 - DAT_ffffa10e;\n                    if (DAT_ffffa0f8 == 0) {\n                      uVar3 = DAT_00008904;\n                      if ((DAT_ffffb292 < DAT_00008900) && (DAT_ffffa562 < DAT_000088fe)) {\n                        uVar3 = DAT_00008902;\n                      }\n                      uVar9 = CONCAT22(uVar7,uVar3);\n                      if ((short)uVar6 < 0) {\n                        uVar6 = -uVar6;\n                      }\n                      if (uVar6 <= uVar3) {\n                        if ((short)uVar5 < 0) {\n                          uVar5 = -uVar5;\n                        }\n                        if (uVar5 <= uVar3) {\n                          if ((short)uVar16 < 0) {\n                            uVar16 = -uVar16;\n                          }\n                          if (uVar16 <= uVar3) goto LAB_79f48;\n                        }\n                      }\n                    }\n                    else if ((DAT_ffffa0d0 < DAT_00008900) && (DAT_ffffa562 < DAT_000088fe)) {\n                      uVar9 = CONCAT22(uVar7,DAT_00008902);\n                      if (((short)DAT_00008902 < (short)uVar5) &&\n                         ((((short)DAT_00008902 < (short)(DAT_ffffa110 - DAT_ffffa112) &&\n                           ((short)DAT_00008902 < (short)uVar16)) || (DAT_00008906 < sVar2)))) {\n                        DAT_ffffa0f8 = 0;\n                      }\n                      if ((short)DAT_00008902 < (short)-uVar5) {\n                        if (((short)-(DAT_ffffa110 - DAT_ffffa112) <= (short)DAT_00008902) ||\n                           ((short)-uVar16 <= (short)DAT_00008902)) {\n                          sVar2 = -sVar2;\n                          bVar18 = SBORROW2(sVar2,DAT_00008906);\n                          sVar13 = sVar2 - DAT_00008906;\n                          bVar17 = sVar2 == DAT_00008906;\nLAB_79fcc:\n                          if (bVar17 || bVar18 != sVar13 < 0) goto LAB_79fd2;\n                        }\nLAB_79fce:\n                        DAT_ffffa120 = 0;\n                        DAT_ffffa11e = 0;\n                        DAT_ffffa11c = DAT_ffffb292;\n                        DAT_ffffa0f8 = 0;\n                      }\n                    }\n                    else {\n                      uVar9 = CONCAT22(uVar7,DAT_00008904);\n                      if (((short)DAT_00008904 < (short)uVar5) && (DAT_00008908 < sVar2))\n                      goto LAB_79fce;\n                      if ((short)DAT_00008904 < (short)-uVar5) {\n                        sVar2 = -sVar2;\n                        bVar18 = SBORROW2(sVar2,DAT_00008908);\n                        sVar13 = sVar2 - DAT_00008908;\n                        bVar17 = sVar2 == DAT_00008908;\n                        goto LAB_79fcc;\n                      }\n                    }\n                  }\n                }\n                else {\nLAB_79f48:\n                  DAT_ffffa0f8 = 1;\n                }\n              }\n              else {\n                DAT_ffffa0f8 = 0;\n                DAT_ffffa11c = DAT_ffffb292;\n                DAT_ffffa11a = DAT_00008920;\n              }\nLAB_79fd2:\n              if (DAT_ffffa0f8 == 0) {\n                DAT_ffffa0d2 = (ushort)(((uint)DAT_ffffa0cc * (uint)DAT_ffffa0ce) / 0x800);\n              }\n              else {\n                FUN_7a568();\n                uVar9 = tableLookup(CONCAT22((short)((uint)uVar9 >> 0x10),DAT_000088fc),DAT_ffffa0d2\n                                   );\n                DAT_ffffa0d2 = (ushort)uVar9;\n              }\n              uVar6 = DAT_ffff82d2;\n              iVar4 = (uint)DAT_ffffa0d4 * 0x14;\n              iVar11 = ((uint)DAT_ffffa0d2 - (uint)DAT_ffffa0e4) * (uint)*(ushort *)(iVar4 + 0x8752)\n              ;\n              if (iVar11 < 0) {\n                iVar11 = iVar11 + 0x7fff;\n              }\n              uVar10 = (iVar11 >> 0xf) + (uint)DAT_ffffa0e4;\n              if ((int)uVar10 < 0) {\n                uVar10 = 0;\n              }\n              else if (0xffff < uVar10) {\n                uVar10 = 0xffff;\n              }\n              DAT_ffffa0c8 = (ushort)uVar10;\n              iVar11 = (int)*(short *)(iVar4 + 0x8762) * (int)DAT_ffffa10e * 8 +\n                       (int)*(short *)(iVar4 + 0x8760) * (int)DAT_ffffa10c * 8 +\n                       (int)*(short *)(iVar4 + 0x875e) * (int)DAT_ffffa0d8 * 8 +\n                       (int)*(short *)(iVar4 + 0x875c) * (int)(short)DAT_ffffa112 * 4 +\n                       (int)*(short *)(iVar4 + 0x875a) * (int)(short)DAT_ffffa110 * 4 +\n                       (int)*(short *)(iVar4 + 0x8758) * (int)(short)DAT_ffffa0d0 * 4 +\n                       (uint)DAT_ffffa100 * (int)*(short *)(iVar4 + 0x8756) +\n                       (uint)DAT_ffffa0c2 * (int)*(short *)(iVar4 + 0x8754);\n              iVar15 = (uint)*(ushort *)(iVar4 + 0x8764) * (uVar10 & 0xffff);\n              if (iVar15 < 0) {\nLAB_7a10c:\n                DAT_ffffa0e4 = 0xffff;\n              }\n              else {\n                uVar10 = iVar11 + iVar15;\n                if (SCARRY4(iVar11,iVar15)) {\n                  if ((int)uVar10 < 0) goto LAB_7a10c;\n                }\n                else if (uVar10 < 0x80000000) {\n                  DAT_ffffa0e4 = (ushort)(uVar10 >> 0xf);\n                  goto LAB_7a114;\n                }\n                DAT_ffffa0e4 = 0;\n              }\nLAB_7a114:\n              iVar4 = (uint)*(ushort *)(iVar4 + 0x8764) * (uint)DAT_ffffa0e4;\n              if (iVar4 < 0) {\nLAB_7a13c:\n                DAT_ffffa0c6 = 0xffff;\n              }\n              else {\n                uVar10 = iVar11 + iVar4;\n                if (SCARRY4(iVar11,iVar4)) {\n                  if ((int)uVar10 < 0) goto LAB_7a13c;\n                }\n                else if (uVar10 < 0x80000000) {\n                  DAT_ffffa0c6 = (ushort)(uVar10 >> 0xf);\n                  goto LAB_7a144;\n                }\n                DAT_ffffa0c6 = 0;\n              }\nLAB_7a144:\n              uVar5 = FUN_16D6();\n              uVar10 = ((uint)uVar5 * (uint)uVar6) / (uint)DAT_ffffa0f6 & 0xffff;\n              if (0x7ff < DAT_ffffa0ce) {\n                uVar10 = (uVar10 * DAT_ffffa0ce) / 0x800 & 0xffff;\n              }\n              uVar6 = (ushort)((uVar10 * DAT_000088f8) / 0x8000);\n              if (uVar6 < DAT_ffffa0e4) {\n                DAT_ffffa0c4 = uVar6;\n              }\n              else {\n                DAT_ffffa0c4 = DAT_ffffa0e4;\n              }\n              if (uVar6 < DAT_ffffa0c6) {\n                DAT_ffffa0c6 = uVar6;\n              }\n              if ((DAT_ffffa0e4 == 0) || (DAT_ffffa0c6 == 0)) {\n                if (DAT_ffffa0d2 == 0) {\n                  DAT_ffffa0c4 = DAT_ffffa0c2;\n                  DAT_ffffa0e4 = DAT_ffffa0c2;\n                  DAT_ffffa0c6 = DAT_ffffa0c2;\n                }\n                else {\n                  DAT_ffffa0c4 = DAT_ffffa0d2;\n                  DAT_ffffa0e4 = DAT_ffffa0d2;\n                  DAT_ffffa0c6 = DAT_ffffa0d2;\n                }\n              }\n            }\n            else {\n              DAT_ffffa0c6 = DAT_ffffa106;\n              DAT_ffffa0e4 = DAT_ffffa106;\n            }\n            DAT_ffffa100 = DAT_ffffa0c2;\n            DAT_ffffa114 = DAT_ffffa112;\n            DAT_ffffa112 = DAT_ffffa110;\n            DAT_ffffa110 = DAT_ffffa0d0;\n            DAT_ffffa10e = DAT_ffffa10c;\n            DAT_ffffa10c = DAT_ffffa0d8;\n          }\n          else {\n            DAT_ffffa125 = '\\0';\n            FUN_7A89E();\n            uVar10 = tableLookup(CONCAT22(uVar7,DAT_0000875e),DAT_ffffa104);\n            DAT_ffffa0c2 = (ushort)uVar10;\n            DAT_ffffa0fe = (ushort)(uVar10 >> 1) & 0x7fff;\n            DAT_ffffa11c = DAT_ffffb292;\n            DAT_ffffa120 = 0;\n            DAT_ffffa11e = 0;\n            DAT_ffffa0c4 = DAT_ffffa0c2;\n            DAT_ffffa0c6 = DAT_ffffa0c2;\n            DAT_ffffa0c8 = DAT_ffffa0c2;\n            DAT_ffffa0ce = extraout_A1w;\n            DAT_ffffa0d2 = DAT_ffffa0c2;\n            DAT_ffffa0e4 = DAT_ffffa0c2;\n            DAT_ffffa100 = DAT_ffffa0c2;\n            DAT_ffffa104 = DAT_ffffa0c2;\n          }\n        }\n      }\n      else {\n        DAT_ffffa123 = '\\0';\n        FUN_7A89E();\n        DAT_ffffa102 = DAT_ffffa0cc;\n        DAT_ffffa0d2 = DAT_ffffa0cc;\n        DAT_ffffa0c6 = DAT_ffffa0cc;\n        DAT_ffffa0e4 = DAT_ffffa0cc;\n        DAT_ffffa0c4 = DAT_ffffa0cc;\n        DAT_ffffa0c2 = DAT_ffffa0ca;\n        DAT_ffffa100 = DAT_ffffa0ca;\n      }\n    }\n    else {\n      if (DAT_ffffa123 == '\\0') {\n        DAT_ffffa104 = DAT_ffffa0ca;\n      }\n      else {\n        uVar9 = tableLookup(CONCAT22(uVar7,DAT_0000875e),DAT_ffffa104);\n        DAT_ffffa104 = (ushort)uVar9;\n      }\n      DAT_ffffa0c6 = DAT_ffffa104;\n      DAT_ffffa0e4 = DAT_ffffa104;\n      DAT_ffffa0c8 = DAT_ffffa104;\n      DAT_ffffa0c4 = DAT_ffffa104;\n      DAT_ffffa0c2 = DAT_ffffa104;\n      DAT_ffffa123 = '\\x01';\n    }\n  }\n  else {\n    DAT_ffffa123 = '\\x01';\n    local_10 = 1;\n    DAT_ffffa0c2 = DAT_ffffa0cc;\n    DAT_ffffa0c4 = DAT_ffffa0cc;\n    DAT_ffffa0c6 = DAT_ffffa0cc;\n    DAT_ffffa0c8 = DAT_ffffa0cc;\n    DAT_ffffa0d2 = DAT_ffffa0cc;\n    DAT_ffffa0e4 = DAT_ffffa0cc;\n    DAT_ffffa102 = DAT_ffffa0cc;\n  }\n  uVar6 = DAT_ffffa0ee;\n  DAT_ffffa0ec = DAT_ffffa0ee;\n  DAT_ffffa0ee = DAT_ffffa0f0;\n  DAT_ffffa0f0 = DAT_ffffa0c8;\n  if (uVar14 == 0) {\n    DAT_ffffa0f4 = 0;\n    DAT_ffffa0e0 = 0;\n    DAT_ffffa0de = 0;\n  }\n  else {\n    DAT_ffffa0f4 = (undefined2)(((uint)DAT_ffffa0c6 * 0xfc9 >> 2) / (uint)uVar14);\n    DAT_ffffa0e0 = (undefined2)(((uint)DAT_ffffa0cc * 0xfc9 >> 2) / (uint)uVar14);\n    DAT_ffffa0de = (undefined2)(((uint)(uVar6 >> 1) * 0xfc9 >> 1) / (uint)uVar14);\n  }\n  if (DAT_ffffad23 == '\\x03') {\n    if (DAT_ffffa10a == '\\0') {\n      DAT_ffffa0e6 = DAT_ffffa0c6 >> 1;\n      DAT_ffffa0dc = DAT_ffffa0f4;\n      goto LAB_7a34c;\n    }\n    FUN_7a4a8();\n    uVar6 = (ushort)((uint)(ushort)(0x100 - DAT_ffffa108) * (uint)DAT_ffffa0f2 >> 8);\n    uVar5 = (ushort)((uint)DAT_ffffa108 * (uint)DAT_ffffa0c6 >> 9);\n    DAT_ffffa0e6 = uVar6 + uVar5;\n    if (CARRY2(uVar6,uVar5)) {\n      DAT_ffffa0e6 = 0xffff;\n    }\n    DAT_ffffa108 = DAT_00008922 + DAT_ffffa108;\n    if (0x100 < DAT_ffffa108) {\n      DAT_ffffa108 = 0x100;\n    }\n    DAT_ffffa10a = DAT_ffffa108 < 0x100;\n    if (uVar14 == 0) goto LAB_7a336;\nLAB_7a2be:\n    DAT_ffffa0fc = (undefined2)(((uint)DAT_ffffa0e6 * 0xfc9 >> 1) / (uint)uVar14);\n  }\n  else {\n    DAT_ffffa10a = '\\x01';\n    DAT_ffffa108 = DAT_00008922;\n    FUN_7a4a8();\n    DAT_ffffa0e6 = DAT_ffffa0f2;\n    if (uVar14 != 0) goto LAB_7a2be;\nLAB_7a336:\n    DAT_ffffa0fc = 0;\n  }\n  DAT_ffffa0dc = DAT_ffffa0fc;\nLAB_7a34c:\n  local_a[0] = DAT_ffffa0f0;\n  local_a[1] = DAT_ffffa0c4;\n  local_a[2] = DAT_ffffa0c6;\n  cVar1 = (byte)((ushort)(DAT_0001143e + 0x1000) >> 0xb) - 2;\n  sVar2 = DAT_0001143e + cVar1 * -0x800;\n  sVar13 = sVar2 * 0x10;\n  if (sVar2 < 0 != sVar13 < 0) {\n    if (sVar13 < 0) {\n      sVar13 = -0x8000;\n    }\n    else {\n      sVar13 = 0x7fff;\n    }\n  }\n  iVar11 = ((uint)local_a[(short)cVar1 + 1] - (uint)local_a[(short)cVar1]) * (int)sVar13;\n  if (iVar11 < 0) {\n    iVar11 = iVar11 + 0x7fff;\n  }\n  uVar10 = (iVar11 >> 0xf) + (uint)local_a[(short)cVar1];\n  if ((int)uVar10 < 0) {\n    DAT_ffffa0ea = 0;\n  }\n  else if (uVar10 < 0x10000) {\n    DAT_ffffa0ea = (ushort)uVar10;\n  }\n  else {\n    DAT_ffffa0ea = 0xffff;\n  }\n  uVar14 = DAT_ffffa0ea >> 1;\n  if (uVar14 < 0x148) {\n    DAT_ffffaedc = 0;\n  }\n  else if (uVar14 < 0x1333) {\n    uVar10 = (uVar14 - 0x148) * 0x1000;\n    if ((int)uVar10 < 0) {\n      DAT_ffffaedc = 0;\n    }\n    else {\n      DAT_ffffaedc = (undefined2)(uVar10 / 0xa3d);\n    }\n  }\n  else {\n    DAT_ffffaedc = 0x1c00;\n  }\n  iVar11 = (uint)(DAT_ffffa0ea >> 1) - (uint)DAT_ffffa0fe;\n  if (iVar11 < -0x8000) {\n    iVar11 = 0x8000;\n  }\n  else if (0x7fff < iVar11) {\n    iVar11 = 0x7fff;\n  }\n  DAT_ffffa0e8 = (short)iVar11;\n  DAT_ffffa0fe = DAT_ffffa0ea >> 1;\n  uVar10 = ((uint)DAT_ffffa0c6 << 0xf) / (uint)DAT_ffffa106;\n  uVar12 = uVar10 & 0xffff;\n  if (0x7fff < (ushort)uVar10) {\n    uVar12 = 0x7fff;\n  }\n  DAT_ffffa0e2 = (short)(uVar12 * 5 >> 5);\n  DAT_ffffa0f9 = local_10;\n  return CONCAT44(in_D0,in_D1);\n}\n",
+      "selector": "0x79b10",
+      "signature": "undefined8(void)",
+      "status": "found",
+      "type_source": "engine-native"
+    }
+  ],
+  "limitations": [
+    "A WebAssembly module is lifted in-process by the in-tree expression lifter covering the integer/control/memory subset; opcodes outside that subset stop their body with a named UNSUPPORTED_OPCODE row rather than a guessed decompile.",
+    "Pseudocode comes from the JVM-free Rust port of the Ghidra decompiler (ghidra-decompiler 2.1.0), not from Java Ghidra; output can differ from Java Ghidra's, and one engine is not corroborated by another here.",
+    "The function inventory is selected by `LOCUTUS_DECOMPILE_INVENTORY`: default `analysis` (our scan), `loader` (loader symbols, PE exports and entry point) or `pdb` (sidecar-PDB named functions, no full-image scan). A function missing from the selected inventory cannot be decompiled by name; headerless blobs and custom-section code will under-perform Java Ghidra's full auto-analysis.",
+    "Non-returning call detection is limited to hardcoded Ghidra/Itanium lists, references come from one linear p-code constant-propagation pass (no indirect targets, nothing through memory), strings are NUL-terminated UTF-8 in data sections only, and pseudocode is order-dependent: earlier decompiles change later output on the same target.",
+    "The decompile runs under a wall-clock budget (`max_wall_seconds`, default 120, 0 disables it), enforced inside the engine at its analysis loop heads: an analysis that would run past the budget is STOPPED and refused by name (`analysis-budget-exhausted`, with the item's error_message or the call's error carrying elapsed and budget), never hung. `elapsed_ms` is the measured per-call wall clock this budget accounts against (equal to `duration_ms`, carried under the budget's own name).",
+    "inventory-seeded decompile: 1407 start(s) seeded from inventory_path F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\traces\\wrap-symtab-function_scan.json (policy inventory-path-v1);                  no full analysis inventory scan ran, so only the seeded addresses/names resolve",
+    "2 signature(s) rendered under the engine's own inference (type_source `engine-native`): the decompile pass's post-analysis prototype (ActionInferTypes propagation + call-model parameter assignment, storage classes included), never the sidecar's word and never the call-site counts — the honest engine guess the pseudocode header already showed, now named",
+    "flat raw image: bytes are wrapped as a minimal ELF32 BE M68k adapter with EF_M68K_CPU32 (68000:BE:32:CPU32) so the engine loads the CPU32 SLEIGH spec; selectors and inventory starts are virtual addresses (base_address + file offset), and cache_id/worker_sha256 refer to the adapter image rather than the raw file"
+  ],
+  "not_attempted": 0,
+  "not_found": 0,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\binaries\\12587603-2004-Corvette-M6.bin",
+  "provider": "ghidra-rust",
+  "raw_image": {
+    "arch": "m68k-cpu32",
+    "base_address": 0,
+    "entry": 1088,
+    "format": "raw",
+    "language": "68000:BE:32:CPU32",
+    "size": 1048576
+  },
+  "refusal": null,
+  "resolved": 2,
+  "setup_budget_share": 60000,
+  "setup_budget_share_pct": 50,
+  "setup_ms": 96,
+  "setup_overran_share": false,
+  "symbol_map_entries": 6700,
+  "worker_sha256": "e037b792a28c8d1349038c55cb4299bd927d51befcecc1b14cd81e17569e3885"
+}

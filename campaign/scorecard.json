@@ -1,0 +1,482 @@
+{
+ "campaign": "L2 Campaign 12587603 - Locutus dogfood",
+ "target": {
+  "name": "GM P59 PCM OS 12587603",
+  "image": "binaries/12587603-2004-Corvette-M6.bin",
+  "size": 1048576,
+  "sha256": "3817697c53d79b42f9eb492921d6f5bc8cd1a0a0e116b51d30c8ab06edd022da"
+ },
+ "locutus": {
+  "worktree_commit": "62e9bb8c4e10f95467d16d0f85286fe006f9ae1d",
+  "exe_sha256": "59606dfc1bd434d78be82662e0138c48841bbec5a42d10b9a5297a2d7780c070",
+  "rustc": "rustc 1.91.1 (ed61e7d7e 2025-11-07)",
+  "tools_count": 161,
+  "build_info": "campaign/locutus-build-info.json"
+ },
+ "reference_sources": {
+  "stats_file": "campaign/reference-stats.json",
+  "csv": "data/12587603.csv",
+  "xdf": "data/12587603.xdf",
+  "xdf_csv": "data/12587603.csv.xdf",
+  "idc": "ida-legacy/12587603-2004-Corvette-M6.sanitized.idc",
+  "asm": "ida-legacy/12587603-2004-Corvette-M6.sanitized.asm",
+  "segments": "ida-legacy/Segments.idc"
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "name": "discovery / intake",
+   "reference": {
+    "known_processor": "MC68332 / CPU32, M68k 68000 mode (big-endian)",
+    "vector_table": {
+     "file_offset": 0,
+     "sp": "0x00FFCE00",
+     "pc": "0x000440",
+     "bytes_hex": "00ffce0000000440"
+    },
+    "executable_entry": "0x000440 (docs/00-boot-and-scheduler.md; asm Reset)"
+   },
+   "locutus": {
+    "file_identify": "data",
+    "binary_overview_format": "unknown",
+    "binary_overview_provider": "magic-fallback",
+    "binary_overview_arch": null,
+    "triage_fields_total": 13,
+    "triage_fields_proved": 3,
+    "triage_fields_refused": 7,
+    "triage_fields_not_collected": 3,
+    "doctor_engines_resolved": 1,
+    "doctor_engines_total": 7,
+    "doctor_exit": 1,
+    "investigate_plan_tools": [
+     "digest",
+     "file_identify",
+     "binary_overview",
+     "firmware",
+     "entropy",
+     "strings"
+    ],
+    "raw_loader": "none",
+    "vector_table_detected": false,
+    "srec_loader_probe": {
+     "file": "campaign/work/image-entry440.srec",
+     "binary_overview_format": "srec",
+     "arch": "segmented",
+     "bits": null,
+     "endian": "little",
+     "entry": 1088,
+     "segment_count": 1,
+     "mapped_bytes": 1048576,
+     "base_address": null,
+     "checksum_valid": true,
+     "processor_recognised": 0
+    },
+    "loader_matrix": {
+     "firmware": {
+      "squashfs_trees": 0,
+      "squashfs_entries": 0,
+      "identified_bytes": 0,
+      "covered_bytes": 1048576
+     },
+     "firmware_carve": {
+      "engine": "binwalk",
+      "count": 0,
+      "clean_exit": true
+     },
+     "image_unpack": {
+      "error": "unsupported [unknown_magic]: no recognisable image signature (1048576 bytes; sparse/LP/ext4/EPK/squashfs/EROFS/jffs2/gvffs all absent)"
+     },
+     "ihex_image": {
+      "error": "ihex read: stream did not contain valid UTF-8"
+     }
+    }
+   },
+   "matches": {
+    "processor_recognised": 0,
+    "vector_table_extracted": 0,
+    "entrypoint_extracted": 0
+   },
+   "missing": {
+    "processor_recognised": 1,
+    "vector_table_extracted": 1,
+    "entrypoint_extracted": 1
+   },
+   "notes": "image not identified as raw/flat M68k; triage refuses container/architecture/entrypoint; disassemble offset mode requires explicit arch=m68k and base_address. No flat loader exists outside disassemble. A campaign-side Motorola S-record conversion (make_srec.py) exercises binary_overview's native image_format=srec segmented loader: it yields 1 segment 0..0x100000 and entry from S7 (0x440 when encoded) but arch is 'segmented', endian defaults 'little', base_address null, and no CPU32/M68k or vector-table recognition. Other loaders: firmware inspects 0 squashfs trees/0 identified bytes of 1,048,576; firmware_carve (binwalk) completes with 0 signature hits; image_unpack refuses unknown_magic naming sparse/LP/ext4/EPK/squashfs/EROFS/jffs2/gvffs absent; ihex_image fails 'ihex read: stream did not contain valid UTF-8' on the binary.",
+   "repro": "campaign/scripts/run_all.sh (stage 1 section)"
+  },
+  {
+   "stage": 2,
+   "name": "segmentation / address map",
+   "reference": {
+    "segments_total": 13,
+    "segments": [
+     "Boot",
+     "Param1",
+     "Param2",
+     "Calibration",
+     "OS1",
+     "OS2",
+     "OS3",
+     "OS4",
+     "OS5",
+     "OS6",
+     "OS7",
+     "RAM_00",
+     "RAM_FF"
+    ],
+    "flash_segments": 11,
+    "ram_segments": 2
+   },
+   "locutus": {
+    "raw_sections_considered": 0,
+    "raw_sections_proved": 0,
+    "raw_memory_map": "none",
+    "base_address_support": "disassemble base_address flag only",
+    "srec_loader_probe": {
+     "format": "srec",
+     "segment_count": 1,
+     "address_span": "0x0..0x100000",
+     "base_address": null,
+     "gaps": 0,
+     "reference_segments": 13
+    }
+   },
+   "matches": {
+    "segments": 0
+   },
+   "missing": {
+    "segments": 13
+   },
+   "notes": "binary_overview reports parsed_sections elements_considered=0 for the raw image (no structured parser accepted it). No flat-image base address or segment table import. The SREC segmented loader gives a 1-segment full-span 0..0x100000 map with checksum_valid true and gap_count 0, but no base_address and no 13-segment layout (Boot/Param/Calibration/OS) and no vector-table extraction.",
+   "repro": "campaign/scripts/run_all.sh (stage 2 section)"
+  },
+  {
+   "stage": 3,
+   "name": "function boundaries",
+   "reference": {
+    "functions_makefunction": 1406,
+    "functions_sub_labels_asm": 1374,
+    "named_functions_without_sub_label": 32,
+    "functions_with_tbl_instructions": 234
+   },
+   "locutus_raw": {
+    "function_scan": "error (not a PE image)",
+    "callgraph": "error (not a PE image)",
+    "analyze_function": "error (not a PE image)",
+    "ir_detect": "error (goblin pe DOS header malformed)",
+    "plan": "error (not a PE image)",
+    "functions_found": 0
+   },
+   "locutus_elf_wrapper_probe": {
+    "wrapper": "campaign/work/wrapped-m68k.elf",
+    "function_scan_functions": 1,
+    "function_scan_source": "entry (0x440); m68k descent not run (evidence-only guard)",
+    "callgraph_nodes": 1,
+    "callgraph_edges": 0,
+    "callgraph_refused": true
+   },
+   "decoder_probe": {
+    "functions_tested": 1406,
+    "decode_ok": 1177,
+    "decode_full_body": 1175,
+    "decode_error": 229,
+    "silent_misdecode": 5,
+    "no_tbl_functions_tested": 1172,
+    "no_tbl_functions_decode_ok": 1172,
+    "tbl_functions_tested": 234,
+    "tbl_functions_decode_error": 229,
+    "tbl_functions_silent_misdecode": 5
+   },
+   "matches": {
+    "functions_raw": 0,
+    "functions_elf_wrapper_entry_only": 1
+   },
+   "missing": {
+    "functions_raw": 1406
+   },
+   "notes": "stage not possible on the raw image: function_scan is PE/ELF only. Workaround ELF wrapper exposes e_entry as the only start (no m68k descent). Embedded m68k decoder aborts on all 229 TBL-containing functions that hit a failing constructor and silently misdecodes TBLU as FPU fmove in 5 more. Segmented-image (SREC) path is adapted to a synthetic PE and decodes x86 only: at base 0 it fails with 'segment at 0x0 falls inside the synthetic PE header area (0x200)'; at a 0x1000-shifted base function_scan returns 5 x86-derived starts (entry 0x1000 + 4 low-confidence heuristics), 0 of 5 matching the 1,406 reference starts. With an ELF .symtab built from the IDA map, function_scan returns 1407 starts (1406 symtab + 1 entry), matching all 1406 reference MakeFunction starts and carrying names; no m68k descent/heuristics exist (symbol bootstrap, not discovery).",
+   "repro": "campaign/scripts/decoder_coverage.py; campaign/scripts/run_all.sh (stage 3 section)",
+   "locutus_srec_probe": {
+    "base0_srec_error": "segment at 0x0 falls inside the synthetic PE header area (0x200); cannot preserve its absolute address in a PE adapter",
+    "base1000_function_scan_functions": 5,
+    "base1000_reference_matches": 0,
+    "base1000_sources": {
+     "entry": 1,
+     "heuristic_low": 4
+    },
+    "base1000_entry_reported": 4096,
+    "binary_overview_entry": 5184,
+    "callgraph_refusal": "empty_population_unproven",
+    "arch_enum": [
+     "x86-64",
+     "x86-32"
+    ]
+   },
+   "locutus_elf_symtab_probe": {
+    "file": "campaign/work/wrapped-m68k-symtab.elf",
+    "function_scan_count": 1407,
+    "symtab_sources": 1406,
+    "entry_sources": 1,
+    "reference_makefunction_matched": 1406,
+    "reference_makefunction_missing": 0,
+    "extra_entry": "0x440 Reset (named, not a MakeFunction)",
+    "names_carried": true,
+    "descent": 0,
+    "heuristic": 0
+   }
+  },
+  {
+   "stage": 4,
+   "name": "labels / symbols",
+   "reference": {
+    "ida_labels_makename": 5326,
+    "csv_entries": 4796,
+    "csv_addresses_with_ida_label": 4769,
+    "csv_addresses_missing_ida_label": 27,
+    "ida_labels_not_in_csv": 557
+   },
+   "locutus": {
+    "symbols_raw": "error (unsupported format)",
+    "labels_auto_recovered": 0,
+    "csv_entries_imported": 0,
+    "annotate_manual_probe_names": 1,
+    "annotate_manual_probe_types": 1,
+    "bulk_import": "none (annotate is single-address per call)",
+    "definitions_sidecar_annotations_ida": 5326,
+    "definitions_sidecar_in_range": 5325,
+    "definitions_sidecar_out_of_range": 1,
+    "definitions_sidecar_out_of_range_example": "EngineVehicleSpeedRatio @ 0xFFFFA3BC (RAM label)",
+    "symbol_map_entries": 6700,
+    "symbol_map_idc_labels": 5326,
+    "symbol_map_sub_labels": 1374,
+    "symbol_map_applied_in_pseudocode": true,
+    "elf_symtab_function_names_bootstrapped": 1406,
+    "symbols_elf_m68k_refused": "e_machine 0x4 on ELF32 is not a covered image: symbol recovery and xref-scan on ELF decode ELF64 x86-64, ELF32 MIPS and ELF32 ARM only"
+   },
+   "matches": {
+    "ida_labels": 0,
+    "csv_entries": 0
+   },
+   "missing": {
+    "ida_labels": 5326,
+    "csv_entries": 4796
+   },
+   "notes": "symbol recovery supports PE/ELF64 x86-64 only. annotate overlay accepts analyst-supplied names/types per address and exports an IDA script (campaign/traces/annotate-export.idc); no CSV/IDC bulk import. Bootstrap route exercised campaign-side: binary_overview --definitions_path loaded all 5,326 IDA MakeName labels (5,325 in raw range, 1 RAM label out of range: EngineVehicleSpeedRatio 0xFFFFA3BC); decompile --symbol_map loaded 6,700 names (5,326 IDA + 1,374 sub_ labels) and applied them in pseudocode (named globals/callees), though the root selector declaration still prints func_0x... while the item name is the symbol. ELF symtab bootstrap: function_scan read 1406 reference function symbols/names from an m68k ELF wrapper while the symbols tool refused the same ELF32 m68k file (D-013).",
+   "repro": "campaign/scripts/run_all.sh (stage 4 section)"
+  },
+  {
+   "stage": 5,
+   "name": "xrefs",
+   "reference": {
+    "asm_code_xref_annotations": 20746,
+    "asm_data_xref_annotations": 11122
+   },
+   "locutus": {
+    "xref_scan_raw": "error (not a PE or ELF image)",
+    "xref_scan_elf_m68k": "error (e_machine 0x4 ELF32 not covered)",
+    "xrefs_found": 0,
+    "callgraph_edges_elf_wrapper": 0,
+    "xref_scan_srec_base0": {
+     "returned_xrefs": 877,
+     "analysed_bytes": 22446,
+     "truncated": true,
+     "decoded_as": "x86-64 (segmented-image default)",
+     "valid_m68k_xrefs": 0
+    }
+   },
+   "matches": {
+    "xrefs": 0
+   },
+   "missing": {
+    "xrefs": 31868
+   },
+   "notes": "xref-scan v1 covers PE/ELF64 x86-64, ELF32 MIPS, ELF32 ARM only. disassemble output has no xref fields. The 20,746/11,122 are IDA XREF annotation lines in the sanitized asm. xref_scan on a base-0 SREC returns 877 x86-64 xrefs (guard: 'segmented map decoded as x86-64; IHEX/SREC carry no machine metadata, so the caller's arch choice is an assumption') and truncates; these are wrong-architecture decodes of M68k bytes, not valid xrefs.",
+   "repro": "campaign/scripts/run_all.sh (stage 5 section)"
+  },
+  {
+   "stage": 6,
+   "name": "data typing",
+   "reference": {
+    "xdf_tables": 488,
+    "xdf_constants": 793,
+    "xdf_flags": 57,
+    "xdf_axes": 1464,
+    "csv_units_and_comments": true
+   },
+   "locutus": {
+    "auto_typed_structures": 0,
+    "annotate_manual_type_probe": 1,
+    "xdf_parser": false,
+    "calibration_structure_model": false,
+    "definitions_sidecar_schema": "locutus.definitions.v1",
+    "definitions_sidecar_supports": [
+     "annotations(address/range/length/unit/scaling/layout)",
+     "records",
+     "checksum_regions(annotation-only)",
+     "unsupported_construct_refusals"
+    ],
+    "csv_annotations_via_campaign_converter": 4796,
+    "csv_annotations_in_range": 4796,
+    "csv_annotations_out_of_range": 0,
+    "xdf_xml_parser": false,
+    "checksum_execution": false,
+    "definitions_records_supported": true,
+    "definitions_records_range_checked": false,
+    "definitions_records_probe": "2-field record layout parsed verbatim (offset/length/unit/scaling); records-only file annotations_total=0; out-of-range record 0xFFFF0000 not flagged"
+   },
+   "matches": {
+    "typed_structures": 0
+   },
+   "missing": {
+    "xdf_tables": 488,
+    "xdf_constants": 793,
+    "xdf_flags": 57
+   },
+   "notes": "No data-typing/struct-recovery tool exists for raw images; annotate set_type stores a caller-supplied C declaration verbatim, no table/axis semantics. binary_overview accepts --definitions_path JSON (schema locutus.definitions.v1): annotations with address/range/length/unit/scaling/field-layout, records, and checksum regions; unsupported TRANSFORMER/FORM/RAT_FUNC/plugin_ref are named refusals and no checksum is executed. A campaign converter carried all 4,796 CSV entries as 1-byte unit-bearing annotations (4,796 in_range); CSV comments/lengths and XDF XML are not parsed. A `records` probe returned a 2-field layout verbatim, but records are not included in artifact_mapping's range check (D-012).",
+   "repro": "campaign/scripts/run_all.sh (stage 6 section)"
+  },
+  {
+   "stage": 7,
+   "name": "decompilation",
+   "reference": {
+    "functions": 1406,
+    "documented_subsystems": 50,
+    "reference_pseudocode_artifact": "Ghidra project not in repo; docs only"
+   },
+   "locutus_raw": {
+    "decompile": "error (not a PE image)",
+    "decompile_bulk_ok": 0,
+    "decompile_bulk_failed_engine_error": 1
+   },
+   "locutus_elf_wrapper_probe": {
+    "functions_requested": 1406,
+    "found": 1406,
+    "tbl_functions_truncated": 227,
+    "tbl_functions_total": 234,
+    "non_tbl_truncated": 14,
+    "clean": 1111,
+    "truncated_bad_instruction": 241,
+    "engine_error": 54,
+    "engine_error_at_f8xx_tbl_bytes": 51,
+    "engine_error_other": 3,
+    "tbl_functions_clean": 0,
+    "tbl_functions_engine_error": 7,
+    "no_tbl_functions": 1172,
+    "no_tbl_clean": 1111,
+    "no_tbl_truncated": 14,
+    "no_tbl_engine_error": 47,
+    "no_tbl_engine_error_cascading_tbl": 44
+   },
+   "matches": {
+    "functions_decompiled_raw": 0,
+    "functions_decompiled_elf_wrapper": 1406
+   },
+   "missing": {
+    "functions_decompiled_raw": 1406
+   },
+   "notes": "raw image refused; ELF32 m68k wrapper reaches language 68000:BE:32:default:default and decompiles 1406/1406 starts: 1111 clean, 241 bad-instruction truncated, 54 engine_error with no pseudocode (51 at f8xx TBL bytes; 2 decompiler block/overlap errors; 1 data at 0x1B206). All 234 direct-TBL functions fail (227 truncated, 7 engine_error) and 44 TBL-free functions cascade into TBL via jump tables/callees. Spot-check of 5 documented TBL-free functions produced plausible pseudocode (1906-11452 chars, 0 halt_baddata) with symbol_map names in the output.",
+   "repro": "campaign/scripts/decompile_coverage.py"
+  },
+  {
+   "stage": 8,
+   "name": "calibration mapping",
+   "reference": {
+    "csv_entries": 4796,
+    "csv_name": "campaign/reference-stats.json csv",
+    "xdf_tables": 488,
+    "xdf_constants": 793,
+    "xdf_flags": 57
+   },
+   "locutus": {
+    "csv_entries_mapped": 0,
+    "xdf_tables_parsed": 0,
+    "xdf_constants_parsed": 0,
+    "xdf_flags_parsed": 0,
+    "xdf_parser": false,
+    "calibration_semantics": false,
+    "csv_entries_mapped_direct": 0,
+    "csv_entries_via_campaign_json_sidecar": 4796,
+    "csv_entries_with_units_via_sidecar": 4796,
+    "csv_annotation_lengths_known": false,
+    "csv_scaling_semantics_known": false,
+    "xdf_xml_parser": false,
+    "xdf_tables_with_mmedaddress": 485,
+    "xdf_constants_with_mmedaddress": 792,
+    "xdf_flags_with_mmedaddress": 57,
+    "xdf_definitions_parsed": 0
+   },
+   "matches": {
+    "csv_entries": 0,
+    "xdf_tables": 0,
+    "xdf_constants": 0,
+    "xdf_flags": 0,
+    "csv_entries_via_sidecar": 4796
+   },
+   "missing": {
+    "csv_entries": 4796,
+    "xdf_tables": 488,
+    "xdf_constants": 793,
+    "xdf_flags": 57,
+    "csv_entries_direct_parser": 4796
+   },
+   "notes": "No XDF or CSV calibration-definition parser in the 161-tool manifest or source tree; only manual annotate names/types per address. Locutus does not parse XDF XML or CSV (file_identify on data/12587603.xdf says 'exported SGML document, ASCII text'; binary_overview format unknown). A campaign-side JSON converter can carry all 4,796 CSV address/name/unit entries into the locutus.definitions.v1 sidecar (annotation-only, length 1, no values read); XDF address metadata exists (485/488 tables, 792/793 constants, 57/57 flags carry mmedaddress) but no XDF parser exists.",
+   "repro": "campaign/scripts/run_all.sh (stage 8 section)"
+  },
+  {
+   "stage": 9,
+   "name": "strings recovery",
+   "reference": {
+    "ascii_runs_min4": 5014,
+    "ascii_chars_min4": 23355
+   },
+   "locutus": {
+    "strings_returned_default": 5014,
+    "truncated_default": false,
+    "exact_match_set": 5014
+   },
+   "matches": {
+    "strings": 5014
+   },
+   "missing": {
+    "strings": 0
+   },
+   "notes": "ASCII min_length 4 exact set match (offset,value) against independent printable-run scan. stack_string_scan on the raw image silently decodes x86-64 (defect D-005).",
+   "repro": "campaign/scripts/run_all.sh (stage 9 section)"
+  }
+ ],
+ "improved_build": {
+  "worktree": "I:/phy6-code/locutus-wt-campaign (detached base 62e9bb8c plus 3-file diff)",
+  "patch": "I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/evidence/proposed-cpu32-raw-decompile.patch",
+  "changes": [
+   "inproc.rs: EM_68K e_flags EF_M68K_CPU32 (0x00810000) resolves 68000:BE:32:CPU32",
+   "disassemble.rs: raw arch cpu32/m68k-cpu32/mc68332 -> 68000:BE:32:CPU32",
+   "decompile.rs: flat raw m68k CPU32 adapter (minimal ELF32 BE, EF_M68K_CPU32, base_address, raw_image report)"
+  ],
+  "disassemble_probe": {
+   "functions": 1406,
+   "decode_ok": 1406,
+   "full_body": 1404,
+   "errors": 0,
+   "silent_misdecode": 0,
+   "baseline_ok": 1177,
+   "baseline_errors": 229,
+   "baseline_silent_misdecode": 5
+  },
+  "decompile_probe": {
+   "functions": 1406,
+   "clean": 1399,
+   "truncated_bad_instruction": 3,
+   "engine_error": 4,
+   "baseline_clean": 1111
+  },
+  "fixtures": {
+   "tblu": "tblu.w (A2),D6",
+   "tblun": "tblun.w (A0),D0"
+  },
+  "unit_tests": [
+   "inproc::tests::m68k_cpu32_eflags_resolves_cpu32",
+   "disassemble::tests::raw_m68k_cpu32_arch_selects_cpu32_spec"
+  ],
+  "remaining_blockers_file": "I:/phy6-code/locutus/inbox/flat-firmware-m68k-cpu32/STATUS.md"
+ }
+}

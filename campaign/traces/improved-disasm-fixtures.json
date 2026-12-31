@@ -1,0 +1,92 @@
+{
+ "tbl_misdecode": {
+  "arch": "cpu32",
+  "base_address": 0,
+  "bits": 32,
+  "count": 2,
+  "coverage": {
+   "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name \u2014 never a fabricated count, never a complete claim the walk did not earn",
+   "count_assert": true,
+   "populations": {
+    "instruction_bytes": {
+     "elements_considered": 32,
+     "elements_proved": 6,
+     "elements_skipped": 26,
+     "skipped_by_reason": {
+      "count-cap-remainder-never-decoded": 26
+     }
+    }
+   }
+  },
+  "instructions": [
+   {
+    "address": 0,
+    "bytes": "f8126140",
+    "length": 4,
+    "text": "tblu.w (A2),D6"
+   },
+   {
+    "address": 4,
+    "bytes": "4e75",
+    "length": 2,
+    "text": "rts"
+   }
+  ],
+  "limitations": [
+   "Disassembly reconstructs instructions from bytes. It does not establish which of them execute, and a linear sweep can decode interleaved data as if it were code \u2014 producing confident, wrong instructions rather than an error.",
+   "Non-x86 ELF/PE/Mach-O/raw instructions are decoded by the embedded SLEIGH engine (the decompiler's engine: ARM/AArch64/MIPS/RISC-V/PowerPC/68000/Sparc/SuperH/Xtensa/AVR/8051/6502); instruction text and lengths are the engine's decoding of file bytes, not a runtime trace, and unsupported encodings are named by the engine rather than guessed."
+  ],
+  "mapped_file_offset": 0,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\fixtures\\cpu32_tbl_misdecode.bin",
+  "provider": "native",
+  "section": ".text",
+  "start_rva": null,
+  "start_va": null,
+  "truncated": true
+ },
+ "tbl_error": {
+  "arch": "cpu32",
+  "base_address": 0,
+  "bits": 32,
+  "count": 2,
+  "coverage": {
+   "boundary": "machine-derived coverage, per population, never merged: considered = proved + skipped is asserted per population; every skipped element is named by its refusal or limitation; a population the tool cannot bound carries not_provable by name \u2014 never a fabricated count, never a complete claim the walk did not earn",
+   "count_assert": true,
+   "populations": {
+    "instruction_bytes": {
+     "elements_considered": 32,
+     "elements_proved": 6,
+     "elements_skipped": 26,
+     "skipped_by_reason": {
+      "count-cap-remainder-never-decoded": 26
+     }
+    }
+   }
+  },
+  "instructions": [
+   {
+    "address": 0,
+    "bytes": "f8100540",
+    "length": 4,
+    "text": "tblun.w (A0),D0"
+   },
+   {
+    "address": 4,
+    "bytes": "4e75",
+    "length": 2,
+    "text": "rts"
+   }
+  ],
+  "limitations": [
+   "Disassembly reconstructs instructions from bytes. It does not establish which of them execute, and a linear sweep can decode interleaved data as if it were code \u2014 producing confident, wrong instructions rather than an error.",
+   "Non-x86 ELF/PE/Mach-O/raw instructions are decoded by the embedded SLEIGH engine (the decompiler's engine: ARM/AArch64/MIPS/RISC-V/PowerPC/68000/Sparc/SuperH/Xtensa/AVR/8051/6502); instruction text and lengths are the engine's decoding of file bytes, not a runtime trace, and unsupported encodings are named by the engine rather than guessed."
+  ],
+  "mapped_file_offset": 0,
+  "path": "F:\\phy6-code\\ecu\\12587603-Locutus\\campaign\\work\\fixtures\\cpu32_tbl_error.bin",
+  "provider": "native",
+  "section": ".text",
+  "start_rva": null,
+  "start_va": null,
+  "truncated": true
+ }
+}

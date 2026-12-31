@@ -1,7 +1,14 @@
-# 12587603-Ghidra
+# 12587603-Locutus
 
 Ghidra project for GM P59 OS 12587603 — the universal donor LS1/LS2 operating system.
-Forked from LegacyNsfw/12587603, ported to free open-source Ghidra.
+Forked from LegacyNsfw/12587603, ported to free open-source Ghidra, and forked again
+here as the **Locutus dogfood campaign**.
+
+> **This fork is a campaign repo.** Everything below about the Ghidra project, the
+> IDA artifacts and the docs is the reference implementation — the answer key. The work
+> in this fork is to re-run the same reverse-engineering campaign with **Locutus**
+> (PHY6's own RE engine) in place of Ghidra, and record how far it gets.
+> Campaign brief: [CAMPAIGN-LOCUTUS.md](CAMPAIGN-LOCUTUS.md).
 
 ## What This Is
 
